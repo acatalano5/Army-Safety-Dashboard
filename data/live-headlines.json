@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:41:45.265Z",
+  "generatedAt": "2026-11-30T08:15:45.444Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-11-29T20:30:17.195Z",
+      "generatedAt": "2026-11-30T08:15:45.444Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -2841,9 +2841,17 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-11-29T20:30:17.195Z",
+      "generatedAt": "2026-11-30T08:15:45.444Z",
       "cadence": "every 6 hours",
       "items": [
+        {
+          "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16bkpuWGVNdTJyVEQ2aUpCMTgyQWdsR2hFZF9KOWtNUWg2d0VaVDBNdDNDcjlSZXU5VklseEYwOUtrTTZJeTByYTFveUFPMjFDMDFRTmF6U2VMZ2s?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261129T231935Z",
+          "pinned": false
+        },
         {
           "title": "How foreign navies could reshape Iran’s grip on Hormuz after the war - Al-Monitor",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0FEWmtMRExQVDNCenY0bERFNFh5NkhNWkRuUWRsLTZaTk9EaEFxY3dNQ1JlVk1ERXA0czhUS3liU0Q1dm9acjJnTVNwZGtBNTJ2MzJneDRVbEdRLUZncUU3bzFiMDctRnpKb2d6NkVISWxCRlVycjUtbDRYUUo2Q0p6QnJsWDZTZk04ZHBNTmZ1M0pEd1c0WFZtU3BDcG5rV0lUUUV5TXg?oc=5",
@@ -2877,27 +2885,11 @@
           "pinned": false
         },
         {
-          "title": "‘Will I get taller?’: Gaza’s children suffer stunting amid war, blockade",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1J3RVVPbXR2WExMV0lLVjdsVy1jUnZ5S3l1RzhuUzQ0dmxhMTI0T2VVSm5vSF9JblBocmJYekVySVdvQmFqb21VOC1QOVNfR0FSS2w3RjFNQ1IyUW0yYk01U0llOW9JMDlFSHZiVEMyNUo2bDhOSW5oZDZpSkxtT3pWay1RMnd6ZEZKR29QckNiWExpdUJoTkFrXzFPQWZsWVcySVBFNG14OTU4bXhVWS1B0gG3AUFVX3lxTE93QXdoQ2I5YnpuYUhzcGJ3b0NNeUMtaUZrLVNBNldURFZZelB2eWJ1djVsWGM3ODhFTHVzeEpaeG9QNFpyTVhSdFNKZkNkNU5ITUFZc3RBMGNkZnFjeFI0ZWZ2LWJ5d3ZUR2M3VVhMNVVSVDU1UDFUT1ozZFQ4Q3BPMG1zQ3dpRVhLN0dwYjJmcU9uQi04NFFrZm45Ymh1VlFPaURLVTVfRXZOSEkzNXRBaEZqRTJDaw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261127T084117Z",
-          "pinned": false
-        },
-        {
           "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONW1XWWlCQURrWEh2RFVqLXBiZ09SOWJhdjJ1eVYtSXY0OXo1czU1d3R5TUthXzgzS2Y3TXJHT0E2ZUM5NGRvQVJMYTRoN3pFeXlULUt4WjdIbFEzRVF1SUxqckp3VUJ3QlkyZUJzRkJWSV80ajlqdC1KaGd2eVRFWW9DMXV3eC1JYmxVOUZ3ZFZtV2o1NmJrQU9aR004eml6QzFuSG1IZmVWazI0YlVnetIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261128T125929Z",
-          "pinned": false
-        },
-        {
-          "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkJGcFdNRHNsLUJweEJkN3dwUmF0YV9zQXNFZFp4OWVfaTRzcVJqdkZSUGFqLUhzdExCNnlIOVJLZ29vNFVSa2hETEdBXy04SnpvampYVE9JR3lQYnZ2RUxuZThQbTNzT2NMcE9FcEg2S1c1czRCbVBoS1lIZzhjVmx1TXBzN0lJeGtjQ3o2eTFWc1h3MVRTTl9kUDJYLVhKQkRsM0dtUdIBrAFBVV95cUxPOE5mb2V4WnlCR2JvSHV1R3dkTXBrdURVU25yekZwZlVrNk5ndDJtN2Qzc0oxM0NwTkRyZDhqZHYtaTFFcXJtUWlZYlJlSkNPVVd6NDFzdHplYVk4b3M3VENrTlpTUkRKMzBGcUpWc0JiNHhVT2JINk1xQmVSRW5uX3k0LU1TT2lrMllIY01tOUw5T1FZQm1WSk1UaDU0aWtlUXVFS0lrRmlYQ2lC?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261126T101111Z",
           "pinned": false
         },
         {
@@ -2917,19 +2909,19 @@
           "pinned": false
         },
         {
-          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5",
+          "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261129T031237Z",
+          "seen": "20261128T181156Z",
           "pinned": false
         },
         {
-          "title": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGFNV09TZ3MzTkR6VjMwbFFjN05mRlpYNG9kX3Y0RUt2RTRRYkxZU3I2S05pQ3FwWHZ1WHlZZlVrb2lScHdoQzNQTURyQ0pNT2xtUUIzNDViOFdFbGZPX1RZa3pYS2k4QXoxUk03Q0U2T1hGVEd5Nm54NnZrR3lWc0ZTbDN0QlZVR29VZ2doZjNqZlJ6SHdMVGNCQUFLaElCZERjNEJ4ZzdXRTjSAbABQVVfeXFMTmNOM0tubjJXdkpRZ1hvSEp0aHhQcm1pcklJQ3c1ZXh6Ml9ua21FMGtFd0RJb21SUm5tN3dmdHJLeHZvZUFQcWY5c0s3QVZpT2tkdGs5SmpoS056ckI3MzBfRlpqb3VDTXgzeVBINFJCWFJrejB3RURSYjZYMTBWdWxMQmtnb3dESzlLVXQ3YUwyM2EycVFmQVJCSl90eGhGdllyZ3hNU0RmZTAwVDJELVI?oc=5",
-          "domain": "aljazeera.com",
+          "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pcl8yN0dfMFIwUzFXdmNFTDI1b2J1TEdyd3U5c0Q0RXJ6ejkxQkNURkF0UHlzdmNkRlhXZG8tUXJBN3hQcU41d3k3SjRtRUpLUGFWUUlZZy0zWGM?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261126T121340Z",
+          "seen": "20261128T165320Z",
           "pinned": false
         },
         {
@@ -2957,35 +2949,19 @@
           "pinned": false
         },
         {
-          "title": "ICC judge Kimberly Prost tries war crimes. She’s a target of US sanctions",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWdYMTZKOS1KOXVpdXRLUkVDeGNhaVJOZGhZbVIyRDh2dnA1WUZNM1ZMNVFXMTU3UllPNE5SanBGZW1TX3NyMnM0OHVlalJhZmt1U184Y0wzNUhPa2N4b1FHeldLRTBhb09XVlZwemF6VTVwY0w0eEstMG5yNzdCSzI1WWFKOUNSVHNZcHdDRG9OQ2JUYzFDcHNJWW5NVHIyUHV5RkRHa0NEUEk4ay1FQmd1VdIBuAFBVV95cUxOa0I5N0VOM1ZmRWVnekJDbnA4WENieml4SEFGR3lOLTRBWWZTWjJkeC04SWJLWDRBRldjMi0tUmVyTHBCWjhzb2dqZWo2eVN3OVFac293ckVOYmVKS3loTmw5ZldMdVVscmg2cUpwNDVqamtCaWFKOEFsVnhvU3BUR0VRdnhqY0NKV05JSXF0Um5GZ0UzbGFYVV8wZUoyTldNODdSemwzWTJkVlpqdElfOU9ZRzR3VWl1?oc=5",
-          "domain": "aljazeera.com",
+          "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdG43b2txN0pJTmFqR1hQN2hYeTRaTGRaNmM3a2ViVFFsWl9xS2FmRVd4NnR0d2p6VE5sVHlKaGk2RmZpYy12Mmw4YW5HNndrUEctazZDTEI0MFE?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261126T061013Z",
+          "seen": "20261128T231455Z",
           "pinned": false
         },
         {
-          "title": "Two dead after Iranian drone attack on Kuwait",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnFuM1JtRWRtNFU3aVhGYWlUNllTMXIyVkZNR2V0QlF5R3pRdkVjUktFdXc3NDc0RVpKV1BMVWhqQXpaS2N6Q0oxamNHdXlOZmZ4bU5UaDZSbjktc1VmZ1QybzFWcTREVWwzY0RqZ1NSbk5VdjM3YVltLW5nVG12cUpSenNhX0czUFZETGFVZUNJa0NWV0JLOXFDeENwd9IBowFBVV95cUxQa3dBMWhNVnpzSVJjcFQ1bWtvTEp0S2x1TWxmYmF6bkRCTzVCb2RVUHdoMDNFNnM0N2NYcmlFN0RHQ3VKLXZmOEowdjNDTGRTd0xPVFJJRTZUb1FUbWlUc0RoN2NFbF9mM1hBME1naXlSaWdtXzJQOEpxSlZwZ0xKX1daTnpyX2ZyUFNYbTBldUVRWU9fWFQ5LXpEWWVLMUNuX1o0?oc=5",
+          "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblBTOUdraHhYN2h6a1QzaGRJTGo3TnhCWkVXYjI4MTR1ck9MeE5rU2l3MlQ1bDZQUG9RUVZyNkJ5NE5nbmF2SUlmODNTLWstM0RLVGtCTF83ZTJIUWJZS2N4bmdEcHBDci1OcV90MkJONmt2R2VOUjBzU0ZtdnhDYXgtZ2FZaTYxSkpNOFNxUDNsalY2dWVxWmw5Y0ltYi10UktrODRIdUZXdUdzN0hpb2NKZ21INzTSAbwBQVVfeXFMTkFaRlVpdVd1cW5pWk9XbW5IbTN1MFJ3dHRoanB5eTFiZDVrd0xzSDVUTHdJMVJUZmZobVhBTkowb2UwZUNxVWdZQ1pfTnd2MHc1clVPLUFYSTVOLWlpZ1BIU1VxZlY4MWxKbG51eTJsaWJKaktUOEF4QUhLLVBvM2NxLWhIcWhTN1E0enRIZy1oWG1jVzhvdzd4a1RmN1lpbE1TYXZLSlZkSERGTU5Ed25OeHlHMnU4cHVWVXg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261126T160002Z",
-          "pinned": false
-        },
-        {
-          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261127T035218Z",
-          "pinned": false
-        },
-        {
-          "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261127T030458Z",
+          "seen": "20261129T193726Z",
           "pinned": false
         },
         {
@@ -2997,19 +2973,27 @@
           "pinned": false
         },
         {
+          "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261127T030458Z",
+          "pinned": false
+        },
+        {
+          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261127T035218Z",
+          "pinned": false
+        },
+        {
           "title": "Nine months into Iran war, why US Hormuz insurance plan is still idle - Al-Monitor",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3BxSHRSNnpLNzJYS3VxYWpjWG5qclJrTjhiZWVRa0JIU1ZidWlVZno2c2hXNUczX2dCUFJ0ZXFaOFpKYVhwb0NyZW9hd0FFOUI0NUF0TEJsQmdMYktYT0R6ZHBydTBKRXNQdWNGUTdTdXBmZXplYjg2YzBWRUZaMjNPdnl5cFhkX0lKcDFtTnJMTllUQ2V0dmtVVk5LZFBzQlZlOWdVMEw?oc=5",
           "domain": "al-monitor.com",
           "sourceTier": "Regional reporting",
           "seen": "20261128T100606Z",
-          "pinned": false
-        },
-        {
-          "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdG43b2txN0pJTmFqR1hQN2hYeTRaTGRaNmM3a2ViVFFsWl9xS2FmRVd4NnR0d2p6VE5sVHlKaGk2RmZpYy12Mmw4YW5HNndrUEctazZDTEI0MFE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261128T231455Z",
           "pinned": false
         },
         {
@@ -3021,23 +3005,48 @@
           "pinned": false
         },
         {
-          "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbWxTd24wdUFwYTdDYURxbEFHVGVaLUhiNW9CeV80ak00SFhjTUpsT2pXcExVQmhVc1JjUDlmc0c4Tm9ZV3prSUlRaFRTRTRhQ3cyVUpnblNHT2c?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261127T060451Z",
-          "pinned": false
-        },
-        {
           "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0R25ybTRFM3JPNjRTTEE4TktRalNfTl9tMkdWMk0xVlN4OGpJWThkT1dvQ2dvZ1JfQk9FZHVJTDBZaG1IdVJmbTFqdDdJc3BzcEI3RUN0RmZKT3c?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261129T085420Z",
           "pinned": false
+        },
+        {
+          "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgzTGV5ZzMzOGtGajd1MUlDVHREUko0dTVMbmtoUWNCSjB6ZHFBTnNMZGhDUk5vNjVWY3BPanQtX3VwckZMSHdZN1hsYkpxZklKSFBSUVh4NFg0aXNyOUIwbmhYRmRtSlZKSTMwaVlDZUF5MjU5QXpIck5zRWZra3ZzR0ozZFRGR1g3ZnY2dTVnWGxXZWxqZGdfLXhtNDgwWmRGdG9Oc21KcmdTdlNqOWJ6S1_SAboBQVVfeXFMUFBQckF3WnNZc29lM1FyWnFDYmtFMTlTVHU1LW42cUROSy1HMDF3Y0FIbzJRcE9GTWRDV1ozTlMtcDFsTkVfT0Z4YzdZRlhBREtqUm1KXzhDNkx2eTJfdmI4ZFVWOS15UjNLSWpQUXVtU2txckFpRDhiTW1LZmpWNG5HeDNKYlBJWmk2T1A0UkE5dnk1bGxUMmZQYnBWNzF3c2ZIUHdBZG1jN3A0Y19oT1p3OFYwSndNaVJR?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261129T212105Z",
+          "pinned": false
+        },
+        {
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzNTg2X09TRXd0b1ZVWDVaZmtJSjA2dEd1dmJPZDNUOWZLelZJSlVpNUlfZHEzcGJTWnN4ak5EUmJvVVhZc0oyUjlrUGpzRURCWjRSYVM4dmVCQ3hiZlhMSnY4TUVzLXFTZHJrV2w0Skc2Q0lMeTI4SnhHT1FMNU82ZFBISlNMWk42NzAydE80d0l3c19iczd4ZUN6aXZXLXRiUDZBZUJycTd3UlBldmg4RdIBuAFBVV95cUxQeVZEenJEdmxscFVZQXFuNjFDYjgyWjYxb2J5dHdseHZKQUI2UUdVVndmT3FxZFRvQm1RRkg4Z2lOZ2tqc2k0V3JRSE5SaGJlT0tYdnQtcEdka252WU5GTlRHMC04WlE1c1V3MFMyZE9acUZZUFJqZVU3bjJmNGFkWXRpLWp5a3RRWG55aGtaYWFBd083T19rOWNNUE41X19WbFM3bUtVMXhYZUlCZzc5cXY4aC01dS1w?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261129T141004Z",
+          "pinned": false
+        },
+        {
+          "title": "Tuen Mun fire: Blaze at Hong Kong warehouse triggers probe and inspections",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UdHlNbTJNN2Eyblo3bzg0T0xpSFNWLVpDV3UzcnV0Rk1ORGpjMXp5aS1Ld2Nqa2pJOFRjZFUwYnlna3JjMlJUa3E2Q1Zlb05CeTBlVWpXcFc2SE0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261130T030639Z",
+          "pinned": false
         }
       ],
       "reports": [
+        {
+          "id": "report-0e6d842f4729",
+          "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16bkpuWGVNdTJyVEQ2aUpCMTgyQWdsR2hFZF9KOWtNUWg2d0VaVDBNdDNDcjlSZXU5VklseEYwOUtrTTZJeTByYTFveUFPMjFDMDFRTmF6U2VMZ2s?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-29T23:19:35Z"
+        },
         {
           "id": "report-68e0c5259884",
           "title": "How foreign navies could reshape Iran’s grip on Hormuz after the war - Al-Monitor",
@@ -3075,15 +3084,6 @@
           "reportedAt": "2026-11-27T21:17:40Z"
         },
         {
-          "id": "report-0eb637b063fb",
-          "title": "‘Will I get taller?’: Gaza’s children suffer stunting amid war, blockade",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR1J3RVVPbXR2WExMV0lLVjdsVy1jUnZ5S3l1RzhuUzQ0dmxhMTI0T2VVSm5vSF9JblBocmJYekVySVdvQmFqb21VOC1QOVNfR0FSS2w3RjFNQ1IyUW0yYk01U0llOW9JMDlFSHZiVEMyNUo2bDhOSW5oZDZpSkxtT3pWay1RMnd6ZEZKR29QckNiWExpdUJoTkFrXzFPQWZsWVcySVBFNG14OTU4bXhVWS1B0gG3AUFVX3lxTE93QXdoQ2I5YnpuYUhzcGJ3b0NNeUMtaUZrLVNBNldURFZZelB2eWJ1djVsWGM3ODhFTHVzeEpaeG9QNFpyTVhSdFNKZkNkNU5ITUFZc3RBMGNkZnFjeFI0ZWZ2LWJ5d3ZUR2M3VVhMNVVSVDU1UDFUT1ozZFQ4Q3BPMG1zQ3dpRVhLN0dwYjJmcU9uQi04NFFrZm45Ymh1VlFPaURLVTVfRXZOSEkzNXRBaEZqRTJDaw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-27T08:41:17Z"
-        },
-        {
           "id": "report-ae9152d8dac0",
           "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONW1XWWlCQURrWEh2RFVqLXBiZ09SOWJhdjJ1eVYtSXY0OXo1czU1d3R5TUthXzgzS2Y3TXJHT0E2ZUM5NGRvQVJMYTRoN3pFeXlULUt4WjdIbFEzRVF1SUxqckp3VUJ3QlkyZUJzRkJWSV80ajlqdC1KaGd2eVRFWW9DMXV3eC1JYmxVOUZ3ZFZtV2o1NmJrQU9aR004eml6QzFuSG1IZmVWazI0YlVnetIBtgFBVV95cUxONlpDd29xMFlpUThoZVctV2ljTEhqY0R1MUI1Q1l1cEJaQ0FVUk9LQ01xY1RSckdiWHhxSTZhYzQ1cW1JNnBVX0djWmY0LVBGczNmUEpDY3p1ZDFXWERiWmJqUF81ci1DcEFNQWZmbTJvcHZCYmlReEFRMHo2R0VTS1k2aEVHRFd5QUw2d2wtZm5ySmVfMXJSMmpCZ3lJZ2puRDVUSm5LU0hUMEk0UjN6b0dlbV9vQQ?oc=5",
@@ -3091,15 +3091,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-11-28T12:59:29Z"
-        },
-        {
-          "id": "report-47fed10222f6",
-          "title": "Ukraine drone attack kills five in Russian-occupied Zaporizhia",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTkJGcFdNRHNsLUJweEJkN3dwUmF0YV9zQXNFZFp4OWVfaTRzcVJqdkZSUGFqLUhzdExCNnlIOVJLZ29vNFVSa2hETEdBXy04SnpvampYVE9JR3lQYnZ2RUxuZThQbTNzT2NMcE9FcEg2S1c1czRCbVBoS1lIZzhjVmx1TXBzN0lJeGtjQ3o2eTFWc1h3MVRTTl9kUDJYLVhKQkRsM0dtUdIBrAFBVV95cUxPOE5mb2V4WnlCR2JvSHV1R3dkTXBrdURVU25yekZwZlVrNk5ndDJtN2Qzc0oxM0NwTkRyZDhqZHYtaTFFcXJtUWlZYlJlSkNPVVd6NDFzdHplYVk4b3M3VENrTlpTUkRKMzBGcUpWc0JiNHhVT2JINk1xQmVSRW5uX3k0LU1TT2lrMllIY01tOUw5T1FZQm1WSk1UaDU0aWtlUXVFS0lrRmlYQ2lC?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-26T10:11:11Z"
         },
         {
           "id": "report-e9415711fcec",
@@ -3120,22 +3111,22 @@
           "reportedAt": "2026-11-27T21:26:00Z"
         },
         {
-          "id": "report-f7a114028782",
-          "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPelB1cFlMeXFFdlluWmZKX0tFUG9BMDdCczFyUXVZREhISE5PYUFrYlc3S1lxa0NaUDVKUXgtdmc2WlVLWmJSc3QtQmw3TUI4S1dkR3g0cE1GWHpHYVhuX2FBdk93bGRHXzJYcnozUHU2eGRqRjVyQ2VfbldaTXZjLVM3cE9lZ1hiWlU4b0tKNGU0bHhrbG5lMVJGLVdqc0l6ZWJpS1VWWm9wSXdk0gGyAUFVX3lxTE5UeEcxU3JydVVFZXdvR1NZMGJVa1NPUGx5YTJmSzIzU1pQVlJmQzBXOUZ0SnJEM2ZzMnRKZGw4VV96RzNpS1hfcmFrYWZOUEFYRGRmNE5DSV9MQnVvbVRjUUlUUjVoZnF1aFp0dG1jU2NQcGdJaUJmaUs5Q3FiQmhHX2I2cFUycmM1aFQxT19NbmNfMnloakVMQlM2ckNVZnA4RWJabWlDbFRwQUwta0F4WlE?oc=5",
+          "id": "report-8a08714f6d85",
+          "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-29T03:12:37Z"
+          "reportedAt": "2026-11-28T18:11:56Z"
         },
         {
-          "id": "report-1f201886f498",
-          "title": "‘Symbolic’: Why did UK sanction Yemen’s Houthis amid attacks on Saudi?",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGFNV09TZ3MzTkR6VjMwbFFjN05mRlpYNG9kX3Y0RUt2RTRRYkxZU3I2S05pQ3FwWHZ1WHlZZlVrb2lScHdoQzNQTURyQ0pNT2xtUUIzNDViOFdFbGZPX1RZa3pYS2k4QXoxUk03Q0U2T1hGVEd5Nm54NnZrR3lWc0ZTbDN0QlZVR29VZ2doZjNqZlJ6SHdMVGNCQUFLaElCZERjNEJ4ZzdXRTjSAbABQVVfeXFMTmNOM0tubjJXdkpRZ1hvSEp0aHhQcm1pcklJQ3c1ZXh6Ml9ua21FMGtFd0RJb21SUm5tN3dmdHJLeHZvZUFQcWY5c0s3QVZpT2tkdGs5SmpoS056ckI3MzBfRlpqb3VDTXgzeVBINFJCWFJrejB3RURSYjZYMTBWdWxMQmtnb3dESzlLVXQ3YUwyM2EycVFmQVJCSl90eGhGdllyZ3hNU0RmZTAwVDJELVI?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-5ebbfa3281bf",
+          "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pcl8yN0dfMFIwUzFXdmNFTDI1b2J1TEdyd3U5c0Q0RXJ6ejkxQkNURkF0UHlzdmNkRlhXZG8tUXJBN3hQcU41d3k3SjRtRUpLUGFWUUlZZy0zWGM?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-26T12:13:40Z"
+          "reportedAt": "2026-11-28T16:53:20Z"
         },
         {
           "id": "report-b7c4a1f14180",
@@ -3165,40 +3156,22 @@
           "reportedAt": "2026-11-27T00:58:46Z"
         },
         {
-          "id": "report-73d6d5ed4f64",
-          "title": "ICC judge Kimberly Prost tries war crimes. She’s a target of US sanctions",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQWdYMTZKOS1KOXVpdXRLUkVDeGNhaVJOZGhZbVIyRDh2dnA1WUZNM1ZMNVFXMTU3UllPNE5SanBGZW1TX3NyMnM0OHVlalJhZmt1U184Y0wzNUhPa2N4b1FHeldLRTBhb09XVlZwemF6VTVwY0w0eEstMG5yNzdCSzI1WWFKOUNSVHNZcHdDRG9OQ2JUYzFDcHNJWW5NVHIyUHV5RkRHa0NEUEk4ay1FQmd1VdIBuAFBVV95cUxOa0I5N0VOM1ZmRWVnekJDbnA4WENieml4SEFGR3lOLTRBWWZTWjJkeC04SWJLWDRBRldjMi0tUmVyTHBCWjhzb2dqZWo2eVN3OVFac293ckVOYmVKS3loTmw5ZldMdVVscmg2cUpwNDVqamtCaWFKOEFsVnhvU3BUR0VRdnhqY0NKV05JSXF0Um5GZ0UzbGFYVV8wZUoyTldNODdSemwzWTJkVlpqdElfOU9ZRzR3VWl1?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-5f82e2e13459",
+          "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdG43b2txN0pJTmFqR1hQN2hYeTRaTGRaNmM3a2ViVFFsWl9xS2FmRVd4NnR0d2p6VE5sVHlKaGk2RmZpYy12Mmw4YW5HNndrUEctazZDTEI0MFE?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-26T06:10:13Z"
+          "reportedAt": "2026-11-28T23:14:55Z"
         },
         {
-          "id": "report-977fd96bc7d9",
-          "title": "Two dead after Iranian drone attack on Kuwait",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnFuM1JtRWRtNFU3aVhGYWlUNllTMXIyVkZNR2V0QlF5R3pRdkVjUktFdXc3NDc0RVpKV1BMVWhqQXpaS2N6Q0oxamNHdXlOZmZ4bU5UaDZSbjktc1VmZ1QybzFWcTREVWwzY0RqZ1NSbk5VdjM3YVltLW5nVG12cUpSenNhX0czUFZETGFVZUNJa0NWV0JLOXFDeENwd9IBowFBVV95cUxQa3dBMWhNVnpzSVJjcFQ1bWtvTEp0S2x1TWxmYmF6bkRCTzVCb2RVUHdoMDNFNnM0N2NYcmlFN0RHQ3VKLXZmOEowdjNDTGRTd0xPVFJJRTZUb1FUbWlUc0RoN2NFbF9mM1hBME1naXlSaWdtXzJQOEpxSlZwZ0xKX1daTnpyX2ZyUFNYbTBldUVRWU9fWFQ5LXpEWWVLMUNuX1o0?oc=5",
+          "id": "report-ad53ca5dd2f5",
+          "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPblBTOUdraHhYN2h6a1QzaGRJTGo3TnhCWkVXYjI4MTR1ck9MeE5rU2l3MlQ1bDZQUG9RUVZyNkJ5NE5nbmF2SUlmODNTLWstM0RLVGtCTF83ZTJIUWJZS2N4bmdEcHBDci1OcV90MkJONmt2R2VOUjBzU0ZtdnhDYXgtZ2FZaTYxSkpNOFNxUDNsalY2dWVxWmw5Y0ltYi10UktrODRIdUZXdUdzN0hpb2NKZ21INzTSAbwBQVVfeXFMTkFaRlVpdVd1cW5pWk9XbW5IbTN1MFJ3dHRoanB5eTFiZDVrd0xzSDVUTHdJMVJUZmZobVhBTkowb2UwZUNxVWdZQ1pfTnd2MHc1clVPLUFYSTVOLWlpZ1BIU1VxZlY4MWxKbG51eTJsaWJKaktUOEF4QUhLLVBvM2NxLWhIcWhTN1E0enRIZy1oWG1jVzhvdzd4a1RmN1lpbE1TYXZLSlZkSERGTU5Ed25OeHlHMnU4cHVWVXg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-26T16:00:02Z"
-        },
-        {
-          "id": "report-17393a6aa897",
-          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-27T03:52:18Z"
-        },
-        {
-          "id": "report-0182989b3728",
-          "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-27T03:04:58Z"
+          "reportedAt": "2026-11-29T19:37:26Z"
         },
         {
           "id": "report-d6ada5ca5254",
@@ -3210,6 +3183,24 @@
           "reportedAt": "2026-11-29T14:10:04Z"
         },
         {
+          "id": "report-0182989b3728",
+          "title": "Two Italians killed by ‘drone strike debris’ in Kuwait",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTTJLR040dFNoUlFYaVk0RF9CMUp2d1drUlVYVkNXWGQ4MldxM0VFTE52MDMzTHNXVmpFVEZjeGUteHlCY00zWjFNcFVVX1ZWOWhLSE9GeF9tRGE2bWVVd1l4eHVtY3hUc0dnN19rbVZfN0k4cUtZcTRwQlgzbXF5NUZmM242RmU2UGVXR2tGRHM1RUNOMF9qdVZDTjBFZFZDOWp1blozM3lhU1VXcVhR0gG0AUFVX3lxTFBoVDAzRnVkN1JNUEliazROM0hQamFsWVF0a3lxZXBISlcwOFhoWndKNnlDU1JVMzZWVXM1aVVLRm1aQXNNOU45bnZIVHlqcUg2R2hCbHY4bEtHaEFqS2dmY0RmUlpRMG9MRTZoZTYxMDRLLXhaLWtla2dzNWY1b0xzMU15R0dlVkdJTW9EeFNHYkdRN0RwT2llT2ZWUVlKQ3IwS1ZrRWRHSXdwMUdGZGVkcjF0WA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-27T03:04:58Z"
+        },
+        {
+          "id": "report-17393a6aa897",
+          "title": "Trump downplays Russia, China support for Iran during talks with US troops",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPd256NGN4WEpKSTFrZzlVR21VZl81clNOdVdhUzkzQTktcHhIV1VzaUppUEdxUUZISXFlRmFMaEdCWGlMcmZDMVlfSVZjbTNnMGIyS3NJUlZGZEIxYldYcThUaERlU2xvN09fRE1ta2drMWtuSXRLdGhfdFZqZG9ob2daNmFDV295dENhUlNuR2M3ZDF6UnlMMWRCcXY4MTdkQ2NnSExkUHBLSEV5bWhsd2xZOW8xZ9IBuwFBVV95cUxPa25QTFBRVHdYUE5CQS1aZDlNa3VKUlVYd2FQQTJ1SDhlbXV2LVhJM2xFQkxhN1doYnBUNDJ5V1NYMWNqOFRQV1hMSlVjNjZhVlpvdW1EY2prYkVsVmV1QkFqWHdEZVEtTDdNUDRqRXZyWlZJeVZvMjZDUFNyT1J5ZkZPbTlfNTJmeG5rY28yZDFwMTBDcUVRODF6Z2UwWFZTWFloa2NXUm5vOHFfSWJjODY4VEI5V3dFRzg4?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-27T03:52:18Z"
+        },
+        {
           "id": "report-552a15ce0a0a",
           "title": "Nine months into Iran war, why US Hormuz insurance plan is still idle - Al-Monitor",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3BxSHRSNnpLNzJYS3VxYWpjWG5qclJrTjhiZWVRa0JIU1ZidWlVZno2c2hXNUczX2dCUFJ0ZXFaOFpKYVhwb0NyZW9hd0FFOUI0NUF0TEJsQmdMYktYT0R6ZHBydTBKRXNQdWNGUTdTdXBmZXplYjg2YzBWRUZaMjNPdnl5cFhkX0lKcDFtTnJMTllUQ2V0dmtVVk5LZFBzQlZlOWdVMEw?oc=5",
@@ -3217,15 +3208,6 @@
           "sourceTier": "Regional reporting",
           "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
           "reportedAt": "2026-11-28T10:06:06Z"
-        },
-        {
-          "id": "report-5f82e2e13459",
-          "title": "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DdG43b2txN0pJTmFqR1hQN2hYeTRaTGRaNmM3a2ViVFFsWl9xS2FmRVd4NnR0d2p6VE5sVHlKaGk2RmZpYy12Mmw4YW5HNndrUEctazZDTEI0MFE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-28T23:14:55Z"
         },
         {
           "id": "report-05fb1ac01d4d",
@@ -3237,15 +3219,6 @@
           "reportedAt": "2026-11-28T07:17:12Z"
         },
         {
-          "id": "report-eb761bdeaf95",
-          "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbWxTd24wdUFwYTdDYURxbEFHVGVaLUhiNW9CeV80ak00SFhjTUpsT2pXcExVQmhVc1JjUDlmc0c4Tm9ZV3prSUlRaFRTRTRhQ3cyVUpnblNHT2c?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-11-27T06:04:51Z"
-        },
-        {
           "id": "report-6c4831986640",
           "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0R25ybTRFM3JPNjRTTEE4TktRalNfTl9tMkdWMk0xVlN4OGpJWThkT1dvQ2dvZ1JfQk9FZHVJTDBZaG1IdVJmbTFqdDdJc3BzcEI3RUN0RmZKT3c?oc=5",
@@ -3253,6 +3226,33 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-11-29T08:54:20Z"
+        },
+        {
+          "id": "report-c920803a9df5",
+          "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYjgzTGV5ZzMzOGtGajd1MUlDVHREUko0dTVMbmtoUWNCSjB6ZHFBTnNMZGhDUk5vNjVWY3BPanQtX3VwckZMSHdZN1hsYkpxZklKSFBSUVh4NFg0aXNyOUIwbmhYRmRtSlZKSTMwaVlDZUF5MjU5QXpIck5zRWZra3ZzR0ozZFRGR1g3ZnY2dTVnWGxXZWxqZGdfLXhtNDgwWmRGdG9Oc21KcmdTdlNqOWJ6S1_SAboBQVVfeXFMUFBQckF3WnNZc29lM1FyWnFDYmtFMTlTVHU1LW42cUROSy1HMDF3Y0FIbzJRcE9GTWRDV1ozTlMtcDFsTkVfT0Z4YzdZRlhBREtqUm1KXzhDNkx2eTJfdmI4ZFVWOS15UjNLSWpQUXVtU2txckFpRDhiTW1LZmpWNG5HeDNKYlBJWmk2T1A0UkE5dnk1bGxUMmZQYnBWNzF3c2ZIUHdBZG1jN3A0Y19oT1p3OFYwSndNaVJR?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-29T21:21:05Z"
+        },
+        {
+          "id": "report-4db47dd8f70c",
+          "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVklzNTg2X09TRXd0b1ZVWDVaZmtJSjA2dEd1dmJPZDNUOWZLelZJSlVpNUlfZHEzcGJTWnN4ak5EUmJvVVhZc0oyUjlrUGpzRURCWjRSYVM4dmVCQ3hiZlhMSnY4TUVzLXFTZHJrV2w0Skc2Q0lMeTI4SnhHT1FMNU82ZFBISlNMWk42NzAydE80d0l3c19iczd4ZUN6aXZXLXRiUDZBZUJycTd3UlBldmg4RdIBuAFBVV95cUxQeVZEenJEdmxscFVZQXFuNjFDYjgyWjYxb2J5dHdseHZKQUI2UUdVVndmT3FxZFRvQm1RRkg4Z2lOZ2tqc2k0V3JRSE5SaGJlT0tYdnQtcEdka252WU5GTlRHMC04WlE1c1V3MFMyZE9acUZZUFJqZVU3bjJmNGFkWXRpLWp5a3RRWG55aGtaYWFBd083T19rOWNNUE41X19WbFM3bUtVMXhYZUlCZzc5cXY4aC01dS1w?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-29T14:10:04Z"
+        },
+        {
+          "id": "report-5a0143c86b67",
+          "title": "Tuen Mun fire: Blaze at Hong Kong warehouse triggers probe and inspections",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UdHlNbTJNN2Eyblo3bzg0T0xpSFNWLVpDV3UzcnV0Rk1ORGpjMXp5aS1Ld2Nqa2pJOFRjZFUwYnlna3JjMlJUa3E2Q1Zlb05CeTBlVWpXcFc2SE0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-11-30T03:06:39Z"
         },
         {
           "id": "report-77fd8df98793",
