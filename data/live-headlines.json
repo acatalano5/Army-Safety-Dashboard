@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T01:57:54.278Z",
+  "generatedAt": "2026-12-01T06:08:45.579Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-11-29T22:41:45.265Z",
+      "generatedAt": "2026-12-01T06:08:45.579Z",
       "cadence": "daily",
       "items": [
         {
@@ -19,46 +19,6 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
-        },
-        {
-          "title": "Marine Corps MV-22 Osprey suffers engine fire during Air Force training exercise",
-          "url": "https://www.militarytimes.com/news/your-military/2026/07/21/marine-corps-mv-22-osprey-suffers-engine-fire-during-air-force-training-exercise/",
-          "domain": "militarytimes.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20260721T174800Z",
-          "pinned": false
-        },
-        {
-          "title": "Navy suspends search after MH-60S helicopter mishap; one Sailor missing",
-          "url": "https://www.navy.mil/Press-Office/Statements/display-statement/Article/4533332/us-navy-suspended-active-search-for-a-sailor-assigned-to-helicopter-sea-combat/",
-          "domain": "navy.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260705T150000Z",
-          "pinned": false
-        },
-        {
-          "title": "Navy conducts safety review after Blue Angels low-altitude flyover",
-          "url": "https://apnews.com/article/hegseth-blue-angels-military-flyovers-safety-c2601ce50f433996c919464f1de7985c",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20260716T220900Z",
-          "pinned": false
-        },
-        {
-          "title": "Mishap Investigation Process",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pNG5fOERfZDVMSVZBamZ4d19yNlFhX0R3YjM2d2lYek1BUDRBc3lmWkgweHl4bzhBZmtlZFpyWU16RDJmYWlsZVExVDV6RkxNQ3h5OFZDSVRDUGdPdW9OekF5WkUtSnM5Z0EyUg?oc=5",
-          "domain": "safety.af.mil",
-          "sourceTier": "Official military source",
-          "seen": "20220426T184310Z",
-          "pinned": false
-        },
-        {
-          "title": "US Army Soldiers Intervene During Crash and Knife Attack near JBLM [Image 3 of 3]",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWJHdDFRN0k4aGVaekpLOFRIWkpKSWVMdXV0X0hoRHpMVXRxc2xuRFZyVm1KR3dEQmlTRFZfV2dpN0lmZUlGN0xfYzdZbUtJWnJBSnFST1VUMTB6cExMQmp5djAwSGxVLU5nRUd0TG5xSGtLb1lfRGdLYTA4dlZaa3l3d3d1NzZ0RDBMZGNwdEJ5WmF4SGxzOHA0MWJLZWlHQ0dWd2hVc2c?oc=5",
-          "domain": "dvidshub.net",
-          "sourceTier": "Official military source",
-          "seen": "20260710T070000Z",
-          "pinned": false
         },
         {
           "title": "An overlooked WWII battlefield, missing American soldiers and a fight over the land they defended",
@@ -77,99 +37,19 @@
           "pinned": false
         },
         {
-          "title": "PLR 25-041 – PMV-4 Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDY3RUQ1eHpBOXJGbnVKcUZtdERwQlBzVm9tN1ZxVF9ncHBsQ0dJSllQRl9hNjZ2NFJHdmptYTdPdmpXYmE1bzlSM2RCeEFDWnIwMmZaUl8wRWpxUS15N2FBdkJmN0NodlBFZUZYeGFiRTJ0ajFyM1FacVdOUDBIU2F4Sm1Wdy1vY2hxMEFRNmdoV0JNS3VROUthM3VkQ2RXenkwRldDcHUwQzVRZDA1Sy1lWTZ4dzdoVzBQOWVhVjJrRDhUemZIamd3?oc=5",
-          "domain": "safety.army.mil",
+          "title": "U.S. Coast Guard Releases Major Incident Investigation Report into fatal mishap On Lake Of The Woods",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGFmZWNQMjNmTWNvWUgzdVpuSHE2c1pUc3ZPWXcxYkRqQjlteS1wOFJXNl9EUUlUWlExRS1ZamZxSzZkTjNyYTNoaE5YVk5YYWFLZGM3aFJ1azF1RldZQWRxMTFTR1VLVDhRQk1WOUlnOVFQYm10MjVDT3pwSUFWY1R3VVdOOHJaaEZDYmQ2R0dXNjU0SDhhN3hPTTNFUFJWQ2ZVdHowNFhpbUllR2YzMjhDbEo4aTF0TUNPMGxFR2RjLTRMYXZieC0tV1ZKT2hXaUpz?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20250311T070000Z",
+          "seen": "20261119T080000Z",
           "pinned": false
         },
         {
-          "title": "PLR 26-066 – Motorcycle Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0FtMnUxYXlRMGRxQy05N1FJZ1NOR2xrVmUxNVhYbjYtdDFJYjhZRzNQamU1ZWhCaEI0NTdXczJ5TVVkM3V2LTVONlNST0d6QzN2TFl2UWJ4SEhZNGlWRWtOSlBwamdoRU5nS3VMMm9hN1BnTFRJZ25YMUVJclU0UmZtMDBOWEpEdnJpYVFVd2xYVnJsMHNoZFZjOXZMeEVoV1VxNFNMQkRQS3NnNmVHbTlnakhZdEdabkxIbV9Pd01FelhHXzBsbkd6NjJKNG01dkFQTXFuYzdWeHB1UXk4?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard suspends search for woman near Panther Beach",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUNiVXJTY1UwWlZiT05yQXVSY1F1Z2VGODFXenkxb1cwWExzMjV0Q09YMXQwM2QtN3V6cVhsenR6T2dzZGlBUTNnVDUtRnRRa0JkNXlPcVdqdjltRkVieVlibExrMkZwbHNob25yc2FrUEhZVEhINWtoLTI4MlVjblljRFpXTkt6UTFOOTZybU5ZWUhCM1J4VXJORUU2eFFfVEpoaE5Yb3M3OEdEa3VzRFRWSFo?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20260917T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-030 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNnJlUzFIWV9mYVNZYjlETXZ5clhhd3U4alNjT2FqblRRRjlVY0pmT2xHUGRFZmRFV2VZYnloeERNZW1WdHhpYm1hUF9lb2lIWG14eVhVZjlWM2R5RXZUUUc5eWhRTXhWaXlUV0MyZkZxS2tGT2RDOTRfVGtqdy1jb0Q4Z2Z5dVVWZW95Ri05dmpkZjQ4cTlPeWRsMXB3UGVzUU5DOWxIQTQyVDhjTm1xcWxUaV9kak5FdzlMd1JxTXE5S0lETDhVOEhjc1JnU3BR?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260507T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-011 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORGQwc3FWSXNJU2xCUDV6RTNQbEJZanlpMlpEdXQ4SzJSX1pyZ01iRnF0Z1FKdjFLM1lZY3Zscnlnc3ZCblNPTC0wU2NyU1BNR3pDTFFUM3BXMGhyYUktNzA0ZjdhSHUxTDFmS1dqaTFVYzVxbGdrSkZ1TUQyeWwtcmFlbTE3dUE2azJrQ3pJaE9yb2Iyek1KalZMaUtBMklUVzFzdzRJTDZyWmhnNjhvMmZwRmhjaHZKanNtbUZBRk1VeUczejcwVmo3bGlPaVVQ?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260114T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-053 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTF4dFVXQUVUR01mU0dsWUVZcVZmRXJHQXpFUTU2NTF4RDNOdGZwYTg5WklVNXZ4T1Z4ZjJUT1lYYXZfcm1sMXgxVTNKZGFLNHZTdUczVHlrWUM0UHk0Y0tKcURRVjJIalAtTTBfNW5KTjRURHdyRjhSM0lYelNGYndiRHNMVVFOVkh4bk9Vc2lpUncwUUpIT2duNmRCWUxpTUZOQ3NKQ3BkSE8yVnVwVlhRdENVS2lxUk5xOS04eHQzdkIweTMxM0JybHlhSTYt?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260730T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 25-021 – PMV-4 Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWk1zNzFJTUhnQVhXaGUtOU1mb2x1ekdNMFBFZEVYYUZWcnZhMzdTVGNkeW5MTHJpWjNiN2pwUXlQVC1TTVpEVWVySHMzd3hjWm50QkNXc0p0dVBpUFlFd29FN1h2aElMQ2FjY3lRV08wYTBPUi1lRS1iUG5QU0ZyWnhvZVJzSmR3OEZuQjFLWGNCQW55cUNyekh3aThGeHV1Y1dFU0wzSmVVb2t5c2Vsc3NFcGhUaEdsUE9ZRkhGelR5QXQ0OEViSFZB?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20250107T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-028 – Motorcycle Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmhMbDFqM0sxM1JXTU1YeVJidG1XTlZPcXk5WmJzTDliRUNnbzdkNmloTWNWeDhQeUFnMTZuT21NV2ZTZnBmbE0yQ2tscFRnNUx3SS1rdTZ0QjlaQURhZWRFUWhhOUQ1Q2VZVzM3LUg0SjAydkxJVktZQW5QcHd5b2RNRkZxRjJoVWRqV1F0dzFrQkpBUnV4dnNZRi05d2VtLUJBWDVWdVh3eDlHRnE1eHUwNFhwUjZqVnNvZ3czMW9kV2lta2NsXzRoY2hJdGQ5?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260422T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-058 – Motorcycle Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWmpneFNockM0RGc3eXoyVXRKQTlGTy1UbjE0alF4RjdCdFJnRDFIVlJSVU1WRDlzOERNeDI1eTlqT3FDRGdtTTN2VGxhZ1FaQW1qZjEzejhkMTJOVnlPaUNWYmd5THg4S0NvalFIQXpzbXhrMUVCMzl4d1QwNWZ6Qk1lVExFTVd5dEpBMncza0lucTR4WERibTh1QTR2YmdNQXdSZm9KbDl4dVZRcUhwSVplMGV6NFp6UlZkZFctcFJxMDZHYlgzX1NDOENTd2Fa?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260820T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-056 – Automobile Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSEZnUzY5SU8zcHRPQldIUWxsbU5TNVIzTDQ3UXJ6ZUpjWFJQckVzd1ZHT1AtaDRxU0hySnd4S2RIYjRfX1FVbVRhM01iYkdCMTVmQlZzQjFPMkVDeGdpQkxpVm1MUzN4US04cV9wU3puV3ZtWGQ0aHNjMlJmOWtTVWtNRlVfb3lQOWtxYXc4anRZejdaZnJOSTB4aGw4cVFVVGRsVWFOMWVjZU9BYzVUemNoSkd3YjBObXhqdVB5Yk5FOVBmYU9DTEtCSWlmWkYyMGlHemZmaUlZSEIxWXBN?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260812T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "Class A Mishap Class B Mishap Class C Mishap Class D Mishap Class E Mishap Class F Mishap",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNk4zbWRZRV92VFZLeVp2cUVIcWpoVG1vSnVfWmowYjAtcDhzVEttdTloMnh1LUd0WEZ1cFFORlJOSDdxckxmal95VzZPR1p1WmdNZDFKUUJvNDM1UERqSzlDMUtrNVJOakJ3WE1JWUtXaWtiRkJ2OEJGcGJNSmpKSjFxd2JJb1BvUDlpM2hOeFNMbWJqZlp2eFl3ZVB1SkZkMXFqUWkxcVFrN0RFaXZtVy1FUTFzdEdiSzVibFNFLW5SOFZsU2Nz?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20241017T020231Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-007 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnVYQXBjQ1NSVnd0dnJOV1dOUEU1eHd4Y0JrN1JXMll3RlBra0owUHNXMmtZUzhDVkVrQmZoLVlhb2lweU1ZMWwwenhjd3YyVkxvdGhxM1VIc2t3T0htQ1lZdWszdGZaUGVNanAwM3hzYkxERGRsMXF0ZWxHa3QwUWtHQ2M4THYtS2ttRkJVYlBIVmdjbkRzUTlXSEd5emxpOGl4cmR0NWgwa3JrdzR2SEtNRDBlU2JUUEJJb0FfbVBIWkt0NnJ1TVJCXzZCQ01N?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260113T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "FY 2026 Aviation Mishap Mid-Year Review",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNWkyMi1rTG83V2hhUUo2ZmlGVDhPSjMtU1pmNE5Ya0liSHoyZURYMnZxU2pDY3JXdWtVX2paS3E4N1g5UDdJYzFRS2VoMThjOHBPUl9sU0VIeDQ5c002bzZNdDRGdG1vSHFnXy1NWDltdURPcXR1azFvVk53QTlmZTZxZVNUbkg5a1lKVUV3UlBpVldnT0xpS1QxVkQ4aGpPaGUzLVBHU3VpNFZQcmVJ?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260718T094846Z",
+          "seen": "20261110T080000Z",
           "pinned": false
         }
       ],
