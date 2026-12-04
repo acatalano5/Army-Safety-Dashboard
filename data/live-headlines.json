@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T20:48:00.747Z",
+  "generatedAt": "2026-12-04T22:45:25.581Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-03T17:30:27.396Z",
+      "generatedAt": "2026-12-04T22:45:25.581Z",
       "cadence": "daily",
       "items": [
         {
@@ -57,7 +57,7 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
-          "seen": "20261115T080000Z",
+          "seen": "20261129T080000Z",
           "pinned": false
         },
         {
@@ -66,6 +66,14 @@
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261202T203251Z",
+          "pinned": false
+        },
+        {
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kWTFUY2I5VmNNanZDLV92ZzlKcmRtZ2I4NDVxRGZZVGt5TWdVbFJBVXZ6M0NBWWVvVUN1SGVaVjNuNGhPXy1yS1ItQkVxQnF4Sld2Z051QnJZeHNETk5Cc0pmRTBwamZJRldzbEF1aXJCQ19MOEE?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261203T171134Z",
           "pinned": false
         },
         {
@@ -86,6 +94,24 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-ec4b91349f36",
+          "reportDate": "2026-12-03",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Aviation",
+          "event": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kWTFUY2I5VmNNanZDLV92ZzlKcmRtZ2I4NDVxRGZZVGt5TWdVbFJBVXZ6M0NBWWVvVUN1SGVaVjNuNGhPXy1yS1ItQkVxQnF4Sld2Z051QnJZeHNETk5Cc0pmRTBwamZJRldzbEF1aXJCQ19MOEE?oc=5",
+          "sourceLabel": "news.uscg.mil"
+        },
         {
           "id": "auto-69eb2938d9d1",
           "reportDate": "2026-12-02",
@@ -120,6 +146,24 @@
           "sourceTier": "Official military source",
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZUJUSGZLVkk0cGVSUFZTZmlrYlAwTjNLX3Y5ZGowZ2xnajZqWDRBNXJ4cnZnOVp5S0pQYWxqWjhBbUJLUW8tdVdKb05BVmxYZk51ZFpuMlUzSGxESHA1UEt1Y3NUbU1LSUZMOVJTdGs4UmNiRXhkbVc4NElFR0NLOFdzQ1pGcTR2Y2VjRDM2N3JWOG52RUZVRU9JSHlsY1hyU180Q0pSVEhGZTdxeWM2VUhFUjdwd1hfNmliTnV3NEtVMTN6a0R3c3pGU09BRGthS0RQcWdTWDBYSUltUTRB?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-a349404d1c85",
+          "reportDate": "2026-11-29",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "Mishap Investigation Advice",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "sourceLabel": "safety.army.mil"
         },
         {
@@ -193,24 +237,6 @@
           "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
           "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaThINU1nYndITVJtZHBzMDlCVHYyV3lDdDhNQVZEc0J6cDRoWVV1Y1NRTl9qN3JyajBoSF81UW11a1JsbW1NUWp0T0NlUV82aEhzNmlFYUhrYUVmZGhmSTFmQjBuRnNJMGV4YVEwZWFyME10WWttVzZ1UkYzQVNMREptVnFrNkRBTnlud3luenMzekh0U29zUjlrN2lQY0JpTHQ3LVZYb1pGcWdfYno0a0dRRQ?oc=5",
           "sourceLabel": "apnews.com"
-        },
-        {
-          "id": "auto-a349404d1c85",
-          "reportDate": "2026-11-15",
-          "dateBasis": "report discovery date",
-          "branch": "Army",
-          "department": "Department of the Army",
-          "type": "Other",
-          "event": "Mishap Investigation Advice",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "OFFICIAL INTAKE",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
-          "sourceLabel": "safety.army.mil"
         },
         {
           "id": "auto-dce6037e2d3b",
