@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T20:28:10.931Z",
+  "generatedAt": "2026-12-05T22:28:50.338Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-04T22:45:25.581Z",
+      "generatedAt": "2026-12-05T22:28:50.338Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,11 +21,27 @@
           "pinned": true
         },
         {
-          "title": "PLR 27-007 – Automobile Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZUJUSGZLVkk0cGVSUFZTZmlrYlAwTjNLX3Y5ZGowZ2xnajZqWDRBNXJ4cnZnOVp5S0pQYWxqWjhBbUJLUW8tdVdKb05BVmxYZk51ZFpuMlUzSGxESHA1UEt1Y3NUbU1LSUZMOVJTdGs4UmNiRXhkbVc4NElFR0NLOFdzQ1pGcTR2Y2VjRDM2N3JWOG52RUZVRU9JSHlsY1hyU180Q0pSVEhGZTdxeWM2VUhFUjdwd1hfNmliTnV3NEtVMTN6a0R3c3pGU09BRGthS0RQcWdTWDBYSUltUTRB?oc=5",
+          "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+          "domain": "reuters.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261205T091026Z",
+          "pinned": false
+        },
+        {
+          "title": "Air Force F-16 pilot rescued after ejecting over Strait of Hormuz",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0lvQTdadUlWa041NTNlT290S1ZzSHdtYTdydEdnamN2V1FXS2xIV0NKQ2hmb05tbDNmVms2RDdiclBsbm8zRFEwbGJQYW5naTBjeUYxV3ZrMzZpS3NGeXRJRnZjaHZvaVJSdmRkNHVYWTdOMlpkSnBUME9TSFJpYXY2VF9nV0MxSjNoUEJ6T2xRMlU?oc=5",
+          "domain": "stripes.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261205T050149Z",
+          "pinned": false
+        },
+        {
+          "title": "PLR 27-009 – Motorcycle Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
-          "seen": "20261201T201409Z",
+          "seen": "20261203T080000Z",
           "pinned": false
         },
         {
@@ -69,14 +85,6 @@
           "pinned": false
         },
         {
-          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kWTFUY2I5VmNNanZDLV92ZzlKcmRtZ2I4NDVxRGZZVGt5TWdVbFJBVXZ6M0NBWWVvVUN1SGVaVjNuNGhPXy1yS1ItQkVxQnF4Sld2Z051QnJZeHNETk5Cc0pmRTBwamZJRldzbEF1aXJCQ19MOEE?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261203T171134Z",
-          "pinned": false
-        },
-        {
           "title": "U.S. Coast Guard Releases Major Incident Investigation Report into fatal mishap On Lake Of The Woods",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGFmZWNQMjNmTWNvWUgzdVpuSHE2c1pUc3ZPWXcxYkRqQjlteS1wOFJXNl9EUUlUWlExRS1ZamZxSzZkTjNyYTNoaE5YVk5YYWFLZGM3aFJ1azF1RldZQWRxMTFTR1VLVDhRQk1WOUlnOVFQYm10MjVDT3pwSUFWY1R3VVdOOHJaaEZDYmQ2R0dXNjU0SDhhN3hPTTNFUFJWQ2ZVdHowNFhpbUllR2YzMjhDbEo4aTF0TUNPMGxFR2RjLTRMYXZieC0tV1ZKT2hXaUpz?oc=5",
           "domain": "news.uscg.mil",
@@ -94,6 +102,60 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-9ddbb59ee6ef",
+          "reportDate": "2026-12-05",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
+          "sourceLabel": "reuters.com"
+        },
+        {
+          "id": "auto-2a1fcd971920",
+          "reportDate": "2026-12-05",
+          "dateBasis": "report discovery date",
+          "branch": "Air Force",
+          "department": "Department of the Air Force",
+          "type": "Aviation",
+          "event": "Air Force F-16 pilot rescued after ejecting over Strait of Hormuz",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ0lvQTdadUlWa041NTNlT290S1ZzSHdtYTdydEdnamN2V1FXS2xIV0NKQ2hmb05tbDNmVms2RDdiclBsbm8zRFEwbGJQYW5naTBjeUYxV3ZrMzZpS3NGeXRJRnZjaHZvaVJSdmRkNHVYWTdOMlpkSnBUME9TSFJpYXY2VF9nV0MxSjNoUEJ6T2xRMlU?oc=5",
+          "sourceLabel": "stripes.com"
+        },
+        {
+          "id": "auto-5b665d24691a",
+          "reportDate": "2026-12-03",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "PLR 27-009 – Motorcycle Mishap Claims One Soldier’s Life",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
         {
           "id": "auto-ec4b91349f36",
           "reportDate": "2026-12-03",
