@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T22:45:25.581Z",
+  "generatedAt": "2026-12-05T07:42:10.497Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-04T20:48:00.747Z",
+      "generatedAt": "2026-12-05T07:42:10.497Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -2815,7 +2815,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-04T20:48:00.747Z",
+      "generatedAt": "2026-12-05T07:42:10.497Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -2824,14 +2824,6 @@
           "domain": "cfr.org",
           "sourceTier": "Structured / analytic",
           "seen": "20261203T143554Z",
-          "pinned": false
-        },
-        {
-          "title": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261201T023631Z",
           "pinned": false
         },
         {
@@ -2883,19 +2875,19 @@
           "pinned": false
         },
         {
-          "title": "Israeli settlers target churches in attacks on Palestinian villages",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzdFTndTN3JRRUNidXFKUnJKX193dm9FMWgzNnFQUXBDNGZaamhvMW1DRDBrZDRPQVRyTWxVc0N0M212Z1NxSi1rLVhUUU1kc2hCM3lBV0J6M2NHUjlWaWlWU0IwVGRWNlRhdlA1MzlEeDJvTTBTNUdMWVJhVjRiVE9KVzl1T3c2NndVb1JOdE5pbDlaYi1GVHg1aDRFNEdRUllTRGduZ1hXTnpU0gGyAUFVX3lxTFBJbjVMMUx4UjVzWjhHTzdHTjVGbGRuZ1c1TE1uOFB3a2Q0OE9XcmhaVHN5ZzNrcnR6NENuYVFGWm9PeE9QQXJhQ1QtRXowVUljZ01tQS1rYjV2UnRkc3owelcwOWFMMWNYMnhWcHJpdTlhV2FxZ29tbkhVUVIyRWcyQTFpbUhhRHJsWHR3UGo3RWl3T19sNmxfT3ptNTZTZVJpaGpPblAyaTMxdkhpVVhOVkE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261201T141137Z",
-          "pinned": false
-        },
-        {
           "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUdManV0UWtseU9KQUhDb05TOHBIRklZMU90M2NYc2NlXzV5OWl0V0pBOEpCdEZYdzVvbVh3aS1yZ3JVTVc5c0RSVFVzc3lCNm5fZDlIeU12TXpKS1FFUjF6cy1Ob0V5ZVRpLUI5TnBZdnlsMFpjUEx6cWdsTFZvd0N3MXZ0VGs1QkYyc3dVSkc1MVZEcUNzWlJ4elBGSUFlUkZ5aUdRUTlhNW1m0gGyAUFVX3lxTE9vaWtSN2hnU2NaWHQ3UGpVTlR2SWVETVNESlhIRXRGYzhxc2QtNnRoTmtVTU55dERITF9QX2huN1ZCTzRDd1VyWXc4Y3dXOU9YN2p4cC05NzUxRGZ2WXFzQkRjMllhNm9VeTNBX3NTcXRpbUljWWZGeFFYVXAySnVWVU1JazIzVGZCMEtXSEo1eG91dWFRMFQ0Znl0ZVNxanlvRkhZUTlUUk9oekk4a0lLTkE?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261202T160413Z",
+          "pinned": false
+        },
+        {
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTlxSm9JWk9GLUMtQ2JIMDRlV2hUMDAxaS1PVmkxRElZYkVhZF9LWFRhUTZMa2hYcHR2Y0VEUU13b2ZYNDgtRldBVFNEaDRzWVl3UmI5bnVsbTNJYThHcnBSckhqU1ZyVkJFenR1Q1lPeGtBLUU1UVh4QjVDUVNFRnYyMVZJZFZBWnpJdHAtRGFadjR1RTl1REZoblBXZzZudG9sYWJsVUlZYWZsbGEtWGdtb9IBuAFBVV95cUxNVkEyQk5naGlIb3ZQY3JFRENiZVEwcDBFb19sMnZVUC1udDB6Mm5CNzFrYjI1NWoxSUJzX3lhZHBaN1BOaHhNT3c4TnRKTVVaMldQdUJTSW1UTTU2N29vN29RM2oycXhFbEx4OE1URmlkVndQY1ZDT3NnbFM1aXhMczF1X0VrMWpSS3hNWVU4bkNScjBTNEstZzBXMnRiUm9BVmR6cU5nQWlwcUdubUhQM08tR25NdWFP?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261204T200847Z",
           "pinned": false
         },
         {
@@ -2915,22 +2907,6 @@
           "pinned": false
         },
         {
-          "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261203T025100Z",
-          "pinned": false
-        },
-        {
-          "title": "Lebanon arrests Syrian general wanted by France over 2013 chemical attacks",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDV4YVVaaHM5WnRTb2kwZzJMTmVfR05qSXFNZlV0akUxdkJfNGd2djU3OHI5MzkzREZSaHJkWi1faDI3WGM0UTctamNzZ2dydmJCYVUzSTRLbU5jd09ySndkQTFsaUFmcXpLbHN5TlF1S3FhWXZfUWpkRTB0NHBCbU5XQ0VTUGZMTW9udGQyb3NONEhFUWJBUjBzU3diTzZkVVFLTHhWZnVzZEJ5Sm1KWC1Na9IBuAFBVV95cUxQeGR0MVNESllRdWNUY3VqbUZtVHU4VXMtaVpTakZVWGhfd0NGQUpEblJVVkhGTXQ1X3RneGhzZ2xEbVdJbkpqa1dIYWE5QmlZSVh5ZnA4MDZsdU9UQ0E1NzVHc1hVS19VS2F6SDBTai1FSC1NdWxoNjFoY0Y5MWhWRks3SVJHWFRIcmZxajZNRXpSV1dSZEtqUzRiVXNUNmYtQ0ZhUTJDdnc3bTFKTWdWbEF3MExNNVBR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261201T013804Z",
-          "pinned": false
-        },
-        {
           "title": "Moment missile hits central Kyiv",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTHlvZDJTbUNRdnFvV2luZUF1OTNZeTdoMUkyM1NXcExMdWFpc3NCb0JLQ01OenEtaExtMEVVWHhzYmF2Nl9RdklPcTdnZkNIeGZZNC03ZGpVSDZvejV0UEFQRjRPVjYyZG44LW9xQTZQWGMxRVRlWDRwbk5rS3BwVlc1SktVRVNrWjV30gGQAUFVX3lxTFBGQWRFdW0xRGJtajVtRU93WE9oYVpYalFMY1FrYjlxYVpLVEpPVzQ4NnFhVTZLZVEyekM5Q2dLWUVFTGwybmZ4LTlzQVoyczgyQnlZTThSenVocUhKM2NFR3k3NmZtNS1rVGVvbmpXeUd2MGdVaHlkOGhaQ1dXaFVJc2JOMVBKNzZqS2Jha1I4UQ?oc=5",
           "domain": "aljazeera.com",
@@ -2947,22 +2923,6 @@
           "pinned": false
         },
         {
-          "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFVJa1g4Y2VCblZvVHBqSjc1cmpRb0RrWm5MZDE2SXRZVG0zMWNrZUd5RjkxcENJRlY4YVg1dXFnZjd0aDhsS180UE1qemxwcjFrVDRkVVhjY2NUdUNpNkJmSnV1QmJESHFsM2ZkamFtQ09RM1pwbC0wNmRfaVU3LXM5cVhpRWE3Ty1qbU4zS1BvZ2ZwREdFeEljTGdKVjVkaGc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261202T000500Z",
-          "pinned": false
-        },
-        {
-          "title": "World War Two veteran codebreaker dies aged 100",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzWldrRzVaa0NYaWMySG5WalhURzc4cmZMNGktbG1CRlduZFVYUU1HYkZYMXZ3Y25pdk1PUGZQU1dlYVYtNHhkZG5oZUpKSlRjVDYwQmxuMmFmeXc?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261201T132919Z",
-          "pinned": false
-        },
-        {
           "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXJwOGg1ai1JS3ZIQWE1aTBzeENqRE1vOWVkMkVwd0oyOUd1Q20wa1FCQVBDalY1eTZyX2wxZFVINU1lYjF1M3Q5TW84S3ZyYVZCVWh3blpZWGdXZUg2eFhGcGstTUhNUzZyU2RBb3pyZWhTeTlVSkl0TkM5aEpmYkpzNzRMMGhLWVA1dkdNZVcyNVQwZzN2TVFrbzExVDRDeXRkWnRqZXpRdEdK0gGyAUFVX3lxTE0tanJQREpkR1J6b2ZRLW9TdkFHQ2RqQVBNNUtQOWd0Q1F6Z1piT0ljOERVS3JsWTQ1cE93ZHJGOUh3ZFFjalZQUGZkaENNX0Nfd0I2bk1WWXdxYVB6YjY2RzdiVm9TRldfa04xcEVONXhmNWw1Ri1nSXBUdHllRWFvZU1QNEdDWkhHUDRXbWRfclpwZ3licjJfRkZpRFg5YjYzcGFnaEFLeXY3YlZkdHNOZUE?oc=5",
           "domain": "aljazeera.com",
@@ -2971,27 +2931,43 @@
           "pinned": false
         },
         {
-          "title": "Victims of Rodrigo Duterte’s drug war watch his ICC trial",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNEFLZ1VCTkd0bXdaaGNvbjNmNmtMRHVDNjJubjFMczk0VWZqSUJYYURmMjJvYnNFV1RSbVFTeVFpeV9GZU1hYXBJdkxNUFlrYjladHA2RkMyU181T21Bc29jYWlyckd3bWRiN3l2ZUpZQ0pDaUVvSmZmLWV2LVZIODBtUTVhYnVzdzZLeDhGS0xxcVNDQWV4bzN3ZFVrd1R3aExqRGxTRGNGaU3SAbABQVVfeXFMTk9qaThGU01QWU5CZURqM3hLNnhaT1QyM2ttcUZHcjgtZkpWNDd1QUNFMEhFZzNxZVNORlVieHJkcFh4bWVwZm1jcy0yeDhnWVhxY3pEblVpZjdQVDJ0eDgyUDFSWFRXVjlnX3hnRnNwTFlyZWJHTjVfTHVoSDcwMm1PMGlzQWE3bVhhTHdId1hBQU5QaGhGSjV6Y0ZKcHdjSVV3TkhyME1kNXd1ZEVzb1I?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261201T135949Z",
-          "pinned": false
-        },
-        {
-          "title": "Series of car bombs shake north-central Mexico as cartel turf war rages",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OYWgtOHdRdFVGMmllQW1UVjZGdnUzY3NDU1NCanNlamxyYW84ZGtKc0E1anFWQ2p0VU0xMWJEMmtGMnNlTWhfYUw3aS1SVXFlZ2FnbXhqVFhDelAzU1JxVkFjRGZib2JlRDByTWthS081ZGxyWWl6eDRuaw?oc=5",
+          "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFVJa1g4Y2VCblZvVHBqSjc1cmpRb0RrWm5MZDE2SXRZVG0zMWNrZUd5RjkxcENJRlY4YVg1dXFnZjd0aDhsS180UE1qemxwcjFrVDRkVVhjY2NUdUNpNkJmSnV1QmJESHFsM2ZkamFtQ09RM1pwbC0wNmRfaVU3LXM5cVhpRWE3Ty1qbU4zS1BvZ2ZwREdFeEljTGdKVjVkaGc?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261201T233300Z",
+          "seen": "20261202T000500Z",
           "pinned": false
         },
         {
-          "title": "Global News Podcast | US concerned Ukraine war threat is growing",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qekp4N3ptejVWY2J1Sll2dlVFZ2Q0VlVwUVlLbkx0UjRQNjNGTlJnRUloVHIxWExZMHdZOHJZQnJ2WTFNV0sxdk5HTDQtZWFT?oc=5",
-          "domain": "bbc.com",
+          "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
+          "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261202T195832Z",
+          "seen": "20261203T025100Z",
+          "pinned": false
+        },
+        {
+          "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVlHOEVRci1xekM3SkFsUnFFaHhMOUN4Z3MzdUxuRm43eTlwek5ZUXdsU2xSU2hiS3FDcmpGUEQydTFQVkd0OFBtLXoyMnN6d1VMaGM3Y2hwMjlnamh3MEtTS1hYNzJ2N1BiVmUtaEhjVzg3UDJpdkxYQkNscjlRSFNIWFZ4c3c1M2oxQ0ZORDJKR0lhdGg3VjY3WWpZWWtuVlFNNk1oaTN3Z1JReTFQWtIBtgFBVV95cUxNbC1fYXRTNUgwWkNscE8wS1FWMmZGM3kwajEzcEhCVlVYVFRGdl90a2FqVmZzWUNyTmNZaXpLQUVVbVJNYnJMazFDdzFvR3N0ZEZRSDd5S1FoNTNsQ3FpanhYTVp5eW9MbVBxQy1lc2NtWDk2VXBGa1l0RllGS2Z5WlVDblI4RGl5bkhCOU9XTUhUNmRpUmlLakhKeUdtZUVNdjI1R0hGMXZFdDJ5UDBycHYxME1BUQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261202T215040Z",
+          "pinned": false
+        },
+        {
+          "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFJWTkZRY3NqTm41Zmx1MjIzTEdvT1NWemhrWVhuSGw1eHJ1d1dwdmgtNXdIeTJRVFpjYXN3T3hMUFFyTzE3eFhNa3lMSFlJbm5VektIS2NFSjRnaWV4a3NjNC1jbllmUlBENjRpSHZEUFNvcGF2YkRLRlVyWTBsY1FlblpnV3NkQ3NXNU5CVE5tVzJHSkFRRlpKcEVac1UtMTBKRmZIZ1JWYzDSAbABQVVfeXFMTmxVbHU1SzdYWjRuQlNQWDRBTC10bVM2LUNJcnRKYUt4eEpkaHVERm1IbUVFbjBpNE80czI0VUc0dUFLUkNaQXplZjRBd2t5SzlKXzY0VlRlTFlYalpxcmlqbU0tSEM5LUc3TEtLWlNEMTczdWJMX25oZURRQXRyV0FTeG5PM3VDc0VpOFFaaF9fSi12UV96eTZJMUZMWkxkQU9QX3IwM3NfeUYxblFUMVU?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261204T203620Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261204T013000Z",
           "pinned": false
         },
         {
@@ -3003,11 +2979,35 @@
           "pinned": false
         },
         {
-          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+          "title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxRQmVpdjJLWFhnTmJZNzR1ekZJT2E2ZGRMaEhaUVNSbmFNdXZhYTFOT09TSzZ6OVpRNk5TNElxTHZCQlpMVVVSOEJyMzRPMTVnZE5GQTRwUWU1bGVfYWQwSUdkNUtWTTltLUVxS3Ztd3BtM3NjdzJYSjMxTWRhT2Z2SFJUb2t6SmFGM0lWcFBCbk40eDR0Z2lvMG1TakM5eUZmaHpyckVqYmFE?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261204T013000Z",
+          "seen": "20261202T141400Z",
+          "pinned": false
+        },
+        {
+          "title": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXNIODctYlIwTDk2VTBfTnZPS3ZWcTI0dnluM2VOZ0J2ZkgzZXpGVzRYLVZYR2FxMDZ6ZjlMM2ZrcXVnVWZMRU11UHk3WUpvcGdqU1NVak1lN2YwZWNCOFQ1REx3X3ZVNmVGSVlNaVB0VHNkY1ZLM0Y1bWJVcEZrZ0dIS1RSeWZaaTdWdENEcnZCSWtZOVFV?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261204T154100Z",
+          "pinned": false
+        },
+        {
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261202T171100Z",
+          "pinned": false
+        },
+        {
+          "title": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JNYkR0OVlTT0IxelJXbUhhQy11R0Jvdnk5Y2F3N2NQMENmZV9kT0JZV1V5TjJvTlJXdXpaUVFGb2tuS0RVQ2hrck95dmR5b293Wk1DMFFyTXZWTVFib2ZSY01PSWZkcW9abGlJYmUyc3dLYmVUdm5XblNKODY0YmdJRGtpM1BrRWZiOFNXd3ZrUkl2ZlNzZzlPcWRZakhfSnR0YlI1eU1RX2c?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261203T144145Z",
           "pinned": false
         }
       ],
@@ -3020,15 +3020,6 @@
           "sourceTier": "Structured / analytic",
           "confidenceLabel": "ANALYTIC REPORT",
           "reportedAt": "2026-12-03T14:35:54Z"
-        },
-        {
-          "id": "report-9b2b3cbb46ae",
-          "title": "Netanyahu pushes for renewed strikes on Iran despite Trump’s opposition: Report",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMEg0RVJ0TWRXTWJUZU9ZNGU0UUJ3TFpTamp4RndTTU1rTlQ4WXFZaHlMX3AwX3VBUUlsamJMR1hHblZNUUpraGJneFp0XzRZcWZSRm5DSGdpUl8wU1RwMnowYVdaUTQ1M01scXNweGdFS3kwODNaal9mUm1jUWdUYWJxVUliSTdINnB3Z3NkTkZKRkd4ckZZVHBfY0FScTdaRDlLZ1AtajFXaG4ycFZFR2xmSU5VNk9OV2xSNmYydUY?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-01T02:36:31Z"
         },
         {
           "id": "report-5f5a324450a3",
@@ -3085,15 +3076,6 @@
           "reportedAt": "2026-12-04T12:05:38Z"
         },
         {
-          "id": "report-c03c93943f1e",
-          "title": "Israeli settlers target churches in attacks on Palestinian villages",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTzdFTndTN3JRRUNidXFKUnJKX193dm9FMWgzNnFQUXBDNGZaamhvMW1DRDBrZDRPQVRyTWxVc0N0M212Z1NxSi1rLVhUUU1kc2hCM3lBV0J6M2NHUjlWaWlWU0IwVGRWNlRhdlA1MzlEeDJvTTBTNUdMWVJhVjRiVE9KVzl1T3c2NndVb1JOdE5pbDlaYi1GVHg1aDRFNEdRUllTRGduZ1hXTnpU0gGyAUFVX3lxTFBJbjVMMUx4UjVzWjhHTzdHTjVGbGRuZ1c1TE1uOFB3a2Q0OE9XcmhaVHN5ZzNrcnR6NENuYVFGWm9PeE9QQXJhQ1QtRXowVUljZ01tQS1rYjV2UnRkc3owelcwOWFMMWNYMnhWcHJpdTlhV2FxZ29tbkhVUVIyRWcyQTFpbUhhRHJsWHR3UGo3RWl3T19sNmxfT3ptNTZTZVJpaGpPblAyaTMxdkhpVVhOVkE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-01T14:11:37Z"
-        },
-        {
           "id": "report-885f5d5c762c",
           "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUdManV0UWtseU9KQUhDb05TOHBIRklZMU90M2NYc2NlXzV5OWl0V0pBOEpCdEZYdzVvbVh3aS1yZ3JVTVc5c0RSVFVzc3lCNm5fZDlIeU12TXpKS1FFUjF6cy1Ob0V5ZVRpLUI5TnBZdnlsMFpjUEx6cWdsTFZvd0N3MXZ0VGs1QkYyc3dVSkc1MVZEcUNzWlJ4elBGSUFlUkZ5aUdRUTlhNW1m0gGyAUFVX3lxTE9vaWtSN2hnU2NaWHQ3UGpVTlR2SWVETVNESlhIRXRGYzhxc2QtNnRoTmtVTU55dERITF9QX2huN1ZCTzRDd1VyWXc4Y3dXOU9YN2p4cC05NzUxRGZ2WXFzQkRjMllhNm9VeTNBX3NTcXRpbUljWWZGeFFYVXAySnVWVU1JazIzVGZCMEtXSEo1eG91dWFRMFQ0Znl0ZVNxanlvRkhZUTlUUk9oekk4a0lLTkE?oc=5",
@@ -3101,6 +3083,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-02T16:04:13Z"
+        },
+        {
+          "id": "report-907e102a197a",
+          "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMTlxSm9JWk9GLUMtQ2JIMDRlV2hUMDAxaS1PVmkxRElZYkVhZF9LWFRhUTZMa2hYcHR2Y0VEUU13b2ZYNDgtRldBVFNEaDRzWVl3UmI5bnVsbTNJYThHcnBSckhqU1ZyVkJFenR1Q1lPeGtBLUU1UVh4QjVDUVNFRnYyMVZJZFZBWnpJdHAtRGFadjR1RTl1REZoblBXZzZudG9sYWJsVUlZYWZsbGEtWGdtb9IBuAFBVV95cUxNVkEyQk5naGlIb3ZQY3JFRENiZVEwcDBFb19sMnZVUC1udDB6Mm5CNzFrYjI1NWoxSUJzX3lhZHBaN1BOaHhNT3c4TnRKTVVaMldQdUJTSW1UTTU2N29vN29RM2oycXhFbEx4OE1URmlkVndQY1ZDT3NnbFM1aXhMczF1X0VrMWpSS3hNWVU4bkNScjBTNEstZzBXMnRiUm9BVmR6cU5nQWlwcUdubUhQM08tR25NdWFP?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-04T20:08:47Z"
         },
         {
           "id": "report-98613ff191ab",
@@ -3121,24 +3112,6 @@
           "reportedAt": "2026-12-03T04:16:54Z"
         },
         {
-          "id": "report-803aa7af6c60",
-          "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-03T02:51:00Z"
-        },
-        {
-          "id": "report-f16ea60ea93b",
-          "title": "Lebanon arrests Syrian general wanted by France over 2013 chemical attacks",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDV4YVVaaHM5WnRTb2kwZzJMTmVfR05qSXFNZlV0akUxdkJfNGd2djU3OHI5MzkzREZSaHJkWi1faDI3WGM0UTctamNzZ2dydmJCYVUzSTRLbU5jd09ySndkQTFsaUFmcXpLbHN5TlF1S3FhWXZfUWpkRTB0NHBCbU5XQ0VTUGZMTW9udGQyb3NONEhFUWJBUjBzU3diTzZkVVFLTHhWZnVzZEJ5Sm1KWC1Na9IBuAFBVV95cUxQeGR0MVNESllRdWNUY3VqbUZtVHU4VXMtaVpTakZVWGhfd0NGQUpEblJVVkhGTXQ1X3RneGhzZ2xEbVdJbkpqa1dIYWE5QmlZSVh5ZnA4MDZsdU9UQ0E1NzVHc1hVS19VS2F6SDBTai1FSC1NdWxoNjFoY0Y5MWhWRks3SVJHWFRIcmZxajZNRXpSV1dSZEtqUzRiVXNUNmYtQ0ZhUTJDdnc3bTFKTWdWbEF3MExNNVBR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-01T01:38:04Z"
-        },
-        {
           "id": "report-8a7b6e3e8191",
           "title": "Moment missile hits central Kyiv",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTHlvZDJTbUNRdnFvV2luZUF1OTNZeTdoMUkyM1NXcExMdWFpc3NCb0JLQ01OenEtaExtMEVVWHhzYmF2Nl9RdklPcTdnZkNIeGZZNC03ZGpVSDZvejV0UEFQRjRPVjYyZG44LW9xQTZQWGMxRVRlWDRwbk5rS3BwVlc1SktVRVNrWjV30gGQAUFVX3lxTFBGQWRFdW0xRGJtajVtRU93WE9oYVpYalFMY1FrYjlxYVpLVEpPVzQ4NnFhVTZLZVEyekM5Q2dLWUVFTGwybmZ4LTlzQVoyczgyQnlZTThSenVocUhKM2NFR3k3NmZtNS1rVGVvbmpXeUd2MGdVaHlkOGhaQ1dXaFVJc2JOMVBKNzZqS2Jha1I4UQ?oc=5",
@@ -3157,24 +3130,6 @@
           "reportedAt": "2026-12-02T16:10:49Z"
         },
         {
-          "id": "report-ebec75d5be03",
-          "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFVJa1g4Y2VCblZvVHBqSjc1cmpRb0RrWm5MZDE2SXRZVG0zMWNrZUd5RjkxcENJRlY4YVg1dXFnZjd0aDhsS180UE1qemxwcjFrVDRkVVhjY2NUdUNpNkJmSnV1QmJESHFsM2ZkamFtQ09RM1pwbC0wNmRfaVU3LXM5cVhpRWE3Ty1qbU4zS1BvZ2ZwREdFeEljTGdKVjVkaGc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-02T00:05:00Z"
-        },
-        {
-          "id": "report-9c5f19809f06",
-          "title": "World War Two veteran codebreaker dies aged 100",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzWldrRzVaa0NYaWMySG5WalhURzc4cmZMNGktbG1CRlduZFVYUU1HYkZYMXZ3Y25pdk1PUGZQU1dlYVYtNHhkZG5oZUpKSlRjVDYwQmxuMmFmeXc?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-01T13:29:19Z"
-        },
-        {
           "id": "report-85c4cd711e6b",
           "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQXJwOGg1ai1JS3ZIQWE1aTBzeENqRE1vOWVkMkVwd0oyOUd1Q20wa1FCQVBDalY1eTZyX2wxZFVINU1lYjF1M3Q5TW84S3ZyYVZCVWh3blpZWGdXZUg2eFhGcGstTUhNUzZyU2RBb3pyZWhTeTlVSkl0TkM5aEpmYkpzNzRMMGhLWVA1dkdNZVcyNVQwZzN2TVFrbzExVDRDeXRkWnRqZXpRdEdK0gGyAUFVX3lxTE0tanJQREpkR1J6b2ZRLW9TdkFHQ2RqQVBNNUtQOWd0Q1F6Z1piT0ljOERVS3JsWTQ1cE93ZHJGOUh3ZFFjalZQUGZkaENNX0Nfd0I2bk1WWXdxYVB6YjY2RzdiVm9TRldfa04xcEVONXhmNWw1Ri1nSXBUdHllRWFvZU1QNEdDWkhHUDRXbWRfclpwZ3licjJfRkZpRFg5YjYzcGFnaEFLeXY3YlZkdHNOZUE?oc=5",
@@ -3184,31 +3139,49 @@
           "reportedAt": "2026-12-02T10:05:30Z"
         },
         {
-          "id": "report-2d7c724c3c8e",
-          "title": "Victims of Rodrigo Duterte’s drug war watch his ICC trial",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNEFLZ1VCTkd0bXdaaGNvbjNmNmtMRHVDNjJubjFMczk0VWZqSUJYYURmMjJvYnNFV1RSbVFTeVFpeV9GZU1hYXBJdkxNUFlrYjladHA2RkMyU181T21Bc29jYWlyckd3bWRiN3l2ZUpZQ0pDaUVvSmZmLWV2LVZIODBtUTVhYnVzdzZLeDhGS0xxcVNDQWV4bzN3ZFVrd1R3aExqRGxTRGNGaU3SAbABQVVfeXFMTk9qaThGU01QWU5CZURqM3hLNnhaT1QyM2ttcUZHcjgtZkpWNDd1QUNFMEhFZzNxZVNORlVieHJkcFh4bWVwZm1jcy0yeDhnWVhxY3pEblVpZjdQVDJ0eDgyUDFSWFRXVjlnX3hnRnNwTFlyZWJHTjVfTHVoSDcwMm1PMGlzQWE3bVhhTHdId1hBQU5QaGhGSjV6Y0ZKcHdjSVV3TkhyME1kNXd1ZEVzb1I?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-01T13:59:49Z"
-        },
-        {
-          "id": "report-8b73559c11d7",
-          "title": "Series of car bombs shake north-central Mexico as cartel turf war rages",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OYWgtOHdRdFVGMmllQW1UVjZGdnUzY3NDU1NCanNlamxyYW84ZGtKc0E1anFWQ2p0VU0xMWJEMmtGMnNlTWhfYUw3aS1SVXFlZ2FnbXhqVFhDelAzU1JxVkFjRGZib2JlRDByTWthS081ZGxyWWl6eDRuaw?oc=5",
+          "id": "report-ebec75d5be03",
+          "title": "Kushner strikes an upbeat tone on Russia-Ukraine talks after rare Senate briefing",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTFVJa1g4Y2VCblZvVHBqSjc1cmpRb0RrWm5MZDE2SXRZVG0zMWNrZUd5RjkxcENJRlY4YVg1dXFnZjd0aDhsS180UE1qemxwcjFrVDRkVVhjY2NUdUNpNkJmSnV1QmJESHFsM2ZkamFtQ09RM1pwbC0wNmRfaVU3LXM5cVhpRWE3Ty1qbU4zS1BvZ2ZwREdFeEljTGdKVjVkaGc?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-01T23:33:00Z"
+          "reportedAt": "2026-12-02T00:05:00Z"
         },
         {
-          "id": "report-af622fb5c43f",
-          "title": "Global News Podcast | US concerned Ukraine war threat is growing",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Qekp4N3ptejVWY2J1Sll2dlVFZ2Q0VlVwUVlLbkx0UjRQNjNGTlJnRUloVHIxWExZMHdZOHJZQnJ2WTFNV0sxdk5HTDQtZWFT?oc=5",
-          "domain": "bbc.com",
+          "id": "report-803aa7af6c60",
+          "title": "Army made ‘every effort’ to prevent deaths from Iranian drone in Kuwait, report obtained by AP says",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU3RWTHk0aGZNcmY2UlVnWDN5anYtY0VyZW4wVU15SW0zY2hwRGNFWS1qOHJwcnZoNnJUV2RPOTBSLW50b0xjdkdoTTRaaE1fNXR2b2RVSzVYbWN0dGZUQ3llWFlWQ085OXU0dUNIVnBSRUxBVE13RnlRa1lCS2hKdmt1dDFTSEtQRWtLT25SdnpSLVJPNHJGUXRvSUNtdw?oc=5",
+          "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-02T19:58:32Z"
+          "reportedAt": "2026-12-03T02:51:00Z"
+        },
+        {
+          "id": "report-ebc848dace49",
+          "title": "Lebanon extradites Syrian general to France over 2013 chemical attacks",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOVlHOEVRci1xekM3SkFsUnFFaHhMOUN4Z3MzdUxuRm43eTlwek5ZUXdsU2xSU2hiS3FDcmpGUEQydTFQVkd0OFBtLXoyMnN6d1VMaGM3Y2hwMjlnamh3MEtTS1hYNzJ2N1BiVmUtaEhjVzg3UDJpdkxYQkNscjlRSFNIWFZ4c3c1M2oxQ0ZORDJKR0lhdGg3VjY3WWpZWWtuVlFNNk1oaTN3Z1JReTFQWtIBtgFBVV95cUxNbC1fYXRTNUgwWkNscE8wS1FWMmZGM3kwajEzcEhCVlVYVFRGdl90a2FqVmZzWUNyTmNZaXpLQUVVbVJNYnJMazFDdzFvR3N0ZEZRSDd5S1FoNTNsQ3FpanhYTVp5eW9MbVBxQy1lc2NtWDk2VXBGa1l0RllGS2Z5WlVDblI4RGl5bkhCOU9XTUhUNmRpUmlLakhKeUdtZUVNdjI1R0hGMXZFdDJ5UDBycHYxME1BUQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-02T21:50:40Z"
+        },
+        {
+          "id": "report-d860877f0586",
+          "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFJWTkZRY3NqTm41Zmx1MjIzTEdvT1NWemhrWVhuSGw1eHJ1d1dwdmgtNXdIeTJRVFpjYXN3T3hMUFFyTzE3eFhNa3lMSFlJbm5VektIS2NFSjRnaWV4a3NjNC1jbllmUlBENjRpSHZEUFNvcGF2YkRLRlVyWTBsY1FlblpnV3NkQ3NXNU5CVE5tVzJHSkFRRlpKcEVac1UtMTBKRmZIZ1JWYzDSAbABQVVfeXFMTmxVbHU1SzdYWjRuQlNQWDRBTC10bVM2LUNJcnRKYUt4eEpkaHVERm1IbUVFbjBpNE80czI0VUc0dUFLUkNaQXplZjRBd2t5SzlKXzY0VlRlTFlYalpxcmlqbU0tSEM5LUc3TEtLWlNEMTczdWJMX25oZURRQXRyV0FTeG5PM3VDc0VpOFFaaF9fSi12UV96eTZJMUZMWkxkQU9QX3IwM3NfeUYxblFUMVU?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-04T20:36:20Z"
+        },
+        {
+          "id": "report-5bd18ed13cf2",
+          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-04T01:30:00Z"
         },
         {
           "id": "report-af18ec60253d",
@@ -3220,13 +3193,40 @@
           "reportedAt": "2026-12-04T00:17:00Z"
         },
         {
-          "id": "report-5bd18ed13cf2",
-          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5",
+          "id": "report-72b2c5c636cb",
+          "title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSmxRQmVpdjJLWFhnTmJZNzR1ekZJT2E2ZGRMaEhaUVNSbmFNdXZhYTFOT09TSzZ6OVpRNk5TNElxTHZCQlpMVVVSOEJyMzRPMTVnZE5GQTRwUWU1bGVfYWQwSUdkNUtWTTltLUVxS3Ztd3BtM3NjdzJYSjMxTWRhT2Z2SFJUb2t6SmFGM0lWcFBCbk40eDR0Z2lvMG1TakM5eUZmaHpyckVqYmFE?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-04T01:30:00Z"
+          "reportedAt": "2026-12-02T14:14:00Z"
+        },
+        {
+          "id": "report-2d8a42dd5a6e",
+          "title": "El Salvador’s economy takes off after Bukele’s war on gangs. But many are left behind",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTXNIODctYlIwTDk2VTBfTnZPS3ZWcTI0dnluM2VOZ0J2ZkgzZXpGVzRYLVZYR2FxMDZ6ZjlMM2ZrcXVnVWZMRU11UHk3WUpvcGdqU1NVak1lN2YwZWNCOFQ1REx3X3ZVNmVGSVlNaVB0VHNkY1ZLM0Y1bWJVcEZrZ0dIS1RSeWZaaTdWdENEcnZCSWtZOVFV?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-04T15:41:00Z"
+        },
+        {
+          "id": "report-d40d0ae52cc1",
+          "title": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOFM0NExsd29HS0dpaGpjNFFGN242T3lIZDZnb3RJVy1zMEhfcExKMG9HNHlNRm4tUmhybUtXeW5LOERnZlVVOGp0UUZVUjcxRHlqMUNlTzMxaTZ5ZWVOTVFRTlAxTWxSSXk5LVg5ZnRuM1BZNWpKV2I5VHRXOHNleFAwOGNobkZfb01qR2tlanp2cHBUT2YtZUVHYzVRSU9wOVVYTlNrdU4xdw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-02T17:11:00Z"
+        },
+        {
+          "id": "report-074416f80aaf",
+          "title": "150 ships targeted, 26 killed in attacks in, around Strait of Hormuz",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN3JNYkR0OVlTT0IxelJXbUhhQy11R0Jvdnk5Y2F3N2NQMENmZV9kT0JZV1V5TjJvTlJXdXpaUVFGb2tuS0RVQ2hrck95dmR5b293Wk1DMFFyTXZWTVFib2ZSY01PSWZkcW9abGlJYmUyc3dLYmVUdm5XblNKODY0YmdJRGtpM1BrRWZiOFNXd3ZrUkl2ZlNzZzlPcWRZakhfSnR0YlI1eU1RX2c?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-03T14:41:45Z"
         },
         {
           "id": "report-77fd8df98793",
