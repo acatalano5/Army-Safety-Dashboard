@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T01:57:45.741Z",
+  "generatedAt": "2026-12-08T04:39:23.327Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-06T22:45:52.488Z",
+      "generatedAt": "2026-12-08T04:39:23.327Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,27 +21,19 @@
           "pinned": true
         },
         {
-          "title": "Marine Corps MV-22 Osprey suffers engine fire during Air Force training exercise",
-          "url": "https://www.militarytimes.com/news/your-military/2026/07/21/marine-corps-mv-22-osprey-suffers-engine-fire-during-air-force-training-exercise/",
-          "domain": "militarytimes.com",
+          "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
+          "domain": "airandspaceforces.com",
           "sourceTier": "Independent reporting",
-          "seen": "20260721T174800Z",
+          "seen": "20261207T012947Z",
           "pinned": false
         },
         {
-          "title": "Navy suspends search after MH-60S helicopter mishap; one Sailor missing",
-          "url": "https://www.navy.mil/Press-Office/Statements/display-statement/Article/4533332/us-navy-suspended-active-search-for-a-sailor-assigned-to-helicopter-sea-combat/",
-          "domain": "navy.mil",
+          "title": "Running sirens to chasing miles: Miami Detective, Marine veteran finds freedom in running after deadly car crash",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHd0NG8wNVNmTHRqdV9UcGd6M3NERm9JQ2RxaElvUlVFR1BjenVSeGllZGNJemFvVDl3dXkzZFV5ODl6SDUyTjJBalRXR1I1UjNJeUlsbVJralNvQzZEN3lCT2JUU3JKMDZIMVdsQ0VaMm9EMEtFUEo3OTRiSkdkSjJZdTNXQ2h5QTFQNm9MbFE3RmJZdkNBRF9VTFMtZVJBSmxVUk93WURiOENnSWNqek14SzVpcFVCVE0xcVVwZ2tBWEc0UWt1OXJQQko1RDdIcEoyeHk3NUg?oc=5",
+          "domain": "dvidshub.net",
           "sourceTier": "Official military source",
-          "seen": "20260705T150000Z",
-          "pinned": false
-        },
-        {
-          "title": "Navy conducts safety review after Blue Angels low-altitude flyover",
-          "url": "https://apnews.com/article/hegseth-blue-angels-military-flyovers-safety-c2601ce50f433996c919464f1de7985c",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20260716T220900Z",
+          "seen": "20261207T025000Z",
           "pinned": false
         },
         {
@@ -50,6 +42,14 @@
           "domain": "reuters.com",
           "sourceTier": "Independent reporting",
           "seen": "20261205T091026Z",
+          "pinned": false
+        },
+        {
+          "title": "F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44c0dKOVZ4OFNkUlBYNi1Ud2tWV2E1ZV9neldGRllWekJwZUYydVBNU0JlaUJZNEhVMU1pZnR4M0hua2Z6enliQVZweElUYlRVOHYtVElkM09YeWdlemZQZGxMeDFvRHlIeUR2S0t6NURTTG9uV0Fn?oc=5",
+          "domain": "taskandpurpose.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261206T213143Z",
           "pinned": false
         },
         {
@@ -101,79 +101,101 @@
           "pinned": false
         },
         {
-          "title": "PLR 26-026 – Industrial/Occupational Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVFBVWXBUbHd4ZjZrRUxIczczNkR4bVNBNGYxNElhdGU5WkRvaFJCMEQ0RFg0NXJCcUdiUkNZU3RCc3lJaDR1UWlDME1aOXBZNlFLY21IaGh4cmlJMTVzekVkN3VPcjdYcklvZjdsYmxLcEZZdF8zOFFQeEgwT0lXNDVLRE5semZ1cnE3dDBobmpWUWZ4TkZ2X1ZwYllMYlphbG5aLU1PTkpnZW0tbS1OQWEwQ0RiTUV1OG1ILVhfNnM1SUltUG5sYTBISFJtT0F5ZFRzaUdyZUdVQ09UY0lKTQ?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20260421T070000Z",
+          "seen": "20261202T203251Z",
           "pinned": false
         },
         {
-          "title": "8 US soldiers released from hospital after armored vehicle crash at Hohenfels",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTViVVZJUGVFWGUtRmlLV2l6MmhlUkdfRHBad2JBQjVOV0hnTFp5Z19HS1lETWZpOVVLWDlXaHhNQUE1V203Q0RLZ1EyX2tZRGs5bk9LUEQ1bTc4UGp0WVdDWmF1cElIbUxiaERyYXRVd1ZlNExVYkJYendiZGdUYUY0SWMwendxYmhNell4dkZtdS1nRjdQeg?oc=5",
-          "domain": "stripes.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20230914T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 25-080 – Weapons and Explosives Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWx6TjVfelZZNE5uTnpWYVZtUld5TWRTZHlKY1AtRDQ1T0RTelpaczR1S2R3YkdSbEQyMmlsT2hYajN2WE9laWp2Vi1CMS1oYWN6ZkZHeEJpblVEQVFCTmpxdmNBa0VwNEtmSjFrOGpSdXM0U2l6RmszVU01Ujk1bjNtYW9xM3VBd0o4WG9QajIxNENjYWFOek95dkUxQm1jdVlMTkJPWTkxVG9GWVlqQVpUYlc1R2ZNUFZTcEQzOE42WmdpOERvT1VtV2dXbTFxZ2NWcHpKUTgyLTJBc2g3cw?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRm1MQ25sZ3QxVm5FdzdTTEc0eEFMMjhaODBZTXgzZzkxRk9sZW5xUVFnTmE1cjdlNXBBckxOX1FwWVhFMzQ2cEtTNXNCM1l3Y1NfNHlWRzh5UGtSRlhkWGRNVFRmQzlpdldtZENYTFNYSll3MFE?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20250814T070000Z",
+          "seen": "20261203T171134Z",
           "pinned": false
         },
         {
-          "title": "Was it Really an Accident?",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHhIX0o1VkIycm1nVUMzUVVTTV82eWoyZDZuSzlPSG1QQ3VrSTVXc2ZtbkJOaVJGTGc2SkJQTnlDaEdVX2psQW1kMDhZVTlhQXNIeVY4QVp5cE03THBnQVNQQy1GUDlBaXlkcGZCM1VYN2dkTjBMUUhvOUN4RUtleEZuakpBMXZ0akktY0ZRSjVPQ1REZmp5ZkFrcDFQOUZDMVNPN0s5NjBGcXVFeE43SXk5WWcwbU5WdHFXOXc1eEx4M3lBaGtZZUNR?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kWTFUY2I5VmNNanZDLV92ZzlKcmRtZ2I4NDVxRGZZVGt5TWdVbFJBVXZ6M0NBWWVvVUN1SGVaVjNuNGhPXy1yS1ItQkVxQnF4Sld2Z051QnJZeHNETk5Cc0pmRTBwamZJRldzbEF1aXJCQ19MOEE?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20220302T080000Z",
+          "seen": "20261203T171134Z",
           "pinned": false
         },
         {
-          "title": "PLR 26-036 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObTlqX1dFdGswTE9xUXEybGM1elplcnM4bkU2Ym5uRUptLW5CRVhwVUdzbjFKUGg3TXRjdEtLTHpjaUMyWG82UlVPWTBRVFlHYV9ORW10UlBvNTJnNnU0Q3lPbjVaampOS0RCUWY0bnhoMGxFcUVob2JsWUo4aTV0M0xYTE9CVHFUSGZxQXljS1VOZWRxTmpSOG05NDBfVGlTWXYzTElseXphRGd3SE56STBvcTlwZWVJZkJUSnZYVkRMTjNRTldaNlIyeXg4Y1pf?oc=5",
-          "domain": "safety.army.mil",
+          "title": "U.S. Coast Guard Releases Major Incident Investigation Report into fatal mishap On Lake Of The Woods",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGFmZWNQMjNmTWNvWUgzdVpuSHE2c1pUc3ZPWXcxYkRqQjlteS1wOFJXNl9EUUlUWlExRS1ZamZxSzZkTjNyYTNoaE5YVk5YYWFLZGM3aFJ1azF1RldZQWRxMTFTR1VLVDhRQk1WOUlnOVFQYm10MjVDT3pwSUFWY1R3VVdOOHJaaEZDYmQ2R0dXNjU0SDhhN3hPTTNFUFJWQ2ZVdHowNFhpbUllR2YzMjhDbEo4aTF0TUNPMGxFR2RjLTRMYXZieC0tV1ZKT2hXaUpz?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20260520T070000Z",
+          "seen": "20261119T080000Z",
           "pinned": false
         },
         {
-          "title": "F-15 pilot's braking miscue, confusing radio call led to crash in ditch, Air Force investigators find",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zdmotX1IwYTFYQ3ZfeTN1TmdCSHBTbldHaGZuUUJBd2k5QnpSSUFFQVljWEhLOXNwbXBnNHhISTRFZl8xelpfcnJyMDZYNkNuQUZqM1c4MnVSTDliYXRhSmtLOXJwOFMwal9sZk84QkQ?oc=5",
-          "domain": "taskandpurpose.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20240606T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "How an Airman's timely intervention saved lives after a car crash",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmE0R2xiMDkta0xiLVZzTndKYnJKM1dFa1hUM05wYjdia3c4MU40UXBXZzQzRmVLMU9PcWJFQTZBakRIYjJtY05mcWZSYVU1TGlfZHJhYmdyTWJpdUlUblJ0ZUZtckdjMlhvMjJHelN5NmExYVFtdlJ2Mk8xQzE0TVYtWVZYalFURlVjc1l4T0IyWm9LUEFJZlMtVWZCUFpqeWpTSFJqbG5yZGFFNUF0N1Nhc29ORkVNcng3ejh2dUpoQ3pnUFRFajBGQVNVSlhYRllN?oc=5",
-          "domain": "patrick.spaceforce.mil",
+          "title": "Coast Guard suspends search for woman near Panther Beach",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUNiVXJTY1UwWlZiT05yQXVSY1F1Z2VGODFXenkxb1cwWExzMjV0Q09YMXQwM2QtN3V6cVhsenR6T2dzZGlBUTNnVDUtRnRRa0JkNXlPcVdqdjltRkVieVlibExrMkZwbHNob25yc2FrUEhZVEhINWtoLTI4MlVjblljRFpXTkt6UTFOOTZybU5ZWUhCM1J4VXJORUU2eFFfVEpoaE5Yb3M3OEdEa3VzRFRWSFo?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20230816T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "Automobile Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2VwbXZlcEVROXFfLTBXODlneksxdWx0cFZ1VWVSdk1XbWI0S21NVl8tX3g2dHRzY2dxMXlNZ3pJRHZKUlczVzFWMkszNkp0Y3FoQ1h3Y0R0cmsySXR4QTgzMHhUWHhZcEx5MjJ1QWlZb1hXSkRGWWlwX1BaQ2pnUHU0cVIteTg?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260312T074428Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-070 – Sports, Recreation and Physical Training Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON3Bvd1AzSzNnOWtkc1ctVWxKbnFBbHIxLUtmZDdyX2VXYnU1ZnNNVk4yMERzdmhmVU54ZVF3UFQzb2hOMzZPYmRKYy1BSE51X0FaNVJySEZEVllaTzBNY0lKSXhLQzBVVHpkbnlLT3hqdWFHWUFna3h1RVc1YzlfdUF1ZVdveGF3S2R3VU9ja0ZNbHFkT08xRms0MmRQQkJ6VWh6aXNjektROTB0d2xpTjNYQm9rM0FkUkhQUDNCRG9aTUx2Z0ZudFE5cjVpVnhLVXI0Nm5pbXp2b1FRQkQtSHdzbWtkem5STnB1Z3pkX3NZcGRFa0d3M01xcFlxVFBxWXJVN2tn?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261008T070000Z",
+          "seen": "20261110T080000Z",
           "pinned": false
         }
       ],
       "incidents": [
+        {
+          "id": "auto-7bd20e4e72ff",
+          "reportDate": "2026-12-07",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
+          "sourceLabel": "airandspaceforces.com"
+        },
+        {
+          "id": "auto-322bae206121",
+          "reportDate": "2026-12-07",
+          "dateBasis": "report discovery date",
+          "branch": "Marine Corps",
+          "department": "Department of the Navy",
+          "type": "Aviation",
+          "event": "Running sirens to chasing miles: Miami Detective, Marine veteran finds freedom in running after deadly car crash",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHd0NG8wNVNmTHRqdV9UcGd6M3NERm9JQ2RxaElvUlVFR1BjenVSeGllZGNJemFvVDl3dXkzZFV5ODl6SDUyTjJBalRXR1I1UjNJeUlsbVJralNvQzZEN3lCT2JUU3JKMDZIMVdsQ0VaMm9EMEtFUEo3OTRiSkdkSjJZdTNXQ2h5QTFQNm9MbFE3RmJZdkNBRF9VTFMtZVJBSmxVUk93WURiOENnSWNqek14SzVpcFVCVE0xcVVwZ2tBWEc0UWt1OXJQQko1RDdIcEoyeHk3NUg?oc=5",
+          "sourceLabel": "dvidshub.net"
+        },
+        {
+          "id": "auto-999343f2763c",
+          "reportDate": "2026-12-06",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44c0dKOVZ4OFNkUlBYNi1Ud2tWV2E1ZV9neldGRllWekJwZUYydVBNU0JlaUJZNEhVMU1pZnR4M0hua2Z6enliQVZweElUYlRVOHYtVElkM09YeWdlemZQZGxMeDFvRHlIeUR2S0t6NURTTG9uV0Fn?oc=5",
+          "sourceLabel": "taskandpurpose.com"
+        },
         {
           "id": "auto-9ddbb59ee6ef",
           "reportDate": "2026-12-05",
@@ -227,6 +249,24 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
           "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-bf8048dfa97c",
+          "reportDate": "2026-12-03",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Aviation",
+          "event": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HRm1MQ25sZ3QxVm5FdzdTTEc0eEFMMjhaODBZTXgzZzkxRk9sZW5xUVFnTmE1cjdlNXBBckxOX1FwWVhFMzQ2cEtTNXNCM1l3Y1NfNHlWRzh5UGtSRlhkWGRNVFRmQzlpdldtZENYTFNYSll3MFE?oc=5",
+          "sourceLabel": "news.uscg.mil"
         },
         {
           "id": "auto-ec4b91349f36",
