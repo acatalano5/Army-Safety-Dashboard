@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T01:28:53.857Z",
+  "generatedAt": "2026-12-09T03:48:39.999Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-08T18:19:25.149Z",
+      "generatedAt": "2026-12-09T03:48:39.999Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -2979,7 +2979,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-08T18:19:25.149Z",
+      "generatedAt": "2026-12-09T03:48:39.999Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -2996,14 +2996,6 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261207T233537Z",
-          "pinned": false
-        },
-        {
-          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261205T192200Z",
           "pinned": false
         },
         {
@@ -3031,19 +3023,11 @@
           "pinned": false
         },
         {
-          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+          "title": "Could China hold the key to ending the Russia-Ukraine war?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDIwMnR1NmRwMmQ0alZPQ2FaUWxRWTJVSm5Ib0FGekpOVk4xUDBpU2lmckJKSWo3OEo3R0x3WU5iVnFSelFjaHhPY2Z5bGp3MTh0LW8yb1Q4WEY4c29peVM0SGV2a3c4QjNZd2owWG5vUEtLOFFPWVAxVE5hRDZKNUR4UlNRX3g1bk5EVGZrbVVRRDZrRXZwNkNYV1dhRngteE5ud0ZWcHF1c2tw0gGyAUFVX3lxTE9hVXlQU2V1dUxZYnZ4alFDdGJYbTFoZEU2cFJ2VzlYaXFpMHdGMldRSFQybFFwSXJMcFhmYy1Rb0hNLUpIeXMwTFhlY2ExX3RDWTBBblR3MTVncjczOWJKQW1FNFkzQ3NIbFRDbVQ5eUYtNkUzM2pTTW1Cdk1DTGduWEZUbHlTTlN2ZlhnT3FGdHR2ejZUZjhVWU5YLWFpZndfWUJjek5zUmFlM3N2VjBuLVE?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261205T221840Z",
-          "pinned": false
-        },
-        {
-          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261205T153338Z",
+          "seen": "20261208T153055Z",
           "pinned": false
         },
         {
@@ -3063,11 +3047,27 @@
           "pinned": false
         },
         {
+          "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261206T023600Z",
+          "pinned": false
+        },
+        {
           "title": "Malaysia sends migrants back to war-torn Myanmar",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUhDc0xKNmtqSE1peDNiUEZ2LVNTZS0xeDViMjIyM2VZNTJ0MWpSd3JIREdLYWRsa013ZHc4Um1EbzJVdDJ4OEtQVFpUbEtnOGpEM0gxNVBlbkd5U2hVZHNIX1R0WTRnLUFDZW40RTVBazlPdEgtQkxlNzNOSXpxUGxmX1Aza1NfSEpLWmtNSFVndmk2SGxPd1pBSjlZSnY20gGmAUFVX3lxTE1mTU1la0JYaTRHS3ZuVEw2RHRTMmNkaUxfSU5ZU1p4SHRMU3VORkI1ZHpoOEFZenp6Y1VuRHh5YVkteEhDdzJ1VmVNVzFWWExBbm8yNU5UN0l3M0dDdHA3OUJDU1c1UHZJV0ZKektScWJwQ0d2ZWVaNWZoam5OVlVMRTh0ckg5QWZ1TzBDMU5BQ1hjVXczdnVVcEhWeDRVSktaVnFhR0E?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261207T061917Z",
+          "pinned": false
+        },
+        {
+          "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFUbm9fTEhnZDhrZGJFYlRSRlFFR19Eb2g4VkgtVkgzM2lnRnMtQV9ZaXkzYWFqYm9yRDgwQ0xGUXJNTDg5U1ZFQXM5X05TY3V2SDlkQkZBMmZYWTRndmlGekt0RzFsYnExNjdqZjM0SjRPWC1tdllfYU9QakJ1Mjc3ZF91dHYzaDlEdXlNSXVxeVp3NWdjM091b1JuRWJqSHkwREJkS1hxeVhT0gGyAUFVX3lxTE04V2tLdnktdU8xR0l5MEstTDE2UThiRUxoV0s5Zi1ST3o0dG02dlMtOXlOYk4zUFNZZUxWcjBiQkVsY21pN2VoMVlrMUV4QzBmTEdJcC1uVlBsRXJBY2hIbVJ5ZHlyNlE2RzhrUGJZWVFLNzhsVE82aVhIelpOS09VX2ZtRVdtRG03WC1YRFEtRnBkeGtVZGRsckwyek5xdy1ITjNId3NOcExEU0p1S2NXb2c?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T154245Z",
           "pinned": false
         },
         {
@@ -3091,7 +3091,7 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261208T150006Z",
+          "seen": "20261208T165650Z",
           "pinned": false
         },
         {
@@ -3103,27 +3103,27 @@
           "pinned": false
         },
         {
-          "title": "Stopping war in Trump’s age of hard power | Episode 3",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUVfNW1rQzhMQl91bUdrTTAzVFpVNWVEMnRlenVqdG54YlhpS0VrX0swdEswUmphYTV6Tmk2bHNaSktnX3BaY3JRNldXSTZyRHpGR1ZyODR6WkZYMGVPdWp4ZXB3Vkg1RjBBUjNHbDBmQ2E3VDl5RU9sYVlUdURnM3FuMnZFbndBVVhfWGZJVlktRUw3ZnNYbHE5bURPYVNkT1hNYnhCNEVIT3M0UkRtc05DcU9VUdIBuwFBVV95cUxQRmNkUFhDOUp5a2pGenRwV3YwUGNlaDNJcEF0TWJRNEFDRU5MTjZCU1VWcFpDVHByTDRXTEJrZmdaOUs5ZDVYRmgzSmFLMHE0NUxpb3JCbnhUNGFxbzM2UDNfbEREZ1d4VWt0MTg1alItUUoyT1lNc3NwSmt2ZTFMQVk4Sm9BNWJxcmNneVE4cmpJVFBkU0ljTDZrbUN0VTBYYjlkSzdtZ1Mxa2M0VmlDTlZtTkVVM0M0S3ow?oc=5",
+          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran | US-Israel war on Iran News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFE?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261205T114438Z",
+          "seen": "20261206T234324Z",
           "pinned": false
         },
         {
-          "title": "How historic railways are fighting a 'war of attrition' against weather",
+          "title": "'Athletes should compete even if their country is at war'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kd2JlcG0wMmJRSUEyR3VhUzFSckxSakRJU2FiR1FtcmJrTzVvcEdnVTRFX3RXQTJob21xV0tMenpnR2kyZDA0eUxOT1ByM1NtSXFRbHJ6QlBIM0kyYzBuZUJRRExuZVhR?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T165849Z",
+          "pinned": false
+        },
+        {
+          "title": "How Severn Valley Railway is fighting a 'war' against weather",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261208T060604Z",
-          "pinned": false
-        },
-        {
-          "title": "Germany’s AfD to lead first far-right state government since World War II",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRraEhTT0ZqV2djalBJRmh1MktvRFk1Z1dZY0oyakNfNVd0YlFnWFV6aG1rTmhpUkJtMVJZTXhhN0dVaFpnVEdkTVhTWWpqNnVJZ0k4WE96RTEwRlhhM1NMLWxCSDMxSkhFRGp2Rkh2dFQ3QnpaQl9kZU40THAzeDFjbzdsRkdJMUJ3MnYyYUJpZlNydF9Sc1NhWU9rMDduZ0lOdFFBUjViSjRkcWk2ZUc4b9IBuAFBVV95cUxPRUNYNldIN2RVZndjUm1YOFBhZS10eDZ6dTVnTnhxYk92MmltdHhmUVZwRG02V0dfOGFKOUhIekNDT2RONVpmVG1xT3Z3dmZteXR2TXJuN2hpYU8wNmhHb0wzTzJ3NExMRUp6V0s2SmJVMHlHeUJfZ3N2NjcxQVdMNEdSWXRMdUVHd2hqZU9rQ3dtQktVa19kTHhDT3dCbEEtTHJwR0RnTHFiZG9fdFQ0VmJLSnVFMkJm?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261208T180414Z",
           "pinned": false
         },
         {
@@ -3135,11 +3135,11 @@
           "pinned": false
         },
         {
-          "title": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkVLTzFfY1p6QUVHZnlBWEN4dTRiNGRldnpNb19EcXFnN0ktZm9jT2JnZG54bnEwbUZMaUN4dTdtTGQtUy0tQzNleGZuamh4cldsdWF2ZUF2Q0ZvM1pvaHVNX0x0Zk1VNnMwdEE0ZDBFYVZGOWtHUG1EMjM1bkZYcERETnhORmZmY3paczJ5Nzh1VXF6dDV5TlgxU2tDckFXVEo3OEdfSmtqOUZ4MWdNNm91OWRfQW05Wk9ITzB4TQ?oc=5",
-          "domain": "bbc.com",
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261205T100000Z",
+          "seen": "20261208T114047Z",
           "pinned": false
         },
         {
@@ -3151,27 +3151,27 @@
           "pinned": false
         },
         {
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261208T114047Z",
-          "pinned": false
-        },
-        {
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261207T104932Z",
-          "pinned": false
-        },
-        {
           "title": "Israeli air strike in Gaza kills at least two Palestinians",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2ZXelBCUHJEeDl6eUZ2cjZuTG9TbVhnc3BqUXljX2NPVW9HZWhQSmRPc1luR0VsdkpuUHYzZl81ZDNZNXB1MWpBT1Nsd2pWN19WZ1dPVTVnVHdvUzhIWWpiV2pVb1o4LW5NeTZzMVJsN1VYdEJLaEx1Zkp4cUFCdDlfNlZvTEhwSlNXemFQaHFHVmlaSG04T19EVC1HajBS0gGmAUFVX3lxTE1rbXRQVFR3a0lYckdBVUg0U1AwOXktbHRIUHJHeFRvZG9WSHYtU0lnWTQ3Q21oNUxxdWZxS2xyX1RkaEctSU5vXzR6NlJaRXoxQ3VwVXNtR2cxb0FralF2ZlNMeWFjbUdJdGNnRUFTTk05dXdqYVNjZkNvZTEycVdPQUZlOGdCaGZ3dnBNRmVrVDJkMW84MEZ4WFF4YVRXcEhnWDV0Z3c?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261207T101352Z",
+          "pinned": false
+        },
+        {
+          "title": "Far-right party takes power in a German state for the first time since World War II",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T040658Z",
+          "pinned": false
+        },
+        {
+          "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3NiN0xOcTEwanpaM0lxNjlVWk1PMzBJb0xuTnBvWEsyNE1UU3NWakJKNmg4VGdMVV84b04zUUtsSm5WdzhCWUw5WU1Ud0NKcWFzWnVsVTNIejJzZWk1WVh2LU9ldTY5MFNtOWZWSGs1RTYxMW1CZ0FINWp6TW9BYnJUZG5JT0JTMU9HaXkxd192dUdwakRRbGpERDY3SUlaV3NzVlVqem1CbmvSAbABQVVfeXFMT1d0SWJHU0R4RnVCLUJ5WnAweXZrM1ljclNkVFo4Tk9tOFVVRHV1V0JhUXRLVXlZcjRIRnRvV2FZRVYxUTJCaTRxSVljaEZlbVV1WjlQaUh5emtSTFhnam1NTGdCSlA0OE00Z0k2eW56LWJqb3AzSTZSci1CUlBITUFES25YTl9GeHJlajdIekZzRGJKZHFlOHdkMk9xZDBnRU5wX1ZHVElmUXdkcGhhZDk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T170001Z",
           "pinned": false
         }
       ],
@@ -3193,15 +3193,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-07T23:35:37Z"
-        },
-        {
-          "id": "report-d7e752ceeb9f",
-          "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-05T19:22:00Z"
         },
         {
           "id": "report-8e4ae288d144",
@@ -3231,22 +3222,13 @@
           "reportedAt": "2026-12-08T13:13:06Z"
         },
         {
-          "id": "report-e1f1e5a905a7",
-          "title": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOal9vMTNKa3pEUHBDQkdGcUdIQXNYb0oyYkJ4MWpmeDhtbHl4NS1feExjOFd4ZGRlQ0FZek5TdWtXS2s4RGRMdjN3czBDclh4dzJfY3l0YVFzZVZ1OE8ydlQwWGVaME1PY1hfb1RGVWtjQmNHc0JrV19FbzlGaFFGWlJMUUtISVBmUVNCU09PNkhOMjJGdEdLanRMZzhaS21OTE1lZWJQdlZKV3NiMEHSAbMBQVVfeXFMTzl5WHpyX3dCYVROTHdlU0FIMi1WUVNwSlBkaWJhcWc2RDd2VlZJS2FuTjNzdGVxaVJ1eHZCbUdHZlBwUHlIVXhqOGs5WjhEaUxIa3ZwdFFDSU84OWFaLUhQMnBJc0Q0eXlEUmtQbHcxZ3pJRmN4S0VKN0ZkeTJKSmN6MlNnd082ZVROdWgtSXhKaWNibE1uX2psakRQWjZTQWhNc3FGaU1WMjBsb3ZWVkZPU3c?oc=5",
+          "id": "report-f426e3abcfb2",
+          "title": "Could China hold the key to ending the Russia-Ukraine war?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMDIwMnR1NmRwMmQ0alZPQ2FaUWxRWTJVSm5Ib0FGekpOVk4xUDBpU2lmckJKSWo3OEo3R0x3WU5iVnFSelFjaHhPY2Z5bGp3MTh0LW8yb1Q4WEY4c29peVM0SGV2a3c4QjNZd2owWG5vUEtLOFFPWVAxVE5hRDZKNUR4UlNRX3g1bk5EVGZrbVVRRDZrRXZwNkNYV1dhRngteE5ud0ZWcHF1c2tw0gGyAUFVX3lxTE9hVXlQU2V1dUxZYnZ4alFDdGJYbTFoZEU2cFJ2VzlYaXFpMHdGMldRSFQybFFwSXJMcFhmYy1Rb0hNLUpIeXMwTFhlY2ExX3RDWTBBblR3MTVncjczOWJKQW1FNFkzQ3NIbFRDbVQ5eUYtNkUzM2pTTW1Cdk1DTGduWEZUbHlTTlN2ZlhnT3FGdHR2ejZUZjhVWU5YLWFpZndfWUJjek5zUmFlM3N2VjBuLVE?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-05T22:18:40Z"
-        },
-        {
-          "id": "report-91a310f18a59",
-          "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNN0I5dlppM2F5dkxCSi1BWkc2eE1INzFPTVk0a1NsdWhUNnktQk42aEgxU05VSUk2ZlZaU2NmVHdyZUo0dFdTUkRBZ2w3SWQyZUdpRFdmMWluRWR6eVBnMGFvVkRfOWx3dHBFSjNYVmI1NTFzV0k4WFIxRWNXRTFQSXZTd1o0Q3o4dXFCTWVMU2dYSzRodDJnUmdFMHltRmhpUlVjODdRdExadTNpblQ3eNIBtgFBVV95cUxPdVpvSGRUVEI0YnRQbXdJOGFMNHcyNmJlMjQwbGphRkdlbzdjQkhlcnRIaTdwTkRxNTJ2U3JoR2hNVzkybTNyLS01VE5LQ1hXYmFuWlBKeDBGUmhnZmJ1Y2pGUE9LSXk1QUdGOFhma0Z3bUdDcXlkRmQxc21KYzhxMUdzbTBLVFJ5TVFoS1p3dlI0NUl3Zjd1MmpiSzFnNW10LS0wNWZ2ZXdER3R4T2Z2X1pDYUdFdw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-05T15:33:38Z"
+          "reportedAt": "2026-12-08T15:30:55Z"
         },
         {
           "id": "report-d30e793555cd",
@@ -3267,6 +3249,15 @@
           "reportedAt": "2026-12-07T10:25:44Z"
         },
         {
+          "id": "report-6dc6dd3e86cb",
+          "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-06T02:36:00Z"
+        },
+        {
           "id": "report-5a2d79884892",
           "title": "Malaysia sends migrants back to war-torn Myanmar",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObUhDc0xKNmtqSE1peDNiUEZ2LVNTZS0xeDViMjIyM2VZNTJ0MWpSd3JIREdLYWRsa013ZHc4Um1EbzJVdDJ4OEtQVFpUbEtnOGpEM0gxNVBlbkd5U2hVZHNIX1R0WTRnLUFDZW40RTVBazlPdEgtQkxlNzNOSXpxUGxmX1Aza1NfSEpLWmtNSFVndmk2SGxPd1pBSjlZSnY20gGmAUFVX3lxTE1mTU1la0JYaTRHS3ZuVEw2RHRTMmNkaUxfSU5ZU1p4SHRMU3VORkI1ZHpoOEFZenp6Y1VuRHh5YVkteEhDdzJ1VmVNVzFWWExBbm8yNU5UN0l3M0dDdHA3OUJDU1c1UHZJV0ZKektScWJwQ0d2ZWVaNWZoam5OVlVMRTh0ckg5QWZ1TzBDMU5BQ1hjVXczdnVVcEhWeDRVSktaVnFhR0E?oc=5",
@@ -3274,6 +3265,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-07T06:19:17Z"
+        },
+        {
+          "id": "report-ac38ec25eb97",
+          "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFUbm9fTEhnZDhrZGJFYlRSRlFFR19Eb2g4VkgtVkgzM2lnRnMtQV9ZaXkzYWFqYm9yRDgwQ0xGUXJNTDg5U1ZFQXM5X05TY3V2SDlkQkZBMmZYWTRndmlGekt0RzFsYnExNjdqZjM0SjRPWC1tdllfYU9QakJ1Mjc3ZF91dHYzaDlEdXlNSXVxeVp3NWdjM091b1JuRWJqSHkwREJkS1hxeVhT0gGyAUFVX3lxTE04V2tLdnktdU8xR0l5MEstTDE2UThiRUxoV0s5Zi1ST3o0dG02dlMtOXlOYk4zUFNZZUxWcjBiQkVsY21pN2VoMVlrMUV4QzBmTEdJcC1uVlBsRXJBY2hIbVJ5ZHlyNlE2RzhrUGJZWVFLNzhsVE82aVhIelpOS09VX2ZtRVdtRG03WC1YRFEtRnBkeGtVZGRsckwyek5xdy1ITjNId3NOcExEU0p1S2NXb2c?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T15:42:45Z"
         },
         {
           "id": "report-7e409c0f0a27",
@@ -3300,7 +3300,7 @@
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T15:00:06Z"
+          "reportedAt": "2026-12-08T16:56:50Z"
         },
         {
           "id": "report-102003d8e484",
@@ -3312,31 +3312,31 @@
           "reportedAt": "2026-12-08T15:01:44Z"
         },
         {
-          "id": "report-d2e85b53d7ff",
-          "title": "Stopping war in Trump’s age of hard power | Episode 3",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQUVfNW1rQzhMQl91bUdrTTAzVFpVNWVEMnRlenVqdG54YlhpS0VrX0swdEswUmphYTV6Tmk2bHNaSktnX3BaY3JRNldXSTZyRHpGR1ZyODR6WkZYMGVPdWp4ZXB3Vkg1RjBBUjNHbDBmQ2E3VDl5RU9sYVlUdURnM3FuMnZFbndBVVhfWGZJVlktRUw3ZnNYbHE5bURPYVNkT1hNYnhCNEVIT3M0UkRtc05DcU9VUdIBuwFBVV95cUxQRmNkUFhDOUp5a2pGenRwV3YwUGNlaDNJcEF0TWJRNEFDRU5MTjZCU1VWcFpDVHByTDRXTEJrZmdaOUs5ZDVYRmgzSmFLMHE0NUxpb3JCbnhUNGFxbzM2UDNfbEREZ1d4VWt0MTg1alItUUoyT1lNc3NwSmt2ZTFMQVk4Sm9BNWJxcmNneVE4cmpJVFBkU0ljTDZrbUN0VTBYYjlkSzdtZ1Mxa2M0VmlDTlZtTkVVM0M0S3ow?oc=5",
+          "id": "report-16d781ffb44a",
+          "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran | US-Israel war on Iran News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUTVNTVpHNnh2cHpBMDBZYWZ0S3gzSm5aN19UTlR5aF9JeUEzQjZ1RVVBSktlNllmbXh3M3d2V3lTYlAzaU9zOFNrWS1QVHRiWUt3bWxnRGFhM3IzREtBM21YbkhJcXFyTXRTYVBKZ2Q2M3FVQnlKWWF6cHpmb1JTOXRLWlJIR2t0eG5oUDRDTk0ydF8tbUgxcHQxNEtud3RPWFE?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-05T11:44:38Z"
+          "reportedAt": "2026-12-06T23:43:24Z"
+        },
+        {
+          "id": "report-605d3d21d6ec",
+          "title": "'Athletes should compete even if their country is at war'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kd2JlcG0wMmJRSUEyR3VhUzFSckxSakRJU2FiR1FtcmJrTzVvcEdnVTRFX3RXQTJob21xV0tMenpnR2kyZDA0eUxOT1ByM1NtSXFRbHJ6QlBIM0kyYzBuZUJRRExuZVhR?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T16:58:49Z"
         },
         {
           "id": "report-c1821f4f5427",
-          "title": "How historic railways are fighting a 'war of attrition' against weather",
+          "title": "How Severn Valley Railway is fighting a 'war' against weather",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-08T06:06:04Z"
-        },
-        {
-          "id": "report-145417478e3b",
-          "title": "Germany’s AfD to lead first far-right state government since World War II",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRraEhTT0ZqV2djalBJRmh1MktvRFk1Z1dZY0oyakNfNVd0YlFnWFV6aG1rTmhpUkJtMVJZTXhhN0dVaFpnVEdkTVhTWWpqNnVJZ0k4WE96RTEwRlhhM1NMLWxCSDMxSkhFRGp2Rkh2dFQ3QnpaQl9kZU40THAzeDFjbzdsRkdJMUJ3MnYyYUJpZlNydF9Sc1NhWU9rMDduZ0lOdFFBUjViSjRkcWk2ZUc4b9IBuAFBVV95cUxPRUNYNldIN2RVZndjUm1YOFBhZS10eDZ6dTVnTnhxYk92MmltdHhmUVZwRG02V0dfOGFKOUhIekNDT2RONVpmVG1xT3Z3dmZteXR2TXJuN2hpYU8wNmhHb0wzTzJ3NExMRUp6V0s2SmJVMHlHeUJfZ3N2NjcxQVdMNEdSWXRMdUVHd2hqZU9rQ3dtQktVa19kTHhDT3dCbEEtTHJwR0RnTHFiZG9fdFQ0VmJLSnVFMkJm?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T18:04:14Z"
         },
         {
           "id": "report-4341afcd9552",
@@ -3348,13 +3348,13 @@
           "reportedAt": "2026-12-07T11:38:45Z"
         },
         {
-          "id": "report-8be35259bc1e",
-          "title": "The bizarre US plan to build a giant nuclear missile base within Greenland's ice sheet",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYkVLTzFfY1p6QUVHZnlBWEN4dTRiNGRldnpNb19EcXFnN0ktZm9jT2JnZG54bnEwbUZMaUN4dTdtTGQtUy0tQzNleGZuamh4cldsdWF2ZUF2Q0ZvM1pvaHVNX0x0Zk1VNnMwdEE0ZDBFYVZGOWtHUG1EMjM1bkZYcERETnhORmZmY3paczJ5Nzh1VXF6dDV5TlgxU2tDckFXVEo3OEdfSmtqOUZ4MWdNNm91OWRfQW05Wk9ITzB4TQ?oc=5",
-          "domain": "bbc.com",
+          "id": "report-a785abc8eba8",
+          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-05T10:00:00Z"
+          "reportedAt": "2026-12-08T11:40:47Z"
         },
         {
           "id": "report-20040f422549",
@@ -3366,24 +3366,6 @@
           "reportedAt": "2026-12-08T12:18:11Z"
         },
         {
-          "id": "report-a785abc8eba8",
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T11:40:47Z"
-        },
-        {
-          "id": "report-c8764132be1e",
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-07T10:49:32Z"
-        },
-        {
           "id": "report-845b516303e0",
           "title": "Israeli air strike in Gaza kills at least two Palestinians",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY2ZXelBCUHJEeDl6eUZ2cjZuTG9TbVhnc3BqUXljX2NPVW9HZWhQSmRPc1luR0VsdkpuUHYzZl81ZDNZNXB1MWpBT1Nsd2pWN19WZ1dPVTVnVHdvUzhIWWpiV2pVb1o4LW5NeTZzMVJsN1VYdEJLaEx1Zkp4cUFCdDlfNlZvTEhwSlNXemFQaHFHVmlaSG04T19EVC1HajBS0gGmAUFVX3lxTE1rbXRQVFR3a0lYckdBVUg0U1AwOXktbHRIUHJHeFRvZG9WSHYtU0lnWTQ3Q21oNUxxdWZxS2xyX1RkaEctSU5vXzR6NlJaRXoxQ3VwVXNtR2cxb0FralF2ZlNMeWFjbUdJdGNnRUFTTk05dXdqYVNjZkNvZTEycVdPQUZlOGdCaGZ3dnBNRmVrVDJkMW84MEZ4WFF4YVRXcEhnWDV0Z3c?oc=5",
@@ -3391,6 +3373,24 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-07T10:13:52Z"
+        },
+        {
+          "id": "report-39906e73a7e9",
+          "title": "Far-right party takes power in a German state for the first time since World War II",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T04:06:58Z"
+        },
+        {
+          "id": "report-a70e3b724d6c",
+          "title": "Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQV3NiN0xOcTEwanpaM0lxNjlVWk1PMzBJb0xuTnBvWEsyNE1UU3NWakJKNmg4VGdMVV84b04zUUtsSm5WdzhCWUw5WU1Ud0NKcWFzWnVsVTNIejJzZWk1WVh2LU9ldTY5MFNtOWZWSGs1RTYxMW1CZ0FINWp6TW9BYnJUZG5JT0JTMU9HaXkxd192dUdwakRRbGpERDY3SUlaV3NzVlVqem1CbmvSAbABQVVfeXFMT1d0SWJHU0R4RnVCLUJ5WnAweXZrM1ljclNkVFo4Tk9tOFVVRHV1V0JhUXRLVXlZcjRIRnRvV2FZRVYxUTJCaTRxSVljaEZlbVV1WjlQaUh5emtSTFhnam1NTGdCSlA0OE00Z0k2eW56LWJqb3AzSTZSci1CUlBITUFES25YTl9GeHJlajdIekZzRGJKZHFlOHdkMk9xZDBnRU5wX1ZHVElmUXdkcGhhZDk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T17:00:01Z"
         },
         {
           "id": "report-281f6679614f",
