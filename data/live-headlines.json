@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:56:45.478Z",
+  "generatedAt": "2026-12-10T14:26:49.444Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-09T20:53:14.960Z",
+      "generatedAt": "2026-12-10T14:26:49.444Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3037,7 +3037,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-09T20:53:14.960Z",
+      "generatedAt": "2026-12-10T14:26:49.444Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3049,19 +3049,19 @@
           "pinned": false
         },
         {
-          "title": "Egypt warns that escalation along Sudan’s eastern border threatens regional and international peace",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3lheWpwcTZIUEdrY2ZnQzY2dUxjLUI3S2JkR2RsVDM1NXlvakpRQkF5QWlkVmZYVU1iSTRpZlFlMy1ab2VMVU1WT2JxWlAzaGZYcTZKVmFZOERudWZnMXpMRTBPOExvTEtPLVU4WFNNY2szZ1dzSlMzMVZadlkwYmE4VlBfUXZRUF9zU2NiamF0bk5FSXR5Ym5kM1VheXNWdDlCWGdpUU9LMV9KajRDMkFzelJVQlB3THhROWRtVDcyeFc5eE5yeDlBWVpjdDNB?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261208T003429Z",
-          "pinned": false
-        },
-        {
           "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZCd0VUTzZGdF84MmJmUXpldFlIOWZHdldCX1owS3hWSjhRYkJWcTV6Q1I0cEh0LThKdmhCQkdmc2pSTHJQN1ltWTc0NWJpcUVBZ3dwRTFmZ3hIaVg1c25GY2NIbFR3UVJrZTd5Uk42SmdzRzBLOVZfaTU2TVNGdDBYeFVtSlVteV9NcW1mTkFsZ09FWmplT0tPXzNoTGp3ZTJpQXJMWjZWNGoxXzFabWJB0gG3AUFVX3lxTE5EN3JITEZtVTNDUTctQWxVVGNWbkp4bHFNMzh0N1M2U2YxNVNZM2xpN09jc1ZmSHUwTjFSWWozQ0d2dGQ1V2hIOEs3ZnkzbTdkSXh0X1pFaFdoMndPZFV4UEdydWd4el9NcXVOQzA1R21uOGxlUlZaMUg0Y21SWnhPTHpkc2xZWE4ybGtxVkFKZ2ZadElpRDJVNUZLNEZ1cHM5djJfRGY2RGZqOUppSFd5aDNFZ2R6dw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261207T233537Z",
+          "pinned": false
+        },
+        {
+          "title": "Egypt warns that escalation along Sudan’s eastern border threatens regional and international peace",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3lheWpwcTZIUEdrY2ZnQzY2dUxjLUI3S2JkR2RsVDM1NXlvakpRQkF5QWlkVmZYVU1iSTRpZlFlMy1ab2VMVU1WT2JxWlAzaGZYcTZKVmFZOERudWZnMXpMRTBPOExvTEtPLVU4WFNNY2szZ1dzSlMzMVZadlkwYmE4VlBfUXZRUF9zU2NiamF0bk5FSXR5Ym5kM1VheXNWdDlCWGdpUU9LMV9KajRDMkFzelJVQlB3THhROWRtVDcyeFc5eE5yeDlBWVpjdDNB?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261208T003429Z",
           "pinned": false
         },
         {
@@ -3073,11 +3073,19 @@
           "pinned": false
         },
         {
-          "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem5qMmIxNUpVWWtmYXpsWHdzNFZSMjBtOXptdDlvbHZNcHdDZTZnX0V4VUh0elhzaTZNczNGaXp5UXMwNE1WNjl4Zl9kdWZIRUxrVWtFUHV5eTlWMlloa2pvUFRnb25RTzZKQm5LUDRITnlRT2tWU0RXZzZsOXduQ1daZTdFSmdjNllNb3Bxemh5enAyYjhqUzN6Qi1RazdTaGRnZXgxcmQ3Q19zdVVJd1N5RdIBuAFBVV95cUxObVpVT0NXdW1NZzRDZjZtS010cHBTdzBaYlJ3TVlBdTNGaThhUEdSRmFORHkyV24wWWRBNTBFMFAtSkl0cVRHVHRUWVN6SjFkdzJBT2pWVUZZSE9SNGFkR25GN0ttWXhURW52V0kyUHFxUGdmRGN0Qk9QWEk5RVc5X09zcHMzNTJ2QlRLbndMX3BLUWJtbjk2MDdQbnNnX1RXaFFDem9wLWVpSktfZktlSy1yb2RXUHVF?oc=5",
-          "domain": "aljazeera.com",
+          "title": "World Bank downgrades forecast as war and inflation drag on Myanmar’s fragile economy",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHlCdVpPaDYtaDVzdHNnR3hYMXlHSG5pLVdJNkxUZzJlN1hZWXdSQXdDZWlpTFZVTUVnU3NOQmgwVWNZZ192OU13UWM2SUpXcThhdTFXd3V4SXZ0ZllCczFqRFVMcVl0T3VwVF9tMXZSejNaWFgyTkJZZ25YMjV4VVc3aTNQUjhtaExZVnFIR1lkX3o4eUE?oc=5",
+          "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261208T131306Z",
+          "seen": "20261208T105400Z",
+          "pinned": false
+        },
+        {
+          "title": "Militarised and fractured: 20 years of Mexico's drug war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WWTJKbG9xRDk5STA1TTBoNllVUmhQbnpkSTdwT0pvalp3TGFRWkdGTXNaVlpsdWtJa0FTc29tbXRRTC1QMEYwb0tRcGdIMDFsZ0pmVmhkYTFva0k?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261210T002748Z",
           "pinned": false
         },
         {
@@ -3089,35 +3097,19 @@
           "pinned": false
         },
         {
-          "title": "World Bank downgrades forecast as war and inflation drag on Myanmar’s fragile economy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHlCdVpPaDYtaDVzdHNnR3hYMXlHSG5pLVdJNkxUZzJlN1hZWXdSQXdDZWlpTFZVTUVnU3NOQmgwVWNZZ192OU13UWM2SUpXcThhdTFXd3V4SXZ0ZllCczFqRFVMcVl0T3VwVF9tMXZSejNaWFgyTkJZZ25YMjV4VVc3aTNQUjhtaExZVnFIR1lkX3o4eUE?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261208T105400Z",
-          "pinned": false
-        },
-        {
-          "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
+          "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem5qMmIxNUpVWWtmYXpsWHdzNFZSMjBtOXptdDlvbHZNcHdDZTZnX0V4VUh0elhzaTZNczNGaXp5UXMwNE1WNjl4Zl9kdWZIRUxrVWtFUHV5eTlWMlloa2pvUFRnb25RTzZKQm5LUDRITnlRT2tWU0RXZzZsOXduQ1daZTdFSmdjNllNb3Bxemh5enAyYjhqUzN6Qi1RazdTaGRnZXgxcmQ3Q19zdVVJd1N5RdIBuAFBVV95cUxObVpVT0NXdW1NZzRDZjZtS010cHBTdzBaYlJ3TVlBdTNGaThhUEdSRmFORHkyV24wWWRBNTBFMFAtSkl0cVRHVHRUWVN6SjFkdzJBT2pWVUZZSE9SNGFkR25GN0ttWXhURW52V0kyUHFxUGdmRGN0Qk9QWEk5RVc5X09zcHMzNTJ2QlRLbndMX3BLUWJtbjk2MDdQbnNnX1RXaFFDem9wLWVpSktfZktlSy1yb2RXUHVF?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261207T142102Z",
+          "seen": "20261208T131306Z",
           "pinned": false
         },
         {
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcjA0LXRscHA0aGZEcUt5ZUFaVGZzRVRvYi1ZOHVsMzd2UVpDRjZ5WFRRcVdQUmdRYnI2US1XUXNtR3ludkZaSVV1NzM4LW9QQks1TlJjMXBZWTg?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261208T165650Z",
-          "pinned": false
-        },
-        {
-          "title": "Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261209T175252Z",
+          "seen": "20261210T002817Z",
           "pinned": false
         },
         {
@@ -3129,6 +3121,30 @@
           "pinned": false
         },
         {
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T165650Z",
+          "pinned": false
+        },
+        {
+          "title": "The Global Story | Will the Iran war derail Vance and Rubio’s 2028 prospects?",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MeEhDakdoSU92ZGVHaW5mVDJ0TWpqUXBTV1FTcjhVc1lyOWlmQTJmN2FlYjJyd1VHTTM4LWZzbkNZNTZfVHZoelcxWHh6Xy1j?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261207T102544Z",
+          "pinned": false
+        },
+        {
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOE43cmJQZzBETm1xYU9wZDNJYVd3YTdOdGpXVGtwMmo3bl9HQmp1N0JfWjZHY1djM200YVprYXVyZldGUjNaTnJreGJCcjF6XzR4MmpFWWlfc0ZHVi04Z0Eteld2MHVJWUJKX0tOd0hKVXllRG9FT19lYTJNUUlUUE9nRll4TVB4QTh3S0NBWl9QRTVuc1JCZU1HOGJGWDVYaWtIZUZNNEQ4THlzZWdnNTRYaU80d9IBuwFBVV95cUxQaTlVNXFTRTZIZzgtMGQtTXh5TVZFWWZVaHZtNEtaYllENjdOQldrVTVxdkJVX09ZQktCRWtUTFhBOUluR1lodmVYc0JzYVlmNjRqOU94NjFyWTRTM3pNbmFMTk44NkMxMU5rVEtBNnFqNF9NNklvS3NfeVRjOFZhLWpmVm1WUVBmMlI5MnNWd043aU5mQkJ0WjZlRE1ZWGJqOWxqLW01cFEtbUZYMTJlRkhqOHJYSFBDSTQ4?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261210T020317Z",
+          "pinned": false
+        },
+        {
           "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFUbm9fTEhnZDhrZGJFYlRSRlFFR19Eb2g4VkgtVkgzM2lnRnMtQV9ZaXkzYWFqYm9yRDgwQ0xGUXJNTDg5U1ZFQXM5X05TY3V2SDlkQkZBMmZYWTRndmlGekt0RzFsYnExNjdqZjM0SjRPWC1tdllfYU9QakJ1Mjc3ZF91dHYzaDlEdXlNSXVxeVp3NWdjM091b1JuRWJqSHkwREJkS1hxeVhT0gGyAUFVX3lxTE04V2tLdnktdU8xR0l5MEstTDE2UThiRUxoV0s5Zi1ST3o0dG02dlMtOXlOYk4zUFNZZUxWcjBiQkVsY21pN2VoMVlrMUV4QzBmTEdJcC1uVlBsRXJBY2hIbVJ5ZHlyNlE2RzhrUGJZWVFLNzhsVE82aVhIelpOS09VX2ZtRVdtRG03WC1YRFEtRnBkeGtVZGRsckwyek5xdy1ITjNId3NOcExEU0p1S2NXb2c?oc=5",
           "domain": "aljazeera.com",
@@ -3137,19 +3153,11 @@
           "pinned": false
         },
         {
-          "title": "UN Security Council demands end to attacks on hospitals in war",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
+          "title": "Germany’s AfD to lead first far-right state government since World War II",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRraEhTT0ZqV2djalBJRmh1MktvRFk1Z1dZY0oyakNfNVd0YlFnWFV6aG1rTmhpUkJtMVJZTXhhN0dVaFpnVEdkTVhTWWpqNnVJZ0k4WE96RTEwRlhhM1NMLWxCSDMxSkhFRGp2Rkh2dFQ3QnpaQl9kZU40THAzeDFjbzdsRkdJMUJ3MnYyYUJpZlNydF9Sc1NhWU9rMDduZ0lOdFFBUjViSjRkcWk2ZUc4b9IBuAFBVV95cUxPRUNYNldIN2RVZndjUm1YOFBhZS10eDZ6dTVnTnhxYk92MmltdHhmUVZwRG02V0dfOGFKOUhIekNDT2RONVpmVG1xT3Z3dmZteXR2TXJuN2hpYU8wNmhHb0wzTzJ3NExMRUp6V0s2SmJVMHlHeUJfZ3N2NjcxQVdMNEdSWXRMdUVHd2hqZU9rQ3dtQktVa19kTHhDT3dCbEEtTHJwR0RnTHFiZG9fdFQ0VmJLSnVFMkJm?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261208T150144Z",
-          "pinned": false
-        },
-        {
-          "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261206T023600Z",
+          "seen": "20261208T180414Z",
           "pinned": false
         },
         {
@@ -3161,14 +3169,6 @@
           "pinned": false
         },
         {
-          "title": "How historic railways are fighting a 'war of attrition' against weather",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261208T060604Z",
-          "pinned": false
-        },
-        {
           "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGR3dHZTX3hOdThwZ2YzcEJmWUFyQUJtcGdPeEpuZWxUdmdQekJManNUdGtlc0JjYnR6T2xvNnVCWm5LSldnVHBLWWxwMElUdHc3eHlrcGNmUFRwOEh4RE9waWQ1ZUtKTGVYTWQzd2pxMGdlZlU5VWo5YjdKUmdCYnNLZTQ5ZGF1UElScldiaGlNMGJySUZ5d0d3T2oyTVNIaEhNaTZmYmJWYW5MQ1UtaDVWMkktYUhBczNUNnhLOW7SAcYBQVVfeXFMTTR0OTF0cUZhNlQzNVNTSFVVaDMxSEpxMzZwTTJ0QjlpMmxQYlpCY2pwcU1RUEF5TXJMdmc3bFo1ZGdFblUtR1dYbGxnOGdqOHdXZW9wTGVoVmVhWDBnczA2bWxqSWZURHVVRTh0eGNPYlNLSHZRYl94VTMtREZRQ21HZWxsd2hmcGd1S1NNUnN6RFZzNzN1dUpEdlFUOFpqeVhKRTVLbEU4YkZLQXlKVlRpeGVhUGZfZ29rWFh4VTF4a2dOdVVB?oc=5",
           "domain": "aljazeera.com",
@@ -3177,43 +3177,19 @@
           "pinned": false
         },
         {
-          "title": "Fresh US amphibious group arrives in CENTCOM region amid Iran war",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzh3cW84REVwaHh2bXRsbnZncXNmY0RfQ1pxb044c1M2ajAxaXJPdE9WN3dqVkoxd1hkTXIyZlN1NVhhaGJXWFZjZGZzVVhRZnRVTG5jVnhMUm9jTXp6NnQ0ZXdsV3gyb1gxemVpRk1GS3o4ME8zSUpPODNYT3pIWXpaZ2JLYVpDLTNmMGxjWFIxVVRQaTBZeHFNdWg3Sk5LNHVCaEpwd2Ytd3M?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261206T165025Z",
-          "pinned": false
-        },
-        {
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZHp1ekVfV2x6UkVzcXV1WlRtM09YY2xHQjhfZjEyQUNzMC1qMHI1NEdMYWpXNFYyaFBZbXNVOUkxc29peXU0NnR2Y1JXaEtRa05USHlCX0g1VFU?oc=5",
-          "domain": "bbc.com",
+          "title": "UN Security Council demands end to attacks on hospitals in war",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261207T113845Z",
+          "seen": "20261208T150144Z",
           "pinned": false
         },
         {
-          "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3Jxa1hMQlhMUzFDbTlWTVZMLUhBY0xwM054bHBQOHZPdHNUdDQ3a3lMblBTcTJ5MjdORmZzNGFTeEFfbVMwZGxTQXVuT1B5Y0RLdTNtMlNnSVlBOThnX2RxUV9iU1BvY2tBdTNvMTB5bkw0OFo0dkxGVVBpWFRHbW11LTdBTk0zOGpzVFBfVzVvcG9lTnU2N2xBaEpkRXkzTEc4U3hPVk1EMlZXOExV?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261208T032111Z",
-          "pinned": false
-        },
-        {
-          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-          "domain": "apnews.com",
+          "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261207T190500Z",
-          "pinned": false
-        },
-        {
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNkNFR0tCOHE4SV9tS0xRaTFaZTJFbkszdUQtVG9OSzBPNWkxVmR3c04yNm5zTjFVZG10ZzRxOGduQ3JpVF92ZXNMbndtWGVYM1dRd1FLUjJaMk0?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261208T121811Z",
+          "seen": "20261207T142102Z",
           "pinned": false
         },
         {
@@ -3225,11 +3201,35 @@
           "pinned": false
         },
         {
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
+          "title": "How Severn Valley Railway is fighting a 'war' against weather",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261208T060604Z",
+          "pinned": false
+        },
+        {
+          "title": "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHFoZEE5VmdJMi05endGRG9YLWZrR1JWUWNsNlVTYmwtR1BWVVg3R2NWclVKQk5SOU9qcGNpTHhzUnZXdVpRNVRxRHl6bkR5QTFrX3FoZHNjUTZjNXRSdzIteHNIMHZlNjV1QmR5ZnNkcjZjc2pDRXhoSEc2amM5WlU5bVplZVMyU3hidS1NOEhEWDJPTDZWSUtkbmE2RTV3S2JNem4xMXpfVHlSYXFwMHhUZDRvSUdqanc?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261207T074003Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0UwTzFKSk15Tm9CbF9JeDkwbzM0YnJiSF9EZmlIU2xZMF9XakZQbzZYeVMzOGlUa2dyZ2tTMjVuTmhEUnc5a2NjcFp2cmdqdzNQYnhkUkZRVVc2ZWJWU0N0d2txbnREaG8tYS02VEd5TTVIWVI4S3I1ZjlmY0Frby1hMnNHSEJtVFhZU0R4SjZoa0w0OV9CWnU0OGN0Q3FaMlUtRlVnRdIBrAFBVV95cUxPT2lsdWtOc1hMQklvbzlrR0lyQi1LbUVBRHF0elZ3cUU5cXpKS0Zoc2FXWEFhNnZ2UHgxVFhycFVIb0xMLXpuLTFxeEowRlBXOS1hazBRUm9UUm9ERW5RZ0UwZWJlc01MVlVEamVHNEE3WlRCZ05LS05mLV9BWnBHcFkzbGNuQUkyOVhYWWM2NEZQcjlJa3B6U050STFHeU95STR5bGFjcGNERGNG?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261208T114047Z",
+          "seen": "20261210T115910Z",
+          "pinned": false
+        },
+        {
+          "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3Jxa1hMQlhMUzFDbTlWTVZMLUhBY0xwM054bHBQOHZPdHNUdDQ3a3lMblBTcTJ5MjdORmZzNGFTeEFfbVMwZGxTQXVuT1B5Y0RLdTNtMlNnSVlBOThnX2RxUV9iU1BvY2tBdTNvMTB5bkw0OFo0dkxGVVBpWFRHbW11LTdBTk0zOGpzVFBfVzVvcG9lTnU2N2xBaEpkRXkzTEc4U3hPVk1EMlZXOExV?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261208T032111Z",
           "pinned": false
         }
       ],
@@ -3244,15 +3244,6 @@
           "reportedAt": "2026-12-07T14:34:51Z"
         },
         {
-          "id": "report-69a5b5658452",
-          "title": "Egypt warns that escalation along Sudan’s eastern border threatens regional and international peace",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3lheWpwcTZIUEdrY2ZnQzY2dUxjLUI3S2JkR2RsVDM1NXlvakpRQkF5QWlkVmZYVU1iSTRpZlFlMy1ab2VMVU1WT2JxWlAzaGZYcTZKVmFZOERudWZnMXpMRTBPOExvTEtPLVU4WFNNY2szZ1dzSlMzMVZadlkwYmE4VlBfUXZRUF9zU2NiamF0bk5FSXR5Ym5kM1VheXNWdDlCWGdpUU9LMV9KajRDMkFzelJVQlB3THhROWRtVDcyeFc5eE5yeDlBWVpjdDNB?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-08T00:34:29Z"
-        },
-        {
           "id": "report-a25308bd4693",
           "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkZCd0VUTzZGdF84MmJmUXpldFlIOWZHdldCX1owS3hWSjhRYkJWcTV6Q1I0cEh0LThKdmhCQkdmc2pSTHJQN1ltWTc0NWJpcUVBZ3dwRTFmZ3hIaVg1c25GY2NIbFR3UVJrZTd5Uk42SmdzRzBLOVZfaTU2TVNGdDBYeFVtSlVteV9NcW1mTkFsZ09FWmplT0tPXzNoTGp3ZTJpQXJMWjZWNGoxXzFabWJB0gG3AUFVX3lxTE5EN3JITEZtVTNDUTctQWxVVGNWbkp4bHFNMzh0N1M2U2YxNVNZM2xpN09jc1ZmSHUwTjFSWWozQ0d2dGQ1V2hIOEs3ZnkzbTdkSXh0X1pFaFdoMndPZFV4UEdydWd4el9NcXVOQzA1R21uOGxlUlZaMUg0Y21SWnhPTHpkc2xZWE4ybGtxVkFKZ2ZadElpRDJVNUZLNEZ1cHM5djJfRGY2RGZqOUppSFd5aDNFZ2R6dw?oc=5",
@@ -3260,6 +3251,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-07T23:35:37Z"
+        },
+        {
+          "id": "report-69a5b5658452",
+          "title": "Egypt warns that escalation along Sudan’s eastern border threatens regional and international peace",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPN3lheWpwcTZIUEdrY2ZnQzY2dUxjLUI3S2JkR2RsVDM1NXlvakpRQkF5QWlkVmZYVU1iSTRpZlFlMy1ab2VMVU1WT2JxWlAzaGZYcTZKVmFZOERudWZnMXpMRTBPOExvTEtPLVU4WFNNY2szZ1dzSlMzMVZadlkwYmE4VlBfUXZRUF9zU2NiamF0bk5FSXR5Ym5kM1VheXNWdDlCWGdpUU9LMV9KajRDMkFzelJVQlB3THhROWRtVDcyeFc5eE5yeDlBWVpjdDNB?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-08T00:34:29Z"
         },
         {
           "id": "report-8e4ae288d144",
@@ -3271,13 +3271,22 @@
           "reportedAt": "2026-12-08T12:23:52Z"
         },
         {
-          "id": "report-fe8130b4f332",
-          "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem5qMmIxNUpVWWtmYXpsWHdzNFZSMjBtOXptdDlvbHZNcHdDZTZnX0V4VUh0elhzaTZNczNGaXp5UXMwNE1WNjl4Zl9kdWZIRUxrVWtFUHV5eTlWMlloa2pvUFRnb25RTzZKQm5LUDRITnlRT2tWU0RXZzZsOXduQ1daZTdFSmdjNllNb3Bxemh5enAyYjhqUzN6Qi1RazdTaGRnZXgxcmQ3Q19zdVVJd1N5RdIBuAFBVV95cUxObVpVT0NXdW1NZzRDZjZtS010cHBTdzBaYlJ3TVlBdTNGaThhUEdSRmFORHkyV24wWWRBNTBFMFAtSkl0cVRHVHRUWVN6SjFkdzJBT2pWVUZZSE9SNGFkR25GN0ttWXhURW52V0kyUHFxUGdmRGN0Qk9QWEk5RVc5X09zcHMzNTJ2QlRLbndMX3BLUWJtbjk2MDdQbnNnX1RXaFFDem9wLWVpSktfZktlSy1yb2RXUHVF?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-bd138e2ea3a4",
+          "title": "World Bank downgrades forecast as war and inflation drag on Myanmar’s fragile economy",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHlCdVpPaDYtaDVzdHNnR3hYMXlHSG5pLVdJNkxUZzJlN1hZWXdSQXdDZWlpTFZVTUVnU3NOQmgwVWNZZ192OU13UWM2SUpXcThhdTFXd3V4SXZ0ZllCczFqRFVMcVl0T3VwVF9tMXZSejNaWFgyTkJZZ25YMjV4VVc3aTNQUjhtaExZVnFIR1lkX3o4eUE?oc=5",
+          "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T13:13:06Z"
+          "reportedAt": "2026-12-08T10:54:00Z"
+        },
+        {
+          "id": "report-2124b77701d0",
+          "title": "Militarised and fractured: 20 years of Mexico's drug war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WWTJKbG9xRDk5STA1TTBoNllVUmhQbnpkSTdwT0pvalp3TGFRWkdGTXNaVlpsdWtJa0FTc29tbXRRTC1QMEYwb0tRcGdIMDFsZ0pmVmhkYTFva0k?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-10T00:27:48Z"
         },
         {
           "id": "report-6dcf65fd0389",
@@ -3289,40 +3298,22 @@
           "reportedAt": "2026-12-07T11:33:53Z"
         },
         {
-          "id": "report-bd138e2ea3a4",
-          "title": "World Bank downgrades forecast as war and inflation drag on Myanmar’s fragile economy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHlCdVpPaDYtaDVzdHNnR3hYMXlHSG5pLVdJNkxUZzJlN1hZWXdSQXdDZWlpTFZVTUVnU3NOQmgwVWNZZ192OU13UWM2SUpXcThhdTFXd3V4SXZ0ZllCczFqRFVMcVl0T3VwVF9tMXZSejNaWFgyTkJZZ25YMjV4VVc3aTNQUjhtaExZVnFIR1lkX3o4eUE?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T10:54:00Z"
-        },
-        {
-          "id": "report-740498ba9089",
-          "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
+          "id": "report-fe8130b4f332",
+          "title": "US Navy deaths by suicide challenge Hegseth account of health on warships",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPem5qMmIxNUpVWWtmYXpsWHdzNFZSMjBtOXptdDlvbHZNcHdDZTZnX0V4VUh0elhzaTZNczNGaXp5UXMwNE1WNjl4Zl9kdWZIRUxrVWtFUHV5eTlWMlloa2pvUFRnb25RTzZKQm5LUDRITnlRT2tWU0RXZzZsOXduQ1daZTdFSmdjNllNb3Bxemh5enAyYjhqUzN6Qi1RazdTaGRnZXgxcmQ3Q19zdVVJd1N5RdIBuAFBVV95cUxObVpVT0NXdW1NZzRDZjZtS010cHBTdzBaYlJ3TVlBdTNGaThhUEdSRmFORHkyV24wWWRBNTBFMFAtSkl0cVRHVHRUWVN6SjFkdzJBT2pWVUZZSE9SNGFkR25GN0ttWXhURW52V0kyUHFxUGdmRGN0Qk9QWEk5RVc5X09zcHMzNTJ2QlRLbndMX3BLUWJtbjk2MDdQbnNnX1RXaFFDem9wLWVpSktfZktlSy1yb2RXUHVF?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-07T14:21:02Z"
+          "reportedAt": "2026-12-08T13:13:06Z"
         },
         {
-          "id": "report-70870d1cfa85",
-          "title": "Far right takes power in German state for first time since World War Two",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "id": "report-62b008ae9620",
+          "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NcjA0LXRscHA0aGZEcUt5ZUFaVGZzRVRvYi1ZOHVsMzd2UVpDRjZ5WFRRcVdQUmdRYnI2US1XUXNtR3ludkZaSVV1NzM4LW9QQks1TlJjMXBZWTg?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T16:56:50Z"
-        },
-        {
-          "id": "report-60dd05287ab4",
-          "title": "Putin pledges to take Zaporizhia; Ukraine attack kills 8 in western Russia",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY3UyNTJaUmlpbmxpY09uSGg3MHRrbVZFX3A1eDNZRk5OYU0zR2JkeGliYU1Oa21nOEZvTXBEQWhUZDNuX3VsVG5oWnYwTmZHNjJwa3N5UF80SXJmWkpyV0pTRDNEOGtYVkNBZEFDNG9MUDRLS0RyYkVwQ3JiVGlUanV2eWZHM0NTVEdZaENGaXRIS0U3SGRtQmZTNTNkbWtRVGdtRi1uc9IBrAFBVV95cUxOaUFkcUV6M2ozc3lfUWtxbTBaZENHNlkyclNmOENvRkNKQmhFdHdkQTRQYWhJdGpjMDVVUGJ6MXpBZWd3UnpEd2JJbWFreXdRM0NaM3VxWkVYdzNYV0hWM1BOOWN4dHRhbkFRclItUGl0T2lFakcyNWNOaDBHM1E3czBpZ1NHWkt1MEJYQlZaRFA3c1hLYkU1NldZZDYwa3c5cFZNTDZmRGRUNHZH?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-09T17:52:52Z"
+          "reportedAt": "2026-12-10T00:28:17Z"
         },
         {
           "id": "report-f426e3abcfb2",
@@ -3334,6 +3325,33 @@
           "reportedAt": "2026-12-08T15:30:55Z"
         },
         {
+          "id": "report-70870d1cfa85",
+          "title": "Far right takes power in German state for first time since World War Two",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mQnZXTnk3bDdtRTZIWE9iU3dqZVpuZHcwbmtiYlQtU1FndEFKWmRMRHhvTW1Mb3ZSTmhvcURCZjJCeGlyWF9Dd3BsemQ1VzQ1VzJ0WUtmZWxZNE0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T16:56:50Z"
+        },
+        {
+          "id": "report-e574ed583fad",
+          "title": "The Global Story | Will the Iran war derail Vance and Rubio’s 2028 prospects?",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MeEhDakdoSU92ZGVHaW5mVDJ0TWpqUXBTV1FTcjhVc1lyOWlmQTJmN2FlYjJyd1VHTTM4LWZzbkNZNTZfVHZoelcxWHh6Xy1j?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-07T10:25:44Z"
+        },
+        {
+          "id": "report-4cdd3bbe70ec",
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOE43cmJQZzBETm1xYU9wZDNJYVd3YTdOdGpXVGtwMmo3bl9HQmp1N0JfWjZHY1djM200YVprYXVyZldGUjNaTnJreGJCcjF6XzR4MmpFWWlfc0ZHVi04Z0Eteld2MHVJWUJKX0tOd0hKVXllRG9FT19lYTJNUUlUUE9nRll4TVB4QTh3S0NBWl9QRTVuc1JCZU1HOGJGWDVYaWtIZUZNNEQ4THlzZWdnNTRYaU80d9IBuwFBVV95cUxQaTlVNXFTRTZIZzgtMGQtTXh5TVZFWWZVaHZtNEtaYllENjdOQldrVTVxdkJVX09ZQktCRWtUTFhBOUluR1lodmVYc0JzYVlmNjRqOU94NjFyWTRTM3pNbmFMTk44NkMxMU5rVEtBNnFqNF9NNklvS3NfeVRjOFZhLWpmVm1WUVBmMlI5MnNWd043aU5mQkJ0WjZlRE1ZWGJqOWxqLW01cFEtbUZYMTJlRkhqOHJYSFBDSTQ4?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-10T02:03:17Z"
+        },
+        {
           "id": "report-ac38ec25eb97",
           "title": "US congressman backtracks on calling Israel’s war in Gaza a ‘genocide’",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFUbm9fTEhnZDhrZGJFYlRSRlFFR19Eb2g4VkgtVkgzM2lnRnMtQV9ZaXkzYWFqYm9yRDgwQ0xGUXJNTDg5U1ZFQXM5X05TY3V2SDlkQkZBMmZYWTRndmlGekt0RzFsYnExNjdqZjM0SjRPWC1tdllfYU9QakJ1Mjc3ZF91dHYzaDlEdXlNSXVxeVp3NWdjM091b1JuRWJqSHkwREJkS1hxeVhT0gGyAUFVX3lxTE04V2tLdnktdU8xR0l5MEstTDE2UThiRUxoV0s5Zi1ST3o0dG02dlMtOXlOYk4zUFNZZUxWcjBiQkVsY21pN2VoMVlrMUV4QzBmTEdJcC1uVlBsRXJBY2hIbVJ5ZHlyNlE2RzhrUGJZWVFLNzhsVE82aVhIelpOS09VX2ZtRVdtRG03WC1YRFEtRnBkeGtVZGRsckwyek5xdy1ITjNId3NOcExEU0p1S2NXb2c?oc=5",
@@ -3343,22 +3361,13 @@
           "reportedAt": "2026-12-08T15:42:45Z"
         },
         {
-          "id": "report-102003d8e484",
-          "title": "UN Security Council demands end to attacks on hospitals in war",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
+          "id": "report-145417478e3b",
+          "title": "Germany’s AfD to lead first far-right state government since World War II",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWDRraEhTT0ZqV2djalBJRmh1MktvRFk1Z1dZY0oyakNfNVd0YlFnWFV6aG1rTmhpUkJtMVJZTXhhN0dVaFpnVEdkTVhTWWpqNnVJZ0k4WE96RTEwRlhhM1NMLWxCSDMxSkhFRGp2Rkh2dFQ3QnpaQl9kZU40THAzeDFjbzdsRkdJMUJ3MnYyYUJpZlNydF9Sc1NhWU9rMDduZ0lOdFFBUjViSjRkcWk2ZUc4b9IBuAFBVV95cUxPRUNYNldIN2RVZndjUm1YOFBhZS10eDZ6dTVnTnhxYk92MmltdHhmUVZwRG02V0dfOGFKOUhIekNDT2RONVpmVG1xT3Z3dmZteXR2TXJuN2hpYU8wNmhHb0wzTzJ3NExMRUp6V0s2SmJVMHlHeUJfZ3N2NjcxQVdMNEdSWXRMdUVHd2hqZU9rQ3dtQktVa19kTHhDT3dCbEEtTHJwR0RnTHFiZG9fdFQ0VmJLSnVFMkJm?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T15:01:44Z"
-        },
-        {
-          "id": "report-6dc6dd3e86cb",
-          "title": "CIA chief says Russia won't end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOazNFdFh6ZUFYQzR2X2ZFbDE1V1FrTlpXRjBPQUFzcXo3WUtJVldRSmh0YnB4WTc3SlRBZEdETXRtQ0JraWlwZjFoS1l5NV9RVjFtRWx4dFM0M01oa2ZwOUlDUlZWaW16SzNZR2tTT2pIemd4WnNtQ3pVSGVaMVE2TElHUnJNazZ2WGdxVHF1Z3dUSUs3STBhUWJrZmY4NFRVWEtheThtdk8?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-06T02:36:00Z"
+          "reportedAt": "2026-12-08T18:04:14Z"
         },
         {
           "id": "report-5a2d79884892",
@@ -3370,15 +3379,6 @@
           "reportedAt": "2026-12-07T06:19:17Z"
         },
         {
-          "id": "report-c1821f4f5427",
-          "title": "How historic railways are fighting a 'war of attrition' against weather",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T06:06:04Z"
-        },
-        {
           "id": "report-7e409c0f0a27",
           "title": "Norway FM: Israeli government created ‘permissive environment’ for Gaza war",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRGR3dHZTX3hOdThwZ2YzcEJmWUFyQUJtcGdPeEpuZWxUdmdQekJManNUdGtlc0JjYnR6T2xvNnVCWm5LSldnVHBLWWxwMElUdHc3eHlrcGNmUFRwOEh4RE9waWQ1ZUtKTGVYTWQzd2pxMGdlZlU5VWo5YjdKUmdCYnNLZTQ5ZGF1UElScldiaGlNMGJySUZ5d0d3T2oyTVNIaEhNaTZmYmJWYW5MQ1UtaDVWMkktYUhBczNUNnhLOW7SAcYBQVVfeXFMTTR0OTF0cUZhNlQzNVNTSFVVaDMxSEpxMzZwTTJ0QjlpMmxQYlpCY2pwcU1RUEF5TXJMdmc3bFo1ZGdFblUtR1dYbGxnOGdqOHdXZW9wTGVoVmVhWDBnczA2bWxqSWZURHVVRTh0eGNPYlNLSHZRYl94VTMtREZRQ21HZWxsd2hmcGd1S1NNUnN6RFZzNzN1dUpEdlFUOFpqeVhKRTVLbEU4YkZLQXlKVlRpeGVhUGZfZ29rWFh4VTF4a2dOdVVB?oc=5",
@@ -3388,49 +3388,22 @@
           "reportedAt": "2026-12-07T14:24:25Z"
         },
         {
-          "id": "report-d30e793555cd",
-          "title": "Fresh US amphibious group arrives in CENTCOM region amid Iran war",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzh3cW84REVwaHh2bXRsbnZncXNmY0RfQ1pxb044c1M2ajAxaXJPdE9WN3dqVkoxd1hkTXIyZlN1NVhhaGJXWFZjZGZzVVhRZnRVTG5jVnhMUm9jTXp6NnQ0ZXdsV3gyb1gxemVpRk1GS3o4ME8zSUpPODNYT3pIWXpaZ2JLYVpDLTNmMGxjWFIxVVRQaTBZeHFNdWg3Sk5LNHVCaEpwd2Ytd3M?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-06T16:50:25Z"
-        },
-        {
-          "id": "report-4341afcd9552",
-          "title": "Zelensky warns UK that Russia 'hates you'",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wZHp1ekVfV2x6UkVzcXV1WlRtM09YY2xHQjhfZjEyQUNzMC1qMHI1NEdMYWpXNFYyaFBZbXNVOUkxc29peXU0NnR2Y1JXaEtRa05USHlCX0g1VFU?oc=5",
-          "domain": "bbc.com",
+          "id": "report-102003d8e484",
+          "title": "UN Security Council demands end to attacks on hospitals in war",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc2QxSFIwOXVVbkRFQzI0RnNxN3hJcTFRdUxaRFJSSUtQLWY1N1JGb2FDRmdMcTFSRXFQNzJVeUxzNVExS3JCc05KZTFJZ0xZRHlZTFk5MjNJd3FCbDhyQVpKTzFBQVBUalZkX2dBTGU5ejhVMGx0cE51QVUzb0xXU19CRV9mNVJ5QjkyX21MQmx5aU9FaTI4UWQ4OExZUUpwOEFZeTh30gGrAUFVX3lxTE9oMVZrOGc3MTBlQ3I5ZlNIQWFHT1BKTjBmTXN0bUptaTM2Tm5fOFIwQ1IxUDNydkU2eG1Ja251UUplOGdUTlBGOWZ4d2VHMFFtS05aYkxQZFRzRVRCZTFtMmpsRkZ2dS1XVXpDbmtDdzIxX2NaV0hrWlItd3hneGtuZDczVkxLQlBiRkJyc1NDbk5URG9fbkFaQjZDdXh5UXV2elVQUnNjTzh6Yw?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-07T11:38:45Z"
+          "reportedAt": "2026-12-08T15:01:44Z"
         },
         {
-          "id": "report-4cf8267f43a7",
-          "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3Jxa1hMQlhMUzFDbTlWTVZMLUhBY0xwM054bHBQOHZPdHNUdDQ3a3lMblBTcTJ5MjdORmZzNGFTeEFfbVMwZGxTQXVuT1B5Y0RLdTNtMlNnSVlBOThnX2RxUV9iU1BvY2tBdTNvMTB5bkw0OFo0dkxGVVBpWFRHbW11LTdBTk0zOGpzVFBfVzVvcG9lTnU2N2xBaEpkRXkzTEc4U3hPVk1EMlZXOExV?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-08T03:21:11Z"
-        },
-        {
-          "id": "report-e77d1edc675c",
-          "title": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
-          "domain": "apnews.com",
+          "id": "report-740498ba9089",
+          "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0dSUkFVQTcwMUpaTkVtYmdaUkkwYV9EVHBZeHc5M3ZxY3FXM2N3cXVtU1FvdzlIV1ZlUE9YSkZValpLNHNQR3A5Q01DUkd1akYwbFhaeE9JV1F1RmpTYk03NU5uZ2IydDczczJtU2c0SXhCdFJYdlp4QTcxbkZJejNaUlJyWngyTWRwU2JiUDhLa2ViWTlBTGk3S3lNRnpPQlp3ZEdXbmpLVGPSAbABQVVfeXFMUGdBMWZuXzc0bGs4M2RZdHAxbkg1VlBhc1VxRWM3QzlVVEltNjUtREpiRHlzYUQwUENYd3gycjVndTVMSDFaUElLOEdQeG9zME9mWVBoZmRLeC13LWpMSnlYblNWYXA2QzZiYlcydzZFT05vNHY1OFVsT3UwUWhPT2pJQ1lSMnBicW1qclRmV3FJbmRUb19HYTJvek1YZ2Q2SGJjenpUMkx4S3dEeFoxNW4?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-07T19:05:00Z"
-        },
-        {
-          "id": "report-20040f422549",
-          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wNkNFR0tCOHE4SV9tS0xRaTFaZTJFbkszdUQtVG9OSzBPNWkxVmR3c04yNm5zTjFVZG10ZzRxOGduQ3JpVF92ZXNMbndtWGVYM1dRd1FLUjJaMk0?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T12:18:11Z"
+          "reportedAt": "2026-12-07T14:21:02Z"
         },
         {
           "id": "report-605d3d21d6ec",
@@ -3442,13 +3415,40 @@
           "reportedAt": "2026-12-08T16:58:49Z"
         },
         {
-          "id": "report-a785abc8eba8",
-          "title": "US shutdown threat: Can Trump pull troops globally, cut Ukraine aid?",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTJWelg3YTJYNXVPeVE2SnNkaEIxRFJfREJ6cXFPVGpoMXpINFpNM2RxT3NBbWlUVlJmeXZRRkYydmptN1ktUm1zeFRJLTR6TkhXNFMwTzlub1F6am02WmxNbEhfa3MxQzRiNjFOV0pmbFpIQ1JkcEhIQjF4RU1fUGtMTnRDRnl0VHdxUUVmQmlLMFE0V2d1WFdvZ1ZBSlN1c09rTkhmSEJXZ9IBrwFBVV95cUxPVlpJaGdYaHd5UnpudmFndm80OEZwaUtjd3h6Z3pRY21oRUs2MXhjS2U1TklJUU9rOHpGTzBHczNnSXJpdEVDTzNrazU0eVFuTEdiREQyX3puUjN2bkJYcks4emRpbGFJcFhQRjkxM2g3T3M2Nllmcm1pdjNIelBzODg3cFdoNmtUd2w3UHBXbFJXeGptQVVmOW1NbWF4bTRlWEpZVGN4OUxFRE5YMlNz?oc=5",
+          "id": "report-c1821f4f5427",
+          "title": "How Severn Valley Railway is fighting a 'war' against weather",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SMUtwVEdIZnBVdGh6WWF5b0U4SUd3ZllBQVZaUjFGTW9wTXY3THhhQXg5TzBWT28xT0RtQnp5bEVNUUhuVGhydng5Nml5ekhKVnBZbllfSE00cTQ?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-08T06:06:04Z"
+        },
+        {
+          "id": "report-e9c0887da79b",
+          "title": "Israeli airstrike kills 2 Palestinians in latest Gaza ceasefire violation",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVHFoZEE5VmdJMi05endGRG9YLWZrR1JWUWNsNlVTYmwtR1BWVVg3R2NWclVKQk5SOU9qcGNpTHhzUnZXdVpRNVRxRHl6bkR5QTFrX3FoZHNjUTZjNXRSdzIteHNIMHZlNjV1QmR5ZnNkcjZjc2pDRXhoSEc2amM5WlU5bVplZVMyU3hidS1NOEhEWDJPTDZWSUtkbmE2RTV3S2JNem4xMXpfVHlSYXFwMHhUZDRvSUdqanc?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-07T07:40:03Z"
+        },
+        {
+          "id": "report-5c7d58ad54ea",
+          "title": "Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY0UwTzFKSk15Tm9CbF9JeDkwbzM0YnJiSF9EZmlIU2xZMF9XakZQbzZYeVMzOGlUa2dyZ2tTMjVuTmhEUnc5a2NjcFp2cmdqdzNQYnhkUkZRVVc2ZWJWU0N0d2txbnREaG8tYS02VEd5TTVIWVI4S3I1ZjlmY0Frby1hMnNHSEJtVFhZU0R4SjZoa0w0OV9CWnU0OGN0Q3FaMlUtRlVnRdIBrAFBVV95cUxPT2lsdWtOc1hMQklvbzlrR0lyQi1LbUVBRHF0elZ3cUU5cXpKS0Zoc2FXWEFhNnZ2UHgxVFhycFVIb0xMLXpuLTFxeEowRlBXOS1hazBRUm9UUm9ERW5RZ0UwZWJlc01MVlVEamVHNEE3WlRCZ05LS05mLV9BWnBHcFkzbGNuQUkyOVhYWWM2NEZQcjlJa3B6U050STFHeU95STR5bGFjcGNERGNG?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-08T11:40:47Z"
+          "reportedAt": "2026-12-10T11:59:10Z"
+        },
+        {
+          "id": "report-4cf8267f43a7",
+          "title": "Trump says Zelenskyy will be 'first one' invited to G20 if he ends war",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3Jxa1hMQlhMUzFDbTlWTVZMLUhBY0xwM054bHBQOHZPdHNUdDQ3a3lMblBTcTJ5MjdORmZzNGFTeEFfbVMwZGxTQXVuT1B5Y0RLdTNtMlNnSVlBOThnX2RxUV9iU1BvY2tBdTNvMTB5bkw0OFo0dkxGVVBpWFRHbW11LTdBTk0zOGpzVFBfVzVvcG9lTnU2N2xBaEpkRXkzTEc4U3hPVk1EMlZXOExV?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-08T03:21:11Z"
         },
         {
           "id": "report-281f6679614f",
