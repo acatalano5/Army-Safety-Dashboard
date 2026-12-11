@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T14:26:49.444Z",
+  "generatedAt": "2026-12-11T07:48:16.654Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-10T05:56:45.478Z",
+      "generatedAt": "2026-12-11T07:48:16.654Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,14 +21,6 @@
           "pinned": true
         },
         {
-          "title": "F-16 crashed in the Middle East after ‘incorrect targeting’ by another US aircraft, military says",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261206T215000Z",
-          "pinned": false
-        },
-        {
           "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
           "domain": "airandspaceforces.com",
@@ -37,11 +29,19 @@
           "pinned": false
         },
         {
-          "title": "Marine Corps Borrows Aviation's Mishap Playbook to Train Ground Safety Officers After Deadly AAV Sinking",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHpFaEx1eVhleDJEUXUwSWxwb1dFOEgxYXNBbkZXWmNEaXBBVnJxTGFUOTBvY0pYUmNYYlBvNm9MTFlaVmxLQ0pOSkNSSXFLb3plOThvbmQ3QmdSc2dNMUFJalZsMjI0Ri1EeEN0UVg5bmlFU1ZGVWh0SUtRTzE0NlliWm9IbnhEV1hFMTM3WHJnS3RsRHY5TEJnVkx2akw5ZUxN?oc=5",
+          "title": "F-16 crashed in the Middle East after ‘incorrect targeting’ by another US aircraft, military says",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261206T215000Z",
+          "pinned": false
+        },
+        {
+          "title": "Death by Firing Squad: How Eddie Slovik Became the Only US Soldier Executed for Desertion in WWII",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
           "domain": "military.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261206T080016Z",
+          "seen": "20261209T181458Z",
           "pinned": false
         },
         {
@@ -77,11 +77,35 @@
           "pinned": false
         },
         {
+          "title": "PLR 27-012 – Automobile Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1g4ZjRLcE5ucXdva05jVWlYb3dFOG9POGYxd183a0t4WmZzUDl5Y3ZlYnRkbkNSeVNyOHJlN19yQW9kYnVmN1VQV19DeUw4TWRzclE0NGpYT3BhMlVQaFZ2cWpXUU9JQXhhQ2JVMVdxMnpvZ1YwX2ctVmh2VHUydi1MbkRNcEFxa1ZoV3lZZ21ldU9uY04ya05JYWtTY1QtZ21mZksyYktld01XeDB3RmpCV09qcnBRNndMcDMxZ2VTdHNGVFFRZmRJWWsxWEdpZlF3aDZYaDE4aHBtR3Jv?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261211T041228Z",
+          "pinned": false
+        },
+        {
           "title": "Mishap Investigation Advice",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
           "seen": "20261206T080000Z",
+          "pinned": false
+        },
+        {
+          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261210T033419Z",
+          "pinned": false
+        },
+        {
+          "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261210T213931Z",
           "pinned": false
         },
         {
@@ -93,31 +117,41 @@
           "pinned": false
         },
         {
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oaVV6cGF6OU5sV3JmcXZobXpjdHB1UjhXSmtBVkszODNNajFRVUQ5QWc4ZFVWclhLSHcyVUJBZkdNOVBuYXhUR3VldmtmZkpqUnR6OWhDWTlwc2dZN180cjAwd2ZZekVhU0pWdHY2czNLZlgxM0E?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261203T171134Z",
+          "pinned": false
+        },
+        {
           "title": "U.S. Coast Guard Releases Major Incident Investigation Report into fatal mishap On Lake Of The Woods",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZGFmZWNQMjNmTWNvWUgzdVpuSHE2c1pUc3ZPWXcxYkRqQjlteS1wOFJXNl9EUUlUWlExRS1ZamZxSzZkTjNyYTNoaE5YVk5YYWFLZGM3aFJ1azF1RldZQWRxMTFTR1VLVDhRQk1WOUlnOVFQYm10MjVDT3pwSUFWY1R3VVdOOHJaaEZDYmQ2R0dXNjU0SDhhN3hPTTNFUFJWQ2ZVdHowNFhpbUllR2YzMjhDbEo4aTF0TUNPMGxFR2RjLTRMYXZieC0tV1ZKT2hXaUpz?oc=5",
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261119T080000Z",
           "pinned": false
-        },
-        {
-          "title": "Coast Guard suspends search for woman near Panther Beach",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOUNiVXJTY1UwWlZiT05yQXVSY1F1Z2VGODFXenkxb1cwWExzMjV0Q09YMXQwM2QtN3V6cVhsenR6T2dzZGlBUTNnVDUtRnRRa0JkNXlPcVdqdjltRkVieVlibExrMkZwbHNob25yc2FrUEhZVEhINWtoLTI4MlVjblljRFpXTkt6UTFOOTZybU5ZWUhCM1J4VXJORUU2eFFfVEpoaE5Yb3M3OEdEa3VzRFRWSFo?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261110T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261210T033419Z",
-          "pinned": false
         }
       ],
       "incidents": [
+        {
+          "id": "auto-b75dd510d0b2",
+          "reportDate": "2026-12-11",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "PLR 27-012 – Automobile Mishap Claims One Soldier’s Life",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ1g4ZjRLcE5ucXdva05jVWlYb3dFOG9POGYxd183a0t4WmZzUDl5Y3ZlYnRkbkNSeVNyOHJlN19yQW9kYnVmN1VQV19DeUw4TWRzclE0NGpYT3BhMlVQaFZ2cWpXUU9JQXhhQ2JVMVdxMnpvZ1YwX2ctVmh2VHUydi1MbkRNcEFxa1ZoV3lZZ21ldU9uY04ya05JYWtTY1QtZ21mZksyYktld01XeDB3RmpCV09qcnBRNndMcDMxZ2VTdHNGVFFRZmRJWWsxWEdpZlF3aDZYaDE4aHBtR3Jv?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
         {
           "id": "auto-7075b893ab57",
           "reportDate": "2026-12-10",
@@ -135,6 +169,42 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
           "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-ccf540fc7922",
+          "reportDate": "2026-12-10",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Maritime",
+          "event": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
+          "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-0db6b6647a65",
+          "reportDate": "2026-12-09",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "Death by Firing Squad: How Eddie Slovik Became the Only US Soldier Executed for Desertion in WWII",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
+          "sourceLabel": "military.com"
         },
         {
           "id": "auto-7bd20e4e72ff",
@@ -191,24 +261,6 @@
           "sourceLabel": "apnews.com"
         },
         {
-          "id": "auto-b09b7e22f56d",
-          "reportDate": "2026-12-06",
-          "dateBasis": "report discovery date",
-          "branch": "Marine Corps",
-          "department": "Department of the Navy",
-          "type": "Aviation",
-          "event": "Marine Corps Borrows Aviation's Mishap Playbook to Train Ground Safety Officers After Deadly AAV Sinking",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "REPORTED / UNVALIDATED",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
-          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHpFaEx1eVhleDJEUXUwSWxwb1dFOEgxYXNBbkZXWmNEaXBBVnJxTGFUOTBvY0pYUmNYYlBvNm9MTFlaVmxLQ0pOSkNSSXFLb3plOThvbmQ3QmdSc2dNMUFJalZsMjI0Ri1EeEN0UVg5bmlFU1ZGVWh0SUtRTzE0NlliWm9IbnhEV1hFMTM3WHJnS3RsRHY5TEJnVkx2akw5ZUxN?oc=5",
-          "sourceLabel": "military.com"
-        },
-        {
           "id": "auto-999343f2763c",
           "reportDate": "2026-12-06",
           "dateBasis": "report discovery date",
@@ -243,6 +295,24 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-b09b7e22f56d",
+          "reportDate": "2026-12-06",
+          "dateBasis": "report discovery date",
+          "branch": "Marine Corps",
+          "department": "Department of the Navy",
+          "type": "Aviation",
+          "event": "Marine Corps Borrows Aviation's Mishap Playbook to Train Ground Safety Officers After Deadly AAV Sinking",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRHpFaEx1eVhleDJEUXUwSWxwb1dFOEgxYXNBbkZXWmNEaXBBVnJxTGFUOTBvY0pYUmNYYlBvNm9MTFlaVmxLQ0pOSkNSSXFLb3plOThvbmQ3QmdSc2dNMUFJalZsMjI0Ri1EeEN0UVg5bmlFU1ZGVWh0SUtRTzE0NlliWm9IbnhEV1hFMTM3WHJnS3RsRHY5TEJnVkx2akw5ZUxN?oc=5",
+          "sourceLabel": "military.com"
         },
         {
           "id": "auto-9ddbb59ee6ef",
@@ -297,6 +367,24 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
           "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-ae286ea25758",
+          "reportDate": "2026-12-03",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Aviation",
+          "event": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oaVV6cGF6OU5sV3JmcXZobXpjdHB1UjhXSmtBVkszODNNajFRVUQ5QWc4ZFVWclhLSHcyVUJBZkdNOVBuYXhUR3VldmtmZkpqUnR6OWhDWTlwc2dZN180cjAwd2ZZekVhU0pWdHY2czNLZlgxM0E?oc=5",
+          "sourceLabel": "news.uscg.mil"
         },
         {
           "id": "auto-bf8048dfa97c",
