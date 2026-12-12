@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:53:53.826Z",
+  "generatedAt": "2026-12-12T07:52:22.281Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-11T07:48:16.654Z",
+      "generatedAt": "2026-12-12T07:52:22.281Z",
       "cadence": "daily",
       "items": [
         {
@@ -41,7 +41,7 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
           "domain": "military.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261209T181458Z",
+          "seen": "20261209T180902Z",
           "pinned": false
         },
         {
@@ -85,19 +85,19 @@
           "pinned": false
         },
         {
+          "title": "PLR 27-006 – Motorcycle Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ1VIaFFuSC1RSnQtdFF1Q3hjOE5EYjYydEYyLTNNOElFT3ZIZkRqRkxXTzVsZEp2SjF1MWQ0MUxRVTBIcnU3ZjNROXNCN2VzYUpyakdONWg2cV9fTHdRQWM0ZGxrWlNLUlI2SzJXaUNhT0NxSTduWU05VFBWX0t1Sk43TjBFS3JycDlEbmNPQTc1UUdIMTM3X0taaThFX3U2SVUwdEJZcEtlanlxRXVCU1lDcklCc0ZPdno0MmlQYnBxRExLc1NlREZiSUpubTBPTXZaNEdrR1NSS0JTLTBZ?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261119T080000Z",
+          "pinned": false
+        },
+        {
           "title": "Mishap Investigation Advice",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
           "seen": "20261206T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261210T033419Z",
           "pinned": false
         },
         {
@@ -109,19 +109,19 @@
           "pinned": false
         },
         {
+          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261210T033419Z",
+          "pinned": false
+        },
+        {
           "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261202T203251Z",
-          "pinned": false
-        },
-        {
-          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oaVV6cGF6OU5sV3JmcXZobXpjdHB1UjhXSmtBVkszODNNajFRVUQ5QWc4ZFVWclhLSHcyVUJBZkdNOVBuYXhUR3VldmtmZkpqUnR6OWhDWTlwc2dZN180cjAwd2ZZekVhU0pWdHY2czNLZlgxM0E?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261203T171134Z",
           "pinned": false
         },
         {
@@ -153,24 +153,6 @@
           "sourceLabel": "safety.army.mil"
         },
         {
-          "id": "auto-7075b893ab57",
-          "reportDate": "2026-12-10",
-          "dateBasis": "report discovery date",
-          "branch": "Coast Guard",
-          "department": "Department of Homeland Security",
-          "type": "Maritime",
-          "event": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "OFFICIAL INTAKE",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
-          "sourceLabel": "news.uscg.mil"
-        },
-        {
           "id": "auto-ccf540fc7922",
           "reportDate": "2026-12-10",
           "dateBasis": "report discovery date",
@@ -186,6 +168,24 @@
           "sourceTier": "Official military source",
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
+          "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-7075b893ab57",
+          "reportDate": "2026-12-10",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Maritime",
+          "event": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
           "sourceLabel": "news.uscg.mil"
         },
         {
@@ -475,6 +475,24 @@
           "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
           "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc1ZNUGF5Q3VxU0ZlYURKZVppLU9LbEEycWhVdmV5Q2s1VnhBMUptU1J6cWg5eVhOSXRKUUd2VFVBdlpXRFhMQUh5R2d4RWcxdzdidGZZN0ZyaHAxRjNPSms2U29DYXJsY0lja21kMk5feXBNdzJGNlUwR1p3bksyRnFXb3IzMmZvQnFXaVBLbndLRFc4UmJLQ09mM2ZTbEZtQS1oNg?oc=5",
           "sourceLabel": "stripes.com"
+        },
+        {
+          "id": "auto-0d7eb9a2e0ac",
+          "reportDate": "2026-11-19",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "PLR 27-006 – Motorcycle Mishap Claims One Soldier’s Life",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ1VIaFFuSC1RSnQtdFF1Q3hjOE5EYjYydEYyLTNNOElFT3ZIZkRqRkxXTzVsZEp2SjF1MWQ0MUxRVTBIcnU3ZjNROXNCN2VzYUpyakdONWg2cV9fTHdRQWM0ZGxrWlNLUlI2SzJXaUNhT0NxSTduWU05VFBWX0t1Sk43TjBFS3JycDlEbmNPQTc1UUdIMTM3X0taaThFX3U2SVUwdEJZcEtlanlxRXVCU1lDcklCc0ZPdno0MmlQYnBxRExLc1NlREZiSUpubTBPTXZaNEdrR1NSS0JTLTBZ?oc=5",
+          "sourceLabel": "safety.army.mil"
         },
         {
           "id": "auto-6f647453127e",
