@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T05:57:24.782Z",
+  "generatedAt": "2026-12-16T07:29:59.346Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-15T12:13:57.998Z",
+      "generatedAt": "2026-12-16T07:29:59.346Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,19 +21,19 @@
           "pinned": true
         },
         {
-          "title": "Death by Firing Squad: How Eddie Slovik Became the Only US Soldier Executed for Desertion in WWII",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
-          "domain": "military.com",
+          "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
+          "domain": "airandspaceforces.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261209T180902Z",
+          "seen": "20261206T080000Z",
           "pinned": false
         },
         {
-          "title": "F-16 that crashed in Strait of Hormuz went down after ‘incorrect targeting’ by another US aircraft",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44c0dKOVZ4OFNkUlBYNi1Ud2tWV2E1ZV9neldGRllWekJwZUYydVBNU0JlaUJZNEhVMU1pZnR4M0hua2Z6enliQVZweElUYlRVOHYtVElkM09YeWdlemZQZGxMeDFvRHlIeUR2S0t6NURTTG9uV0Fn?oc=5",
-          "domain": "taskandpurpose.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261206T213143Z",
+          "title": "PLR 27-013 – Off-Duty PMV Pedestrian/Non-Motorist Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261214T080000Z",
           "pinned": false
         },
         {
@@ -70,6 +70,24 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-4d9a49cdb3fa",
+          "reportDate": "2026-12-14",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "PLR 27-013 – Off-Duty PMV Pedestrian/Non-Motorist Mishap Claims One Soldier’s Life",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
         {
           "id": "auto-b75dd510d0b2",
           "reportDate": "2026-12-11",
@@ -143,24 +161,6 @@
           "sourceLabel": "military.com"
         },
         {
-          "id": "auto-7bd20e4e72ff",
-          "reportDate": "2026-12-07",
-          "dateBasis": "report discovery date",
-          "branch": "Army",
-          "department": "Department of the Army",
-          "type": "Aviation",
-          "event": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "REPORTED / UNVALIDATED",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
-          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
-          "sourceLabel": "airandspaceforces.com"
-        },
-        {
           "id": "auto-322bae206121",
           "reportDate": "2026-12-07",
           "dateBasis": "report discovery date",
@@ -177,6 +177,24 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMHd0NG8wNVNmTHRqdV9UcGd6M3NERm9JQ2RxaElvUlVFR1BjenVSeGllZGNJemFvVDl3dXkzZFV5ODl6SDUyTjJBalRXR1I1UjNJeUlsbVJralNvQzZEN3lCT2JUU3JKMDZIMVdsQ0VaMm9EMEtFUEo3OTRiSkdkSjJZdTNXQ2h5QTFQNm9MbFE3RmJZdkNBRF9VTFMtZVJBSmxVUk93WURiOENnSWNqek14SzVpcFVCVE0xcVVwZ2tBWEc0UWt1OXJQQko1RDdIcEoyeHk3NUg?oc=5",
           "sourceLabel": "dvidshub.net"
+        },
+        {
+          "id": "auto-7bd20e4e72ff",
+          "reportDate": "2026-12-06",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
+          "sourceLabel": "airandspaceforces.com"
         },
         {
           "id": "auto-999343f2763c",
