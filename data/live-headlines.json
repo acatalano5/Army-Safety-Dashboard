@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:13:20.170Z",
+  "generatedAt": "2026-12-16T22:47:39.552Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-16T07:29:59.346Z",
+      "generatedAt": "2026-12-16T22:47:39.552Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,11 +21,11 @@
           "pinned": true
         },
         {
-          "title": "US Fighter Jet Accidentally Shot Down F-16 Near Iran, Pentagon Says",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2xLaWxlZ3BlVnhJdkg5cDZROFJ3Q0U1dklxTG5SSEpXWTNPRGpKZnhvU1RFRkZQWnZFYnY5RkZDWnZSWUUtRllxLXZDUEtFWV9ackZtUEtFSHp1ZEd3eWF1Sy14TFlVTXFRVnJmTWU2MkRxSzBaMFBrZ1VlclNYdnJpM3hzODRtWW5tQ3JNLW9BcXpsWHc?oc=5",
-          "domain": "airandspaceforces.com",
+          "title": "Death by Firing Squad: How Eddie Slovik Became the Only US Soldier Executed for Desertion in WWII",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
+          "domain": "military.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261206T080000Z",
+          "seen": "20261209T180902Z",
           "pinned": false
         },
         {
@@ -58,6 +58,14 @@
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261210T033419Z",
+          "pinned": false
+        },
+        {
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261202T080000Z",
           "pinned": false
         },
         {
