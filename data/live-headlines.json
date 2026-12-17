@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T05:50:05.073Z",
+  "generatedAt": "2026-12-17T12:59:28.114Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-17T05:50:05.073Z",
+      "generatedAt": "2026-12-17T12:59:28.114Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3105,7 +3105,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-17T05:50:05.073Z",
+      "generatedAt": "2026-12-17T12:59:28.114Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3117,19 +3117,19 @@
           "pinned": false
         },
         {
-          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T102452Z",
-          "pinned": false
-        },
-        {
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261215T005729Z",
+          "pinned": false
+        },
+        {
+          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261215T102452Z",
           "pinned": false
         },
         {
@@ -3157,6 +3157,14 @@
           "pinned": false
         },
         {
+          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261215T213222Z",
+          "pinned": false
+        },
+        {
           "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzZIY3JZYVVTbVZQOFZ0Uk1DWEhDTUFzWjctYmRabW5OcFpaQVZWWl9GZGNBQk9XVWRKdmhGTDlxR2g4OE9RUEU3LXIzejhiQW1NalJBbkRqZ3JvYW95eFVBSmZVSENJRnNBUmxwb0staFVPaDZtR0dCR1dmelJMRzBwbGVXSE9uZ3Y4ZU9jSnppSkU3Z2xkVkxKRWlaNlE4X21UNW9hZDdma2RmcWtKRGZTYVhHejDSAbwBQVVfeXFMT3ZhbGpqbzRHZDdCVUtkSFJybXBZelhnWDA1cmxUcFB4aWw5UE9BQWg0cWZEWUlidnZaMmFqd0k1eXZQOEw2M0ZST09zX0FxXzBKR2xmU3gwUndrYmdneDJydmlaR1V5Qmd3T1NSZ25xajBjbmN6Z0laZHRjZjh3TlFoS0xSb3NYRGp1a1Blck1EZjBDUllkYnRLY3RxMW1KS0c5Q0w3ODVTWnlFSlp1dDFQZ3ktRHNkWUpnYTU?oc=5",
           "domain": "aljazeera.com",
@@ -3173,27 +3181,19 @@
           "pinned": false
         },
         {
-          "title": "Preventing Regional War in the Horn of Africa",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RG94b3p5YmEtREcxc2x3WTRUYUw4LUl3a2RwSm00Mkg1LUp0NTVYazZ2djlsZEJRVWxWUGV5Tm9WQ3NaV21oTDJTcGtwQnJNLXV0NUhXOWxveHVyTEhtcUlITnJnUGRyMmpwMllyS2FEdnN3Z3NEakhyM2RfZw?oc=5",
-          "domain": "cfr.org",
-          "sourceTier": "Structured / analytic",
-          "seen": "20261214T162348Z",
-          "pinned": false
-        },
-        {
-          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T213222Z",
-          "pinned": false
-        },
-        {
           "title": "Iran claims drone attack on Kuwaiti airbase",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261214T072846Z",
+          "pinned": false
+        },
+        {
+          "title": "Preventing Regional War in the Horn of Africa",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RG94b3p5YmEtREcxc2x3WTRUYUw4LUl3a2RwSm00Mkg1LUp0NTVYazZ2djlsZEJRVWxWUGV5Tm9WQ3NaV21oTDJTcGtwQnJNLXV0NUhXOWxveHVyTEhtcUlITnJnUGRyMmpwMllyS2FEdnN3Z3NEakhyM2RfZw?oc=5",
+          "domain": "cfr.org",
+          "sourceTier": "Structured / analytic",
+          "seen": "20261214T162348Z",
           "pinned": false
         },
         {
@@ -3253,14 +3253,6 @@
           "pinned": false
         },
         {
-          "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZXNiaGJDZHIwOHhUWVdBdk5pZkozcUZOYXFUR2YtbWFJVmgwYTgwTW9hYW5tLWxjbUhMRmVfQmNUWV82STFscW5CMWNPQ0FqcHZMSTZrTDQ2bTlFMjZHNkpXRmw5dmF2M3FmYW9EY3hBSlA3MExLVnpwLTducEN5enFwVmJxdEViSlVYUkUtQUpGZ0h3dmNCaXF1TWNtcmRyZXVSejZFaVhYby1NVGpHd0cxejBDWVBYYkR2aFNuTzdLTjc3OGM4ZzRoS2Ixcnl4R3ZRcQ?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261215T234643Z",
-          "pinned": false
-        },
-        {
           "title": "Drone attack on Sudan’s capital Khartoum kills one",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
           "domain": "aljazeera.com",
@@ -3269,19 +3261,19 @@
           "pinned": false
         },
         {
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261214T185500Z",
-          "pinned": false
-        },
-        {
           "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261215T022453Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261214T185500Z",
           "pinned": false
         },
         {
@@ -3299,6 +3291,14 @@
           "sourceTier": "Independent reporting",
           "seen": "20261216T170800Z",
           "pinned": false
+        },
+        {
+          "title": "US government presses forward with deportations to Iran amid ongoing war",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261215T224300Z",
+          "pinned": false
         }
       ],
       "reports": [
@@ -3312,15 +3312,6 @@
           "reportedAt": "2026-12-16T10:35:00Z"
         },
         {
-          "id": "report-062071d82f55",
-          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T10:24:52Z"
-        },
-        {
           "id": "report-a72c585b2e86",
           "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SdWx2ODVfblVWZktiY2VhNDZwLUNBbElDRm1fSnlVMkM4ckZ6XzQtaDRPR1RvQXN2S2RpV3NOMWZuN3laQmpja3cxdDF3RVA3bjVwN082YnRKOXM?oc=5",
@@ -3328,6 +3319,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-15T00:57:29Z"
+        },
+        {
+          "id": "report-062071d82f55",
+          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-15T10:24:52Z"
         },
         {
           "id": "report-a67c613e2510",
@@ -3357,6 +3357,15 @@
           "reportedAt": "2026-12-16T21:11:16Z"
         },
         {
+          "id": "report-bb3c27d0babd",
+          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-15T21:32:22Z"
+        },
+        {
           "id": "report-59433ce64f70",
           "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzZIY3JZYVVTbVZQOFZ0Uk1DWEhDTUFzWjctYmRabW5OcFpaQVZWWl9GZGNBQk9XVWRKdmhGTDlxR2g4OE9RUEU3LXIzejhiQW1NalJBbkRqZ3JvYW95eFVBSmZVSENJRnNBUmxwb0staFVPaDZtR0dCR1dmelJMRzBwbGVXSE9uZ3Y4ZU9jSnppSkU3Z2xkVkxKRWlaNlE4X21UNW9hZDdma2RmcWtKRGZTYVhHejDSAbwBQVVfeXFMT3ZhbGpqbzRHZDdCVUtkSFJybXBZelhnWDA1cmxUcFB4aWw5UE9BQWg0cWZEWUlidnZaMmFqd0k1eXZQOEw2M0ZST09zX0FxXzBKR2xmU3gwUndrYmdneDJydmlaR1V5Qmd3T1NSZ25xajBjbmN6Z0laZHRjZjh3TlFoS0xSb3NYRGp1a1Blck1EZjBDUllkYnRLY3RxMW1KS0c5Q0w3ODVTWnlFSlp1dDFQZ3ktRHNkWUpnYTU?oc=5",
@@ -3375,24 +3384,6 @@
           "reportedAt": "2026-12-16T02:13:00Z"
         },
         {
-          "id": "report-e30c154ee769",
-          "title": "Preventing Regional War in the Horn of Africa",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RG94b3p5YmEtREcxc2x3WTRUYUw4LUl3a2RwSm00Mkg1LUp0NTVYazZ2djlsZEJRVWxWUGV5Tm9WQ3NaV21oTDJTcGtwQnJNLXV0NUhXOWxveHVyTEhtcUlITnJnUGRyMmpwMllyS2FEdnN3Z3NEakhyM2RfZw?oc=5",
-          "domain": "cfr.org",
-          "sourceTier": "Structured / analytic",
-          "confidenceLabel": "ANALYTIC REPORT",
-          "reportedAt": "2026-12-14T16:23:48Z"
-        },
-        {
-          "id": "report-bb3c27d0babd",
-          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T21:32:22Z"
-        },
-        {
           "id": "report-42dd356eed32",
           "title": "Iran claims drone attack on Kuwaiti airbase",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
@@ -3400,6 +3391,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-14T07:28:46Z"
+        },
+        {
+          "id": "report-e30c154ee769",
+          "title": "Preventing Regional War in the Horn of Africa",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RG94b3p5YmEtREcxc2x3WTRUYUw4LUl3a2RwSm00Mkg1LUp0NTVYazZ2djlsZEJRVWxWUGV5Tm9WQ3NaV21oTDJTcGtwQnJNLXV0NUhXOWxveHVyTEhtcUlITnJnUGRyMmpwMllyS2FEdnN3Z3NEakhyM2RfZw?oc=5",
+          "domain": "cfr.org",
+          "sourceTier": "Structured / analytic",
+          "confidenceLabel": "ANALYTIC REPORT",
+          "reportedAt": "2026-12-14T16:23:48Z"
         },
         {
           "id": "report-2607fb427c0f",
@@ -3465,15 +3465,6 @@
           "reportedAt": "2026-12-14T19:18:47Z"
         },
         {
-          "id": "report-acb1fb61db3c",
-          "title": "Trump claims US 'essentially won the war' in Iran, vows it will 'never' have nuclear weapon",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZXNiaGJDZHIwOHhUWVdBdk5pZkozcUZOYXFUR2YtbWFJVmgwYTgwTW9hYW5tLWxjbUhMRmVfQmNUWV82STFscW5CMWNPQ0FqcHZMSTZrTDQ2bTlFMjZHNkpXRmw5dmF2M3FmYW9EY3hBSlA3MExLVnpwLTducEN5enFwVmJxdEViSlVYUkUtQUpGZ0h3dmNCaXF1TWNtcmRyZXVSejZFaVhYby1NVGpHd0cxejBDWVBYYkR2aFNuTzdLTjc3OGM4ZzRoS2Ixcnl4R3ZRcQ?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-15T23:46:43Z"
-        },
-        {
           "id": "report-de07c475438f",
           "title": "Drone attack on Sudan’s capital Khartoum kills one",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2JMUFVKdENiX0JxREZ6emZRRG5fYkdDeGt0NXo3UFllSHNRM0w3TE90MHhjdU02N0pTXzJFRnNJZ3lwMUhuVFBUclZfM2U3TjBpUGVadXdrNk4tSnJYWXFSenhsUUtud3dPWlA1blY4OHp6S1FyWTRjNVVUdkRCRHNEcTFhVDBhaVhSNnlrMF9idW1panfSAZsBQVVfeXFMTTI2ZHVZSnRPWEJQNnYxUEhvVUdDRGFwekx3dG9YQjZpYl9DQ0dQb1NCWk55cFZfWVdDa2pQRUF0N194Y0VocnB1YWM3Uk9Rb1JBaWkyTG05WHVfc0pxaWF5MDMzbTFJZWJoMlJQOHNSY0l6eXB4dVZzZHUxd2NKazVrVVZiZE11eGF1eWw1d19VTWxXOTZfRzdyUTg?oc=5",
@@ -3483,15 +3474,6 @@
           "reportedAt": "2026-12-14T14:05:54Z"
         },
         {
-          "id": "report-898680ad5215",
-          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-14T18:55:00Z"
-        },
-        {
           "id": "report-83b4611181c9",
           "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
@@ -3499,6 +3481,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-15T02:24:53Z"
+        },
+        {
+          "id": "report-898680ad5215",
+          "title": "Russia announces 3 holiday ceasefires in Ukraine, warning it will respond if Kyiv fights on",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVdpRzFIWFd4ZGZKNDFaeE10WGR2djlvZDYyWlhEdkVnT2hhdTF3RG5uMFJnMDA0YU1QZ1k4cXNKU0xYVTAxbHIzZEJzeTFJQV9qVFAxSk1ad21xREpvNjFBejVHZXhFNUtJaGktRWY1eDFMV3ZXQjJ4OHFOak1FbHc2MHBqUHZTX29FdTlfQzFka0pvczFPS3VLa2F6ZXVvZmI2elExWDY?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-14T18:55:00Z"
         },
         {
           "id": "report-8bbcba016382",
@@ -3517,6 +3508,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-16T17:08:00Z"
+        },
+        {
+          "id": "report-7a45a4ea4b36",
+          "title": "US government presses forward with deportations to Iran amid ongoing war",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-15T22:43:00Z"
         },
         {
           "id": "report-defc72fd3c7f",
