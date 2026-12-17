@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:47:39.552Z",
+  "generatedAt": "2026-12-17T00:04:02.081Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-16T17:13:20.170Z",
+      "generatedAt": "2026-12-17T00:04:02.081Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3105,7 +3105,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-16T17:13:20.170Z",
+      "generatedAt": "2026-12-17T00:04:02.081Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3125,11 +3125,19 @@
           "pinned": false
         },
         {
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261215T102452Z",
+          "pinned": false
+        },
+        {
+          "title": "Italian Premier Meloni calls on Putin to end Ukraine war, saying peace is key to global growth",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYjEtUGo1Z0prYVpyUHNmOWxONHlKWW1RRDBzSEpHT2EtMG9tQjNQbVN5bUk3N0U3Vmxqa2s5UUxaMnUtdklENVozOGNybWlYTGIxZW4xeVBoanBqNjdMaDkyRk9wRHdxTm5HdGRKZzhSS0laZmNfR0MybVIzYkpfdFBZVXAxSHpYMzh0TllYN2ExMXVGdzhYNDJHZFZiNGVPV2pXY082Smt5cjhOUGdTZ3dEeWw3OFhFQzdFUUxxb1J6RTdBb2FBN2FPeW52Zw?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261214T184106Z",
           "pinned": false
         },
         {
@@ -3141,19 +3149,27 @@
           "pinned": false
         },
         {
-          "title": "Photos: Drought and war leave Darfur struggling for survival",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFF4Y2d5VXVZWlM2TGxqWUE0NEJMYzFGclVNeVZ3Ukx5TDZSSDl1QS1OQWFVRGtMVW4wY0pwa2NKdC1tbkNiNzFJdDFtMW01TXEwYVBCRVFHWlZGOVF1TXpjX3BBbE9sTWdzUlNTeldDWmNWY3dELVVGck1ydjFaa0RRZXVVd1VHSU5MQTVtVHRmRVdpX0wtT0ZhUEFzSHl3NTRCVTFKZ9IBrAFBVV95cUxQdEtYb3VUeDU2MUx2dDZDUWY3QjRVNXo5WWJtZ3pjanBoT3NxNFRaYkdIUG04Z2FKZVhWc0taellZRlNOSFFTS0cxc0xJcnNvcERFSnpVUTVNSFdfcHA0bVctbDRkb0phcnl0NUZJajE5R2toaWI3MEd2QWhfZlVWR1dwZ09ueFRpQmNfT1pPeXMtZ00ySUtHN1NJWlIzR1lmX1FiSzluNGw3UDVK?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261213T092932Z",
-          "pinned": false
-        },
-        {
           "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzZIY3JZYVVTbVZQOFZ0Uk1DWEhDTUFzWjctYmRabW5OcFpaQVZWWl9GZGNBQk9XVWRKdmhGTDlxR2g4OE9RUEU3LXIzejhiQW1NalJBbkRqZ3JvYW95eFVBSmZVSENJRnNBUmxwb0staFVPaDZtR0dCR1dmelJMRzBwbGVXSE9uZ3Y4ZU9jSnppSkU3Z2xkVkxKRWlaNlE4X21UNW9hZDdma2RmcWtKRGZTYVhHejDSAbwBQVVfeXFMT3ZhbGpqbzRHZDdCVUtkSFJybXBZelhnWDA1cmxUcFB4aWw5UE9BQWg0cWZEWUlidnZaMmFqd0k1eXZQOEw2M0ZST09zX0FxXzBKR2xmU3gwUndrYmdneDJydmlaR1V5Qmd3T1NSZ25xajBjbmN6Z0laZHRjZjh3TlFoS0xSb3NYRGp1a1Blck1EZjBDUllkYnRLY3RxMW1KS0c5Q0w3ODVTWnlFSlp1dDFQZ3ktRHNkWUpnYTU?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261214T105921Z",
+          "pinned": false
+        },
+        {
+          "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261216T211116Z",
+          "pinned": false
+        },
+        {
+          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261216T021300Z",
           "pinned": false
         },
         {
@@ -3173,27 +3189,11 @@
           "pinned": false
         },
         {
-          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261216T021300Z",
-          "pinned": false
-        },
-        {
           "title": "Iran claims drone attack on Kuwaiti airbase",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261214T072846Z",
-          "pinned": false
-        },
-        {
-          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T070633Z",
           "pinned": false
         },
         {
@@ -3205,11 +3205,11 @@
           "pinned": false
         },
         {
-          "title": "Are altered allegiances affecting the Ukraine war?",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1lTSnVfQ0lEUkkyMzNwcDNRZy14UGpBUG1rQ0xCSjJtdTZmSURjZHdmcWFDYnlwRkdPOTJteTJjWnpGRUYzeDZhRGN0ZklXekowLXh0NjMzbzFvbXNzclJKSS1MaGlSU2NrVHk5Q3VuaGdnSkUyb0FILWhnNWYxRWQ1RXZsb3JPd25fWHJ0dFRJRmxrbGJ3UUdzb3FHTGYxV0lhb2ZQazHSAa4BQVVfeXFMUG9BX1FoOThRSGxsMEF1NkZHZ0RPVnlUMTduSUJRdmlDTFRCZ3JFcUJaVlBwR2w5T2d3M05iX0pyWG8waGVzckFrNjZUMkxzcnVoUUI0UWNtTDBhZWNxVjhxM2dXd3JfM19WTHpwa3hPNkFYd1RvZGVrOW5vOVhQakNKdmNySTBjUm1TZ25tX05RVlIxTUEzUWlLWnktYS1EcWFaVjRJN1NxWkxvemhR?oc=5",
-          "domain": "aljazeera.com",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261213T195106Z",
+          "seen": "20261215T213238Z",
           "pinned": false
         },
         {
@@ -3221,6 +3221,14 @@
           "pinned": false
         },
         {
+          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261215T070633Z",
+          "pinned": false
+        },
+        {
           "title": "'Burnham challenges Putin' and 'New war plan'",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdFBrNnNVLXdDQUpnTnNHMmNVM3J3cVFnSDVUU0RETVRaSVJfMnNTaC1JM0ZpMWdPVTl4X3JPeE1RQ20yWmhZUV9ZX1ctakE1SU42MU5rTmxyZjg?oc=5",
           "domain": "bbc.com",
@@ -3229,11 +3237,11 @@
           "pinned": false
         },
         {
-          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261214T191847Z",
+          "seen": "20261216T022734Z",
           "pinned": false
         },
         {
@@ -3242,6 +3250,14 @@
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261214T162319Z",
+          "pinned": false
+        },
+        {
+          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261214T191847Z",
           "pinned": false
         },
         {
@@ -3261,6 +3277,14 @@
           "pinned": false
         },
         {
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261215T022453Z",
+          "pinned": false
+        },
+        {
           "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ODcwMUZJV2VUeHUzZjRoN09COC1WN2Y1T3JFQW5Gc29FTndiN3VpV3NGV1A0Ul9zcHIyTUYtNUViOGM1aXZvbkRVQVphaERsYjIwTlJmd1dyYzQ?oc=5",
           "domain": "bbc.com",
@@ -3269,35 +3293,11 @@
           "pinned": false
         },
         {
-          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261216T022734Z",
-          "pinned": false
-        },
-        {
-          "title": "US government presses forward with deportations to Iran amid ongoing war",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261215T224300Z",
-          "pinned": false
-        },
-        {
-          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjNyZXRKOGo0ckNzQzhxRUUybkQ4QVNQaWJPTnVzRUFmZjU2Ym5XMnQ5NE11Tk00TFRjU2o0dUZVYzAyLWYzc29Wamx5VU9LdFNYZjVoQ1dJREgzNllSQ21mQnpYRkpkVVlfbDhqVHlUR05QT3Z2ak5Vb2VqT2VpV1J4d2RrLUJlMEdFWkI0enYyY1ZaTlJrQXFtMG9GU2JUQ2NCQjYtS0xDOUdZVzRjedIBtgFBVV95cUxQcE1IZ05OZzNwNEFOWmdjb1JsUXNvcG5BZ3A1ZHpiQVhtNVQ2dlMwWWxSa05lcTNxT2RZYVNtYzFfb1dWN25ZM29CMG9SUVZqaGk0amotaXcyb05CT05uSXExSFZ0NXFaaTFIaWRzVHBDQTgzdnlnWjQ4aGpUQUwxYVdOUFptX0JZU001OV9KVzJqMmlscTVvWW5JRW1xVkxLZkVQdnQteHpOMjBQMVRiazBkelBzQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261214T110922Z",
-          "pinned": false
-        },
-        {
-          "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261216T073840Z",
+          "seen": "20261216T170800Z",
           "pinned": false
         }
       ],
@@ -3322,12 +3322,21 @@
         },
         {
           "id": "report-062071d82f55",
-          "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+          "title": "Donald Trump says 'it takes two to tango' to end war in Ukraine after Vladimir Putin addresses G20",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fd09KdGlZX0p4QmJJLUMzOHFkQ1E2VEpsdlVjVU1EQ21pTEdSbzQ0YkIxaFpXNEpMbDk1bkQzYXFwMWo2TlROcU14c3FNWU1VTzJlRXVZSlYyYlk?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-15T10:24:52Z"
+        },
+        {
+          "id": "report-76cd2ae0f4b2",
+          "title": "Italian Premier Meloni calls on Putin to end Ukraine war, saying peace is key to global growth",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYjEtUGo1Z0prYVpyUHNmOWxONHlKWW1RRDBzSEpHT2EtMG9tQjNQbVN5bUk3N0U3Vmxqa2s5UUxaMnUtdklENVozOGNybWlYTGIxZW4xeVBoanBqNjdMaDkyRk9wRHdxTm5HdGRKZzhSS0laZmNfR0MybVIzYkpfdFBZVXAxSHpYMzh0TllYN2ExMXVGdzhYNDJHZFZiNGVPV2pXY082Smt5cjhOUGdTZ3dEeWw3OFhFQzdFUUxxb1J6RTdBb2FBN2FPeW52Zw?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-14T18:41:06Z"
         },
         {
           "id": "report-a67c613e2510",
@@ -3339,15 +3348,6 @@
           "reportedAt": "2026-12-16T14:09:07Z"
         },
         {
-          "id": "report-29923b3b4ad8",
-          "title": "Photos: Drought and war leave Darfur struggling for survival",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFF4Y2d5VXVZWlM2TGxqWUE0NEJMYzFGclVNeVZ3Ukx5TDZSSDl1QS1OQWFVRGtMVW4wY0pwa2NKdC1tbkNiNzFJdDFtMW01TXEwYVBCRVFHWlZGOVF1TXpjX3BBbE9sTWdzUlNTeldDWmNWY3dELVVGck1ydjFaa0RRZXVVd1VHSU5MQTVtVHRmRVdpX0wtT0ZhUEFzSHl3NTRCVTFKZ9IBrAFBVV95cUxQdEtYb3VUeDU2MUx2dDZDUWY3QjRVNXo5WWJtZ3pjanBoT3NxNFRaYkdIUG04Z2FKZVhWc0taellZRlNOSFFTS0cxc0xJcnNvcERFSnpVUTVNSFdfcHA0bVctbDRkb0phcnl0NUZJajE5R2toaWI3MEd2QWhfZlVWR1dwZ09ueFRpQmNfT1pPeXMtZ00ySUtHN1NJWlIzR1lmX1FiSzluNGw3UDVK?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-13T09:29:32Z"
-        },
-        {
           "id": "report-59433ce64f70",
           "title": "Engineers struggle to rebuild hospitals damaged in Israel’s war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbzZIY3JZYVVTbVZQOFZ0Uk1DWEhDTUFzWjctYmRabW5OcFpaQVZWWl9GZGNBQk9XVWRKdmhGTDlxR2g4OE9RUEU3LXIzejhiQW1NalJBbkRqZ3JvYW95eFVBSmZVSENJRnNBUmxwb0staFVPaDZtR0dCR1dmelJMRzBwbGVXSE9uZ3Y4ZU9jSnppSkU3Z2xkVkxKRWlaNlE4X21UNW9hZDdma2RmcWtKRGZTYVhHejDSAbwBQVVfeXFMT3ZhbGpqbzRHZDdCVUtkSFJybXBZelhnWDA1cmxUcFB4aWw5UE9BQWg0cWZEWUlidnZaMmFqd0k1eXZQOEw2M0ZST09zX0FxXzBKR2xmU3gwUndrYmdneDJydmlaR1V5Qmd3T1NSZ25xajBjbmN6Z0laZHRjZjh3TlFoS0xSb3NYRGp1a1Blck1EZjBDUllkYnRLY3RxMW1KS0c5Q0w3ODVTWnlFSlp1dDFQZ3ktRHNkWUpnYTU?oc=5",
@@ -3355,6 +3355,24 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-14T10:59:21Z"
+        },
+        {
+          "id": "report-fe0490e6fe5f",
+          "title": "Pentagon approves first conscientious objector discharge of the Iran war",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T21:11:16Z"
+        },
+        {
+          "id": "report-70aa239fad0a",
+          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T02:13:00Z"
         },
         {
           "id": "report-e30c154ee769",
@@ -3375,15 +3393,6 @@
           "reportedAt": "2026-12-15T21:32:22Z"
         },
         {
-          "id": "report-70aa239fad0a",
-          "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-16T02:13:00Z"
-        },
-        {
           "id": "report-42dd356eed32",
           "title": "Iran claims drone attack on Kuwaiti airbase",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR25BVDNwcUpBQnhIb1dtOVRjMnAwWHdGekpraTl3LWdrd3hVaFRhTGF2ZmxfY2Q1cEpVRnhmdVo5Ym1TdkN3WXhhbkVfX01Kb2kzbDc0XzFjd3FudU9tdHh5SUdNU25WOHFtc1RubmhZRnhsNXpnTm10QjRYWW02YTA1cHJsQUE3VG1vMGRn0gGTAUFVX3lxTE1PT3EzV2cxVl9mYjJLbjhRckJWdmxGVmVabWxGa1NiSnMwZDNWQ19sMGpNclRCWjZWNUNxak9tblhJTVJIX0FEQlZLZUc2RllFVGgxaGlMMEg4aVpfeE1iN1ozUDF5TnpicE1lZHJIVzJhOXN5bkF6ZTM5dmF1QlBMZmlTZEtUVDN4aVJrcHhaY1ZSUQ?oc=5",
@@ -3391,15 +3400,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-14T07:28:46Z"
-        },
-        {
-          "id": "report-e87b9d20a3e6",
-          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T07:06:33Z"
         },
         {
           "id": "report-2607fb427c0f",
@@ -3411,13 +3411,13 @@
           "reportedAt": "2026-12-14T06:10:13Z"
         },
         {
-          "id": "report-6776909bd9a9",
-          "title": "Are altered allegiances affecting the Ukraine war?",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR1lTSnVfQ0lEUkkyMzNwcDNRZy14UGpBUG1rQ0xCSjJtdTZmSURjZHdmcWFDYnlwRkdPOTJteTJjWnpGRUYzeDZhRGN0ZklXekowLXh0NjMzbzFvbXNzclJKSS1MaGlSU2NrVHk5Q3VuaGdnSkUyb0FILWhnNWYxRWQ1RXZsb3JPd25fWHJ0dFRJRmxrbGJ3UUdzb3FHTGYxV0lhb2ZQazHSAa4BQVVfeXFMUG9BX1FoOThRSGxsMEF1NkZHZ0RPVnlUMTduSUJRdmlDTFRCZ3JFcUJaVlBwR2w5T2d3M05iX0pyWG8waGVzckFrNjZUMkxzcnVoUUI0UWNtTDBhZWNxVjhxM2dXd3JfM19WTHpwa3hPNkFYd1RvZGVrOW5vOVhQakNKdmNySTBjUm1TZ25tX05RVlIxTUEzUWlLWnktYS1EcWFaVjRJN1NxWkxvemhR?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-fa8b53817fd5",
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-13T19:51:06Z"
+          "reportedAt": "2026-12-15T21:32:38Z"
         },
         {
           "id": "report-0796a58667a0",
@@ -3429,6 +3429,15 @@
           "reportedAt": "2026-12-16T04:31:58Z"
         },
         {
+          "id": "report-e87b9d20a3e6",
+          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-15T07:06:33Z"
+        },
+        {
           "id": "report-05ca398abcbc",
           "title": "'Burnham challenges Putin' and 'New war plan'",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdFBrNnNVLXdDQUpnTnNHMmNVM3J3cVFnSDVUU0RETVRaSVJfMnNTaC1JM0ZpMWdPVTl4X3JPeE1RQ20yWmhZUV9ZX1ctakE1SU42MU5rTmxyZjg?oc=5",
@@ -3438,13 +3447,13 @@
           "reportedAt": "2026-12-15T05:40:31Z"
         },
         {
-          "id": "report-ed3dc890d56f",
-          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+          "id": "report-eb450e714313",
+          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-14T19:18:47Z"
+          "reportedAt": "2026-12-16T02:27:34Z"
         },
         {
           "id": "report-5b68d6bb6670",
@@ -3454,6 +3463,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-14T16:23:19Z"
+        },
+        {
+          "id": "report-ed3dc890d56f",
+          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-14T19:18:47Z"
         },
         {
           "id": "report-de07c475438f",
@@ -3474,6 +3492,15 @@
           "reportedAt": "2026-12-14T18:55:00Z"
         },
         {
+          "id": "report-83b4611181c9",
+          "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdUszT3F5eXJVZHJkY1VvS0tSNmxHX1N2cVF5LWVieGtLQ3phVzhEdXFpdEpjdWtnc1FjU2hxSVB1OEp1N0JPRmdOclZuWXpBcWg3c2J4blE0R1BfdU9WOHpRMEpXV3d6eHpzM0JzR25RV1E5eS1HQUhDMU1tVUpObHBELU43SWgyN3QwdGJraWhTOUw1dEo4dHRmLTkwTnJRTTdYZThVenM1WEgzMW9r0gG0AUFVX3lxTFBYS1NfRkxPRG9WZ2xiTS1kS2hRS2hQdXRQazRpVjlVeGlSR0piTGpLdDc5bFVLY2NCTnZPM09VSUpYWjlOSE9BN2NQSUUwbi1NZE5kaEg3cXhXYjFWbE9kWDI2ckRqOWVBVE1COVdLZ3BsNTdodWtTdEYyUEpBanE4bGVkRzFxVWFjWVlDb2lDQkFzU1lnTlkzcW8xbmpkNEJWNFVRTWhpb29HQWpBS1pCQ0QwRA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-15T02:24:53Z"
+        },
+        {
           "id": "report-8bbcba016382",
           "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54ODcwMUZJV2VUeHUzZjRoN09COC1WN2Y1T3JFQW5Gc29FTndiN3VpV3NGV1A0Ul9zcHIyTUYtNUViOGM1aXZvbkRVQVphaERsYjIwTlJmd1dyYzQ?oc=5",
@@ -3483,40 +3510,13 @@
           "reportedAt": "2026-12-14T19:37:42Z"
         },
         {
-          "id": "report-eb450e714313",
-          "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-16T02:27:34Z"
-        },
-        {
-          "id": "report-7a45a4ea4b36",
-          "title": "US government presses forward with deportations to Iran amid ongoing war",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVkwxS0cyZUZHeEJKYnp1WUg0cE8wSlcyc3pEdHdnWGgtaEprQ1M2SEpzNlhsdXJfOWlhOTduSnNvMWxTSzA4ckhpTHRZUWl0MEh5TXo4RFNySDEyUG0tRTVxSmFiQUd2N1pCa1Fna040M1BOUGoySkRkY0p1eDNPczhoUzI1bGxFOWYxVFVULWpZd0ZNaG5LRnF4RQ?oc=5",
+          "id": "report-15a7829c8070",
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T22:43:00Z"
-        },
-        {
-          "id": "report-1133edf239ec",
-          "title": "Israeli cabinet approves state inquiry into October 7 attack failures",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcjNyZXRKOGo0ckNzQzhxRUUybkQ4QVNQaWJPTnVzRUFmZjU2Ym5XMnQ5NE11Tk00TFRjU2o0dUZVYzAyLWYzc29Wamx5VU9LdFNYZjVoQ1dJREgzNllSQ21mQnpYRkpkVVlfbDhqVHlUR05QT3Z2ak5Vb2VqT2VpV1J4d2RrLUJlMEdFWkI0enYyY1ZaTlJrQXFtMG9GU2JUQ2NCQjYtS0xDOUdZVzRjedIBtgFBVV95cUxQcE1IZ05OZzNwNEFOWmdjb1JsUXNvcG5BZ3A1ZHpiQVhtNVQ2dlMwWWxSa05lcTNxT2RZYVNtYzFfb1dWN25ZM29CMG9SUVZqaGk0amotaXcyb05CT05uSXExSFZ0NXFaaTFIaWRzVHBDQTgzdnlnWjQ4aGpUQUwxYVdOUFptX0JZU001OV9KVzJqMmlscTVvWW5JRW1xVkxLZkVQdnQteHpOMjBQMVRiazBkelBzQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-14T11:09:22Z"
-        },
-        {
-          "id": "report-1e7f70a967aa",
-          "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-16T07:38:40Z"
+          "reportedAt": "2026-12-16T17:08:00Z"
         },
         {
           "id": "report-defc72fd3c7f",
