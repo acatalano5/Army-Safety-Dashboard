@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:59:28.114Z",
+  "generatedAt": "2026-12-17T19:59:51.058Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-16T22:47:39.552Z",
+      "generatedAt": "2026-12-17T19:59:51.058Z",
       "cadence": "daily",
       "items": [
         {
@@ -53,14 +53,6 @@
           "pinned": false
         },
         {
-          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261210T033419Z",
-          "pinned": false
-        },
-        {
           "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
           "domain": "news.uscg.mil",
@@ -74,6 +66,14 @@
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261119T080000Z",
+          "pinned": false
+        },
+        {
+          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261210T033419Z",
           "pinned": false
         }
       ],
