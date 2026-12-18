@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T12:41:39.541Z",
+  "generatedAt": "2026-12-18T20:05:30.587Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-17T19:59:51.058Z",
+      "generatedAt": "2026-12-18T20:05:30.587Z",
       "cadence": "daily",
       "items": [
         {
@@ -25,7 +25,7 @@
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHlhcUd3enRlQVFadUoyNVdVcllRMTZFaG1RTTVubXViTUVtRmxsY1dfcy1zdTlvYS1TdWU2ZWVETEZQWFROdEQ5V05GbUE1YTdVZFNmLWVIN1RGcFh1d2x0RFZFRFBBUnF1bXRaZERSYkdLb2RBQzlLUXFwbHdPazFDeGlLZ1pxOUZlWGE5aktWQmlUNGE0dS1vb080Ml9uTlIyLVdB?oc=5",
           "domain": "military.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261209T180902Z",
+          "seen": "20261209T080000Z",
           "pinned": false
         },
         {
@@ -42,6 +42,14 @@
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
           "seen": "20261211T041228Z",
+          "pinned": false
+        },
+        {
+          "title": "Mishap Investigation Advice",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261213T080000Z",
           "pinned": false
         },
         {
@@ -94,6 +102,24 @@
           "sourceTier": "Official military source",
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-a349404d1c85",
+          "reportDate": "2026-12-13",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "Mishap Investigation Advice",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "sourceLabel": "safety.army.mil"
         },
         {
@@ -239,24 +265,6 @@
           "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
           "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5",
           "sourceLabel": "apnews.com"
-        },
-        {
-          "id": "auto-a349404d1c85",
-          "reportDate": "2026-12-06",
-          "dateBasis": "report discovery date",
-          "branch": "Army",
-          "department": "Department of the Army",
-          "type": "Other",
-          "event": "Mishap Investigation Advice",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "OFFICIAL INTAKE",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
-          "sourceLabel": "safety.army.mil"
         },
         {
           "id": "auto-b09b7e22f56d",
