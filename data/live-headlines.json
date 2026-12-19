@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T21:59:00.485Z",
+  "generatedAt": "2026-12-19T05:08:08.850Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-18T21:59:00.485Z",
+      "generatedAt": "2026-12-19T05:08:08.850Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3113,7 +3113,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-18T21:59:00.485Z",
+      "generatedAt": "2026-12-19T05:08:08.850Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3130,14 +3130,6 @@
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261216T103500Z",
-          "pinned": false
-        },
-        {
-          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T213222Z",
           "pinned": false
         },
         {
@@ -3181,27 +3173,11 @@
           "pinned": false
         },
         {
-          "title": "Sudan army gains, RSF defections reshape course of war",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNklsc1J4V044VGRZbVhhanVXLXpmazVtemM5V0xkbDVORzhjOVU5R2RjaHA3SDJNSU9fNmlEbVdTaGthREYxMkpQNGZ0UGN6TG54MDF2TUNabHFxOERsWEFySDBjVXF5dmwySlBTMWUzU1IxelFVOHQ4dWtmYl85OGRnQXpmZDl5LU1GSHhWWXdyTXV4b3l2Zw?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261216T144435Z",
-          "pinned": false
-        },
-        {
           "title": "Tehran steps up efforts to protect economy amid US ‘economic war,’ says Iranian president",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0VUZ2dWNF80WTdVcVdSMlZCVm8wUXg3a2wwdWRJczVDbGI4enVRU2djaVJpbDc2aWNJeFoyS1ZWdGF3T2kxRDNzOEpoOC1XeUlpYnozQkVWM1JvNHp3ejNSdkY0bGdhUUlobmkwUTNuT0lFc2lVbEltdEl5cWJ1TUdGSGtsb1hNRVVJU0lmcGxlTi1kUG1qZTRjNlRtN0FxNzQ5ODI5SzRCcndOLWd2MTI1bzJVVjJJM3Q5ckFpSG16aFJGRVhHSDFSUkpGSDA?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "seen": "20261216T153106Z",
-          "pinned": false
-        },
-        {
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T213238Z",
           "pinned": false
         },
         {
@@ -3221,14 +3197,6 @@
           "pinned": false
         },
         {
-          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T070633Z",
-          "pinned": false
-        },
-        {
           "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWdYTXpoV2VJXzgxUHBEck4yMGhXcHROLXFpM1h5eDAwLXA2SHYzUHIzYVc4bTd2SFJaVExIdXI5U3NWSmhhM2c0TU1WOUxIQWVac0dXSEFQQUtlYnotaEdFRW43MVlyYUdyZngyOTltTVFQUTY4dkZ4ekFrcU5QdzJoM3g3cEMzM21iUGxwZTc2T18wRDFqQmEtTnlVQjRj0gGmAUFVX3lxTFBNWVJaOEZOSVU2TWR5TlNCZ2s1YldtWUhZMTBKTE9YekhYQ1R6TmtGTWx1QjJJZDgtWXdMY2JDRVZWWV9BUU8yT0VCUHhzUlc1V2o5WHhGZGFOQk8xUXdPaGJ2V0pIbWthTHR2Mm9qNkhfaV9pQllhdl9EZF9yRWVHVVNrdDRUeFE5b0JBYlJTTFhjcHlpU3ZVNW13bUxhbGpsNVJUNFE?oc=5",
           "domain": "aljazeera.com",
@@ -3242,14 +3210,6 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261217T203708Z",
-          "pinned": false
-        },
-        {
-          "title": "'Burnham challenges Putin' and 'New war plan'",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdFBrNnNVLXdDQUpnTnNHMmNVM3J3cVFnSDVUU0RETVRaSVJfMnNTaC1JM0ZpMWdPVTl4X3JPeE1RQ20yWmhZUV9ZX1ctakE1SU42MU5rTmxyZjg?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261215T054031Z",
           "pinned": false
         },
         {
@@ -3269,6 +3229,14 @@
           "pinned": false
         },
         {
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261216T175700Z",
+          "pinned": false
+        },
+        {
           "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
           "domain": "aljazeera.com",
@@ -3285,14 +3253,6 @@
           "pinned": false
         },
         {
-          "title": "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpGeHB6akFfU3hoNzM3enZFTXlhWjhEWW9pUGZscVRIUllYdVY3bXFWM2VGWmJlNm8zUHlnOW55YjVrbXN3VDA5THpoUUhJYkE2STZnSWh4QUZEamxFNXRWYlY5bVNrTTVFREhvR0JFOXNoZmQybGxBVzZ4OTJjcHpxNkRfUHhnaFYtdmZYWmplYXQ5Y2dsQjBEOGNQTWRFNXQwN2ZmWjhGUzZ1Z0E?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "seen": "20261216T143931Z",
-          "pinned": false
-        },
-        {
           "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
           "domain": "apnews.com",
@@ -3301,11 +3261,51 @@
           "pinned": false
         },
         {
+          "title": "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpGeHB6akFfU3hoNzM3enZFTXlhWjhEWW9pUGZscVRIUllYdVY3bXFWM2VGWmJlNm8zUHlnOW55YjVrbXN3VDA5THpoUUhJYkE2STZnSWh4QUZEamxFNXRWYlY5bVNrTTVFREhvR0JFOXNoZmQybGxBVzZ4OTJjcHpxNkRfUHhnaFYtdmZYWmplYXQ5Y2dsQjBEOGNQTWRFNXQwN2ZmWjhGUzZ1Z0E?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "seen": "20261216T143931Z",
+          "pinned": false
+        },
+        {
           "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdlY2RNRS0zcUFWT29XR0h4eFRuOHNFNDkwbTJKQTJlaktONFJ6b29nU3lZT0l1NXRhekF6Nms1OWxKWTA2bDlBTW5yV0d4b3FpdTlyYjV1VDlrMFZpbVdnRnp2dUdPX0xIV095LXBkS2NuODg3S2dteXFud2V0anZwVWI5ZXE3SFlfVVRiN0pSU3ZtRzVFRTlubmNLdHl3VWM5czR4SlJEWGk4OEHSAbMBQVVfeXFMTzZoQmhucEJVbXkzZ0lmZDBrRnkxaUs1Y3ZkWVYxR0lsRU00OGc2Y3l6SjlaaDZUV1RvWHExY0R1bzBKWkVaZTRxbjJ5SkY1ejR2S2pac1ZONHFpUFk3M1dmNEhPUTc2THVlX2xKUTNDQzhkaW1Na1h6NDZBTW8tem9RNm9hYnVHaU5JN2ZpZHg1LWoxZ2Nra001NEZ2emhqa2FwY0t1NDVJWnVCeFJLSFExcG8?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261217T123353Z",
+          "pinned": false
+        },
+        {
+          "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261218T192400Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261216T170800Z",
+          "pinned": false
+        },
+        {
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXhRM2xQU2EwcDBETUFHeUlNV19nTGJtTG1za3VoR0NZRHZ1OXJZWlB0SkVDaTc1QlJURkZSRG9PU3JyX1dzT196M1dCcUNTQ05sZFhBZXFpUkQxWjFaRThyOXpXVG9qWHJpcmlpNjVzZGE3d0xzU01tMXh2ZVVzTkFmUnp0SGVLSHdfWUtMSVEtcHFJLXVXUFh0SkE3aFJ6STY0bXRzekNDRkJTT1J4ZDVMZ1DSAboBQVVfeXFMUDFoN1dqTklnUzlwRDAtcFh1SFd5UHFkQzRDcUtKdVdldE0wQ3ctNGd0and5a29SeVBIa3dudDVQU1J0LWNTSU9KdldkU3VEWG5PMUFqSHVuVlRuQnBMYWRuMThiZDRHQzNmSkhuM0tzVVE4aFhESkVTVFo4NVdROFJzdlp3ZzB1eG1jd3JoX3Bta2dXZ0UwZExCNU5DdlctM1dXaWtzdGp4TnFVVUpXeFJER0hpUTlyY1N3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261217T173726Z",
+          "pinned": false
+        },
+        {
+          "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261216T073840Z",
           "pinned": false
         }
       ],
@@ -3327,15 +3327,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-16T10:35:00Z"
-        },
-        {
-          "id": "report-bb3c27d0babd",
-          "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T21:32:22Z"
         },
         {
           "id": "report-129a7a84ce3e",
@@ -3383,15 +3374,6 @@
           "reportedAt": "2026-12-16T02:13:00Z"
         },
         {
-          "id": "report-0623e61dca37",
-          "title": "Sudan army gains, RSF defections reshape course of war",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNklsc1J4V044VGRZbVhhanVXLXpmazVtemM5V0xkbDVORzhjOVU5R2RjaHA3SDJNSU9fNmlEbVdTaGthREYxMkpQNGZ0UGN6TG54MDF2TUNabHFxOERsWEFySDBjVXF5dmwySlBTMWUzU1IxelFVOHQ4dWtmYl85OGRnQXpmZDl5LU1GSHhWWXdyTXV4b3l2Zw?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-16T14:44:35Z"
-        },
-        {
           "id": "report-48ee55d09b46",
           "title": "Tehran steps up efforts to protect economy amid US ‘economic war,’ says Iranian president",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNd0VUZ2dWNF80WTdVcVdSMlZCVm8wUXg3a2wwdWRJczVDbGI4enVRU2djaVJpbDc2aWNJeFoyS1ZWdGF3T2kxRDNzOEpoOC1XeUlpYnozQkVWM1JvNHp3ejNSdkY0bGdhUUlobmkwUTNuT0lFc2lVbEltdEl5cWJ1TUdGSGtsb1hNRVVJU0lmcGxlTi1kUG1qZTRjNlRtN0FxNzQ5ODI5SzRCcndOLWd2MTI1bzJVVjJJM3Q5ckFpSG16aFJGRVhHSDFSUkpGSDA?oc=5",
@@ -3399,15 +3381,6 @@
           "sourceTier": "State-affiliated reporting",
           "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
           "reportedAt": "2026-12-16T15:31:06Z"
-        },
-        {
-          "id": "report-fa8b53817fd5",
-          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80RzRsRGZjUlIzSk53MVRaSVc0eVc1ZEZsN2NtLUxJWG1ud0ZUZ1NtcHZCOFFIUWI2QTBCRlBEeHlESV9Jb0NTSFZ4cFhnTnZ6SVNybk9xckVuLVE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T21:32:38Z"
         },
         {
           "id": "report-a6b4846e5dc0",
@@ -3428,15 +3401,6 @@
           "reportedAt": "2026-12-16T04:31:58Z"
         },
         {
-          "id": "report-e87b9d20a3e6",
-          "title": "Full speech: Putin tells G20 Ukraine war was not an ‘invasion’",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkZhczEycEhMcWtpVjhJWjRLdzhUQnktMkp6djg4eTY3c3BPakpVNTA5b1ZIVmdwVmVzRFkza2Nvak9YZjFXekwzT2NVcU9VR1BUOHYyQ2lRVUdjZHVKM0s1RDJSbUxNeXl4ZXVLVTNKdkJEdV93RXA0YmtneThzN2l2Z1owbFI1aU9Gcl82WHh6Tm5QWl95RGtWLTc5dlFNVmZN0gGoAUFVX3lxTE9NN29mSnE5eHRMMFFhVWtUY1RYbnNrWGdVeEhZQnU3Q196cDFkZndMR29hV3pzTlF2dlhsZVlWMjhiaEtNdHZxYlBaY2djZURuTDVqQU9XZ29lXzZjNWdtMGZsYU0ydDFhcGlhNFNBajFLZFdKRHU0VktkSUJjX3l6M0RjSzk1NDRLdl81ejE4SHhfQ3FpM2hzMk43MG1BVkdac0xkSUR1Ug?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T07:06:33Z"
-        },
-        {
           "id": "report-e4a0addb5b7a",
           "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWdYTXpoV2VJXzgxUHBEck4yMGhXcHROLXFpM1h5eDAwLXA2SHYzUHIzYVc4bTd2SFJaVExIdXI5U3NWSmhhM2c0TU1WOUxIQWVac0dXSEFQQUtlYnotaEdFRW43MVlyYUdyZngyOTltTVFQUTY4dkZ4ekFrcU5QdzJoM3g3cEMzM21iUGxwZTc2T18wRDFqQmEtTnlVQjRj0gGmAUFVX3lxTFBNWVJaOEZOSVU2TWR5TlNCZ2s1YldtWUhZMTBKTE9YekhYQ1R6TmtGTWx1QjJJZDgtWXdMY2JDRVZWWV9BUU8yT0VCUHhzUlc1V2o5WHhGZGFOQk8xUXdPaGJ2V0pIbWthTHR2Mm9qNkhfaV9pQllhdl9EZF9yRWVHVVNrdDRUeFE5b0JBYlJTTFhjcHlpU3ZVNW13bUxhbGpsNVJUNFE?oc=5",
@@ -3453,15 +3417,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-17T20:37:08Z"
-        },
-        {
-          "id": "report-05ca398abcbc",
-          "title": "'Burnham challenges Putin' and 'New war plan'",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QdFBrNnNVLXdDQUpnTnNHMmNVM3J3cVFnSDVUU0RETVRaSVJfMnNTaC1JM0ZpMWdPVTl4X3JPeE1RQ20yWmhZUV9ZX1ctakE1SU42MU5rTmxyZjg?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-15T05:40:31Z"
         },
         {
           "id": "report-f023a9c03936",
@@ -3482,6 +3437,15 @@
           "reportedAt": "2026-12-18T18:17:00Z"
         },
         {
+          "id": "report-9c46e445980a",
+          "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap continues",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSG9lMnpEeUxSb1NSVTJVbFdFMDRQb1FTWkQ5T0xNUDMyTWI1R2hWR2dkOGFsZnpiRFFwMnhKcFBJVjg0QVFUOFR3b0h1Wl91bVd0WEt2NVNpLVBWbG1wN1lXQWlIdmdkYzlVRDV1Z0x5V21RVTQ2V293Z3BUeXdZNXpTTmZCdnBTNlZ1T1VNdzUwN3JxcHFyZnl1TUtpRDJLdmZmREFpNWg1WXMtNk5YMDhCYmM5MFnSAbwBQVVfeXFMUEJnb1lWdW5pZXRheUVVTlVTNkx6Nzl5ZTJjUVhycjRLS28wMzdMdUxMbjhEZU05MFk2c0hTNWJOcU9zQ2owWXdrdmc2dHRQQWE1cjcwMHNFekp4bFFXVF9rWmJHQllJcVg2Ny1IczZKb0ZrS3VnczlNSmRVZlFHZUY2eXF3N3hUeFdzWGdfS3NoR1FoaUM3LTV2c2sxRmFRdkpQLVhlRTlwNU5DZS0xTld6Q3ZsbG1YLUJlOUc?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T17:57:00Z"
+        },
+        {
           "id": "report-eb450e714313",
           "title": "Deadly Russian air strikes hit Kyiv amid prisoner exchange",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV0RwX2pMTGhBRnBnbFJmSjU1QndRY3pJdzdyM2ZyRld0N2QwQXdUN1BXNFJuOElBdmV0X29KeFZkclZ6WENXWkhFRTZBSl9fZW9Tb2N2eGctYzk0ZS1VM0VkbEthUDllUThtRWFjS3hJRjlTQkViVTQ2VThLOUczOWR6SkFfLV8xODAwWUtZUG1vMHVndEozUU83SmNoQklERGg3NndKeUUzUHVBVWVV0gG0AUFVX3lxTFAxUDlsd0Z6bFgzYWptZmxUYkxQTXdkam1NQ3dGd3liVHRNMnI3NEJxeGNMTFg4Nk1TWTFKRENQZlVwbXlFMTNzSDRDYWJTdHozME1oTXY4WnU1WVpST0h0NUdDZ25MdFZGYlpjemJrX3ZDRm14M0NtWXlPVUZ1TTc4amhJYmtaYlp5V20xekNhS2xLWWVaN0NRVzVzcU1vbjZLNERyUDdpNmZQVWZBOUQ3bk5faw?oc=5",
@@ -3500,15 +3464,6 @@
           "reportedAt": "2026-12-17T12:28:43Z"
         },
         {
-          "id": "report-76e0ccf02c4a",
-          "title": "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpGeHB6akFfU3hoNzM3enZFTXlhWjhEWW9pUGZscVRIUllYdVY3bXFWM2VGWmJlNm8zUHlnOW55YjVrbXN3VDA5THpoUUhJYkE2STZnSWh4QUZEamxFNXRWYlY5bVNrTTVFREhvR0JFOXNoZmQybGxBVzZ4OTJjcHpxNkRfUHhnaFYtdmZYWmplYXQ5Y2dsQjBEOGNQTWRFNXQwN2ZmWjhGUzZ1Z0E?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-16T14:39:31Z"
-        },
-        {
           "id": "report-9d8170dce366",
           "title": "Putin outlines plans to modernize Russia’s military and vows to meet war goals in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQVF4Rm9oenFRTHptVTZGTDdpMnJTak1McDVKTUd0R2VLU093WFJnNndFYnNtRXUzNmVlVGFUWlA1bkJCTVBfMVJvX0R4cDgxR3k4TEk5OGdaRmh1WE83ZGE4SDhseU1ibFBaOUt0aWlmWmU5VDEzTkc2dGg0b00yVEllQ1VHVGxtbC1HYkpBWkJxV3JaWVItbjI5Y0RLSS0xdU04?oc=5",
@@ -3518,6 +3473,15 @@
           "reportedAt": "2026-12-17T17:59:00Z"
         },
         {
+          "id": "report-76e0ccf02c4a",
+          "title": "Syria, Saudi Arabia to begin military training as Yemen war intensifies - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQnpGeHB6akFfU3hoNzM3enZFTXlhWjhEWW9pUGZscVRIUllYdVY3bXFWM2VGWmJlNm8zUHlnOW55YjVrbXN3VDA5THpoUUhJYkE2STZnSWh4QUZEamxFNXRWYlY5bVNrTTVFREhvR0JFOXNoZmQybGxBVzZ4OTJjcHpxNkRfUHhnaFYtdmZYWmplYXQ5Y2dsQjBEOGNQTWRFNXQwN2ZmWjhGUzZ1Z0E?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T14:39:31Z"
+        },
+        {
           "id": "report-fca4d5162037",
           "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcDdlY2RNRS0zcUFWT29XR0h4eFRuOHNFNDkwbTJKQTJlaktONFJ6b29nU3lZT0l1NXRhekF6Nms1OWxKWTA2bDlBTW5yV0d4b3FpdTlyYjV1VDlrMFZpbVdnRnp2dUdPX0xIV095LXBkS2NuODg3S2dteXFud2V0anZwVWI5ZXE3SFlfVVRiN0pSU3ZtRzVFRTlubmNLdHl3VWM5czR4SlJEWGk4OEHSAbMBQVVfeXFMTzZoQmhucEJVbXkzZ0lmZDBrRnkxaUs1Y3ZkWVYxR0lsRU00OGc2Y3l6SjlaaDZUV1RvWHExY0R1bzBKWkVaZTRxbjJ5SkY1ejR2S2pac1ZONHFpUFk3M1dmNEhPUTc2THVlX2xKUTNDQzhkaW1Na1h6NDZBTW8tem9RNm9hYnVHaU5JN2ZpZHg1LWoxZ2Nra001NEZ2emhqa2FwY0t1NDVJWnVCeFJLSFExcG8?oc=5",
@@ -3525,6 +3489,42 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-17T12:33:53Z"
+        },
+        {
+          "id": "report-811773848230",
+          "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-18T19:24:00Z"
+        },
+        {
+          "id": "report-15a7829c8070",
+          "title": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T17:08:00Z"
+        },
+        {
+          "id": "report-57f003c007c8",
+          "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXhRM2xQU2EwcDBETUFHeUlNV19nTGJtTG1za3VoR0NZRHZ1OXJZWlB0SkVDaTc1QlJURkZSRG9PU3JyX1dzT196M1dCcUNTQ05sZFhBZXFpUkQxWjFaRThyOXpXVG9qWHJpcmlpNjVzZGE3d0xzU01tMXh2ZVVzTkFmUnp0SGVLSHdfWUtMSVEtcHFJLXVXUFh0SkE3aFJ6STY0bXRzekNDRkJTT1J4ZDVMZ1DSAboBQVVfeXFMUDFoN1dqTklnUzlwRDAtcFh1SFd5UHFkQzRDcUtKdVdldE0wQ3ctNGd0and5a29SeVBIa3dudDVQU1J0LWNTSU9KdldkU3VEWG5PMUFqSHVuVlRuQnBMYWRuMThiZDRHQzNmSkhuM0tzVVE4aFhESkVTVFo4NVdROFJzdlp3ZzB1eG1jd3JoX3Bta2dXZ0UwZExCNU5DdlctM1dXaWtzdGp4TnFVVUpXeFJER0hpUTlyY1N3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-17T17:37:26Z"
+        },
+        {
+          "id": "report-1e7f70a967aa",
+          "title": "DR Congo conflict: Paul Kagame blasts EU over sanctions on Rwanda minister",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pckZubVVaWDd1dGJ6MlBleWhKMXNaWUlXbjVhSFdMdGV4UXZuZkhzR3pDN2ptVVlRTnA4cUN1czE1WHZrWnN0OGtnUzN2a3RNdzJOcHI4OUFNRUE?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T07:38:40Z"
         },
         {
           "id": "report-e30c154ee769",
