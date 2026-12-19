@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T19:18:36.368Z",
+  "generatedAt": "2026-12-19T21:16:06.588Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-19T17:02:26.029Z",
+      "generatedAt": "2026-12-19T21:16:06.588Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3105,7 +3105,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-19T17:02:26.029Z",
+      "generatedAt": "2026-12-19T21:16:06.588Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3141,14 +3141,6 @@
           "pinned": false
         },
         {
-          "title": "US ends Sudan’s temporary protected status despite civil war - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk1JQVhLQ2c4SHNWUVdVdGlka2lPRFE0WlItVkFXNXQzVGViNzFMUEFPUy1KdVhmcFFRZENJTFNXbDVVdml6aENHVEhaREFDd0FTYlNZZzNrS1Z4TnVpODQ5aThCZmh5aFUyV0JqX001bU1scWdseVdHdzRwVXlyVXBWV3NXZ2FXNmtxUmVTeUlQNS16T2RUSWdGRzh4dXJNUWJsOV9fUQ?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "seen": "20261216T175010Z",
-          "pinned": false
-        },
-        {
           "title": "Pentagon approves first conscientious objector discharge of the Iran war",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
           "domain": "aljazeera.com",
@@ -3157,11 +3149,27 @@
           "pinned": false
         },
         {
+          "title": "US ends Sudan’s temporary protected status despite civil war - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk1JQVhLQ2c4SHNWUVdVdGlka2lPRFE0WlItVkFXNXQzVGViNzFMUEFPUy1KdVhmcFFRZENJTFNXbDVVdml6aENHVEhaREFDd0FTYlNZZzNrS1Z4TnVpODQ5aThCZmh5aFUyV0JqX001bU1scWdseVdHdzRwVXlyVXBWV3NXZ2FXNmtxUmVTeUlQNS16T2RUSWdGRzh4dXJNUWJsOV9fUQ?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "seen": "20261216T175010Z",
+          "pinned": false
+        },
+        {
           "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261216T021300Z",
+          "pinned": false
+        },
+        {
+          "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkk0M2tiU2lwZnBPek9CWThlekt3SHdmNDJIdVhOYVd2ZmFsQXIzWFdXWkJKczc5SUVQMVpmWW53U295cHpwNHFjN0I2dmhoaWhiR1E3ckVjV0hueVZ2OEJYUGxkZ2tMUDMyNVRwSm9UQk1UOGZjZUVuMEpXYWxoYmpFWXhaa0paMlI2NXJaMmZmNEtoblVxQ3lvem55MGJsN2l2WmxOdFpSOW4tMGFUZWUyNV9GVGVlOTR5Z0tIdW0?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261219T110550Z",
           "pinned": false
         },
         {
@@ -3210,6 +3218,14 @@
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "seen": "20261218T052909Z",
+          "pinned": false
+        },
+        {
+          "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261218T181700Z",
           "pinned": false
         },
         {
@@ -3269,11 +3285,11 @@
           "pinned": false
         },
         {
-          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+          "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261219T145600Z",
+          "seen": "20261219T170700Z",
           "pinned": false
         },
         {
@@ -3282,22 +3298,6 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261217T173726Z",
-          "pinned": false
-        },
-        {
-          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261219T104205Z",
-          "pinned": false
-        },
-        {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQdIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261219T085527Z",
           "pinned": false
         }
       ],
@@ -3339,15 +3339,6 @@
           "reportedAt": "2026-12-16T14:09:07Z"
         },
         {
-          "id": "report-129a7a84ce3e",
-          "title": "US ends Sudan’s temporary protected status despite civil war - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk1JQVhLQ2c4SHNWUVdVdGlka2lPRFE0WlItVkFXNXQzVGViNzFMUEFPUy1KdVhmcFFRZENJTFNXbDVVdml6aENHVEhaREFDd0FTYlNZZzNrS1Z4TnVpODQ5aThCZmh5aFUyV0JqX001bU1scWdseVdHdzRwVXlyVXBWV3NXZ2FXNmtxUmVTeUlQNS16T2RUSWdGRzh4dXJNUWJsOV9fUQ?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-16T17:50:10Z"
-        },
-        {
           "id": "report-fe0490e6fe5f",
           "title": "Pentagon approves first conscientious objector discharge of the Iran war",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSzFfTklyRDRPaWFYQk90R3FYSTd1Ukw2a0pzTzRzcmJrZ0xzWjM3MGd2THg3VjhLZG5MZnNPNnJZTEl2TDk5RU03emRLMFhUdWg5TVR5NWJfTUd1c1FhM0pMQTZfY1NYSDIyU255cmFrYndRY0g0NGxhV3NQVXZ6ajVQY0pWaXpYd2JjUjZ3S0hQYlNzcTRPbG1JRUJ5SEYxRmg2bW5PV3hYREVTaW5iSlFUck_SAboBQVVfeXFMTWZSVGl4aUE5M19QX0QyN0dzV01pQWMzRkpYclZCVEVXczBBSW9NWTdOWWJmMzNmMl9PTHgwVWliT2tRMjRaUk1iOHdVd2RNd2NOTlA3Zkk5SE1mME80dl9fZExDd2FYTnpBRGpuRHZwR2Q0X2FtWk1fanlpdmdnZXpWZksweHRvZkZ0VGVEQXl5OHlvUVZaMTM0cnF5aF9ENno5dWFhcTF1TDJkZFdNenpXZ01BOWNicDNB?oc=5",
@@ -3357,6 +3348,15 @@
           "reportedAt": "2026-12-16T21:11:16Z"
         },
         {
+          "id": "report-129a7a84ce3e",
+          "title": "US ends Sudan’s temporary protected status despite civil war - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMk1JQVhLQ2c4SHNWUVdVdGlka2lPRFE0WlItVkFXNXQzVGViNzFMUEFPUy1KdVhmcFFRZENJTFNXbDVVdml6aENHVEhaREFDd0FTYlNZZzNrS1Z4TnVpODQ5aThCZmh5aFUyV0JqX001bU1scWdseVdHdzRwVXlyVXBWV3NXZ2FXNmtxUmVTeUlQNS16T2RUSWdGRzh4dXJNUWJsOV9fUQ?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-16T17:50:10Z"
+        },
+        {
           "id": "report-70aa239fad0a",
           "title": "Trump says his ‘gut’ tells him Zelenskyy doesn’t want a deal to end the war but Putin does",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcTZGTXIwYmZDUTJJcjUzU3ZBMEttT2UtUVd3bGpBYlNVbVhkOXBHeGFnV1lncG9yZjZBbzR6LUcwVHRYMGZCMDR4Z292UG1Yd1BJNV9nT3RoRnkwdG9iX213Wm5GbF81YVhVMDZYbjU1X0pOQjZzU3lIYWNNRG5FSzlXYmZyU1F2VGlMRy1BY1lpTF9tLXFCTlJOQlc?oc=5",
@@ -3364,6 +3364,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-16T02:13:00Z"
+        },
+        {
+          "id": "report-cc6710d3fda1",
+          "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkk0M2tiU2lwZnBPek9CWThlekt3SHdmNDJIdVhOYVd2ZmFsQXIzWFdXWkJKczc5SUVQMVpmWW53U295cHpwNHFjN0I2dmhoaWhiR1E3ckVjV0hueVZ2OEJYUGxkZ2tMUDMyNVRwSm9UQk1UOGZjZUVuMEpXYWxoYmpFWXhaa0paMlI2NXJaMmZmNEtoblVxQ3lvem55MGJsN2l2WmxOdFpSOW4tMGFUZWUyNV9GVGVlOTR5Z0tIdW0?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-19T11:05:50Z"
         },
         {
           "id": "report-23c6d7d6d18a",
@@ -3418,6 +3427,15 @@
           "sourceTier": "State-affiliated reporting",
           "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
           "reportedAt": "2026-12-18T05:29:09Z"
+        },
+        {
+          "id": "report-5f287a51ad57",
+          "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-18T18:17:00Z"
         },
         {
           "id": "report-63250b0529ef",
@@ -3484,12 +3502,12 @@
         },
         {
           "id": "report-963e9e390b80",
-          "title": "Ukraine charges suspect in Kyiv car bomb that killed a military commander",
+          "title": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-19T14:56:00Z"
+          "reportedAt": "2026-12-19T17:07:00Z"
         },
         {
           "id": "report-57f003c007c8",
@@ -3499,24 +3517,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-17T17:37:26Z"
-        },
-        {
-          "id": "report-46225b1c8652",
-          "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-19T10:42:05Z"
-        },
-        {
-          "id": "report-c3209ca881a7",
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQdIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-19T08:55:27Z"
         },
         {
           "id": "report-e30c154ee769",
