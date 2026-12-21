@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T15:11:29.780Z",
+  "generatedAt": "2026-12-21T22:45:47.033Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-20T19:59:36.079Z",
+      "generatedAt": "2026-12-21T22:45:47.033Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,27 +21,11 @@
           "pinned": true
         },
         {
-          "title": "Marine Corps MV-22 Osprey suffers engine fire during Air Force training exercise",
-          "url": "https://www.militarytimes.com/news/your-military/2026/07/21/marine-corps-mv-22-osprey-suffers-engine-fire-during-air-force-training-exercise/",
-          "domain": "militarytimes.com",
+          "title": "US military says strike killed three in Caribbean",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+          "domain": "reuters.com",
           "sourceTier": "Independent reporting",
-          "seen": "20260721T174800Z",
-          "pinned": false
-        },
-        {
-          "title": "Navy suspends search after MH-60S helicopter mishap; one Sailor missing",
-          "url": "https://www.navy.mil/Press-Office/Statements/display-statement/Article/4533332/us-navy-suspended-active-search-for-a-sailor-assigned-to-helicopter-sea-combat/",
-          "domain": "navy.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260705T150000Z",
-          "pinned": false
-        },
-        {
-          "title": "Navy conducts safety review after Blue Angels low-altitude flyover",
-          "url": "https://apnews.com/article/hegseth-blue-angels-military-flyovers-safety-c2601ce50f433996c919464f1de7985c",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20260716T220900Z",
+          "seen": "20261218T032600Z",
           "pinned": false
         },
         {
@@ -69,111 +53,91 @@
           "pinned": false
         },
         {
-          "title": "PLR 26-026 – Industrial/Occupational Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVFBVWXBUbHd4ZjZrRUxIczczNkR4bVNBNGYxNElhdGU5WkRvaFJCMEQ0RFg0NXJCcUdiUkNZU3RCc3lJaDR1UWlDME1aOXBZNlFLY21IaGh4cmlJMTVzekVkN3VPcjdYcklvZjdsYmxLcEZZdF8zOFFQeEgwT0lXNDVLRE5semZ1cnE3dDBobmpWUWZ4TkZ2X1ZwYllMYlphbG5aLU1PTkpnZW0tbS1OQWEwQ0RiTUV1OG1ILVhfNnM1SUltUG5sYTBISFJtT0F5ZFRzaUdyZUdVQ09UY0lKTQ?oc=5",
+          "title": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
-          "seen": "20260421T070000Z",
+          "seen": "20261220T055844Z",
           "pinned": false
         },
         {
-          "title": "PMV-4 Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRjhXYklOd3VPRVpkNjRLQ1ZVcGtLcnFyOGRTMWsyNzhGcnpXTEVZVXdtdndILWNyOWhRbjlhN3dyb0FNVGtwVEJnSmhGU09LQTZxOGwwWlpQS3VOX2F6LUVZQ0tpOHh1X19rQ244VXZNMXd1SzRFcEtBN2ZmSEowODVFUWEzNlk?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20240318T070000Z",
+          "seen": "20261220T230707Z",
           "pinned": false
         },
         {
-          "title": "PLR 25-080 – Weapons and Explosives Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTWx6TjVfelZZNE5uTnpWYVZtUld5TWRTZHlKY1AtRDQ1T0RTelpaczR1S2R3YkdSbEQyMmlsT2hYajN2WE9laWp2Vi1CMS1oYWN6ZkZHeEJpblVEQVFCTmpxdmNBa0VwNEtmSjFrOGpSdXM0U2l6RmszVU01Ujk1bjNtYW9xM3VBd0o4WG9QajIxNENjYWFOek95dkUxQm1jdVlMTkJPWTkxVG9GWVlqQVpUYlc1R2ZNUFZTcEQzOE42WmdpOERvT1VtV2dXbTFxZ2NWcHpKUTgyLTJBc2g3cw?oc=5",
-          "domain": "safety.army.mil",
+          "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20250814T070000Z",
+          "seen": "20261210T080000Z",
           "pinned": false
         },
         {
-          "title": "Was it Really an Accident?",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdHhIX0o1VkIycm1nVUMzUVVTTV82eWoyZDZuSzlPSG1QQ3VrSTVXc2ZtbkJOaVJGTGc2SkJQTnlDaEdVX2psQW1kMDhZVTlhQXNIeVY4QVp5cE03THBnQVNQQy1GUDlBaXlkcGZCM1VYN2dkTjBMUUhvOUN4RUtleEZuakpBMXZ0akktY0ZRSjVPQ1REZmp5ZkFrcDFQOUZDMVNPN0s5NjBGcXVFeE43SXk5WWcwbU5WdHFXOXc1eEx4M3lBaGtZZUNR?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20220302T080000Z",
+          "seen": "20261202T080000Z",
           "pinned": false
         },
         {
-          "title": "PLR 26-036 – Automobile Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObTlqX1dFdGswTE9xUXEybGM1elplcnM4bkU2Ym5uRUptLW5CRVhwVUdzbjFKUGg3TXRjdEtLTHpjaUMyWG82UlVPWTBRVFlHYV9ORW10UlBvNTJnNnU0Q3lPbjVaampOS0RCUWY0bnhoMGxFcUVob2JsWUo4aTV0M0xYTE9CVHFUSGZxQXljS1VOZWRxTmpSOG05NDBfVGlTWXYzTElseXphRGd3SE56STBvcTlwZWVJZkJUSnZYVkRMTjNRTldaNlIyeXg4Y1pf?oc=5",
-          "domain": "safety.army.mil",
+          "title": "Coast Guard, partners searching for missing swimmer near Sunset Cliffs",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGR1SVpIWlV4TDRHYXBzMm1CTXJrSF96R2l4SW9PX1R4a213TWRMZHo0cXR4RW1zSU5EYVVHN1FUbl8tTkhVMHQ1MGg4MkVJZ2R0ZVRxeTE5eDdDVHZhQm40NnJNZC1xb1dLeElIcnZkYmZFc3p4dXBlcWJmai1BV2hVSVBGVVJUU0pVMTdHajBVYUsxUFplQWxMMWZGb2d2Z0IxdkJ4d21zUXl0aG42eVJjb0p2MHNFd0kxa1ROOVVhSE5Bc3c?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20260520T070000Z",
+          "seen": "20261220T064204Z",
           "pinned": false
         },
         {
-          "title": "How an Airman's timely intervention saved lives after a car crash",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQmE0R2xiMDkta0xiLVZzTndKYnJKM1dFa1hUM05wYjdia3c4MU40UXBXZzQzRmVLMU9PcWJFQTZBakRIYjJtY05mcWZSYVU1TGlfZHJhYmdyTWJpdUlUblJ0ZUZtckdjMlhvMjJHelN5NmExYVFtdlJ2Mk8xQzE0TVYtWVZYalFURlVjc1l4T0IyWm9LUEFJZlMtVWZCUFpqeWpTSFJqbG5yZGFFNUF0N1Nhc29ORkVNcng3ejh2dUpoQ3pnUFRFajBGQVNVSlhYRllN?oc=5",
-          "domain": "patrick.spaceforce.mil",
+          "title": "Coast Guard suspends search for missing boater west of Golden Gate Bridge",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRjJWRkVHdkpBa2VORXF0a3JnOFl2aFpTTzE3ZmtkMUo1WHVoREN3QkZRNlpiN3I5YlpDQVJYbC1NUG9KemlEam5BaC0xTV92NXl1QjR4Q1FsRWlWeWlCdVZfcXBnN0FvVFpZWGZrWGR2LTNCZXBOMlIxZWxQRWQwQ1hPaXlQSDk4YTZQM1JBX3E0N0FZRjNFUkNTQWQ3eEJ6UE5PN3RiZFlKWWdjNXo2Nm1zRnVvMklMQkpMUUJPaC14dkFybTFKMnd2dw?oc=5",
+          "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20230816T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "Automobile Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON2VwbXZlcEVROXFfLTBXODlneksxdWx0cFZ1VWVSdk1XbWI0S21NVl8tX3g2dHRzY2dxMXlNZ3pJRHZKUlczVzFWMkszNkp0Y3FoQ1h3Y0R0cmsySXR4QTgzMHhUWHhZcEx5MjJ1QWlZb1hXSkRGWWlwX1BaQ2pnUHU0cVIteTg?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260312T074428Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-070 – Sports, Recreation and Physical Training Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxON3Bvd1AzSzNnOWtkc1ctVWxKbnFBbHIxLUtmZDdyX2VXYnU1ZnNNVk4yMERzdmhmVU54ZVF3UFQzb2hOMzZPYmRKYy1BSE51X0FaNVJySEZEVllaTzBNY0lKSXhLQzBVVHpkbnlLT3hqdWFHWUFna3h1RVc1YzlfdUF1ZVdveGF3S2R3VU9ja0ZNbHFkT08xRms0MmRQQkJ6VWh6aXNjektROTB0d2xpTjNYQm9rM0FkUkhQUDNCRG9aTUx2Z0ZudFE5cjVpVnhLVXI0Nm5pbXp2b1FRQkQtSHdzbWtkem5STnB1Z3pkX3NZcGRFa0d3M01xcFlxVFBxWXJVN2tn?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261008T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 25-041 – PMV-4 Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSDY3RUQ1eHpBOXJGbnVKcUZtdERwQlBzVm9tN1ZxVF9ncHBsQ0dJSllQRl9hNjZ2NFJHdmptYTdPdmpXYmE1bzlSM2RCeEFDWnIwMmZaUl8wRWpxUS15N2FBdkJmN0NodlBFZUZYeGFiRTJ0ajFyM1FacVdOUDBIU2F4Sm1Wdy1vY2hxMEFRNmdoV0JNS3VROUthM3VkQ2RXenkwRldDcHUwQzVRZDA1Sy1lWTZ4dzdoVzBQOWVhVjJrRDhUemZIamd3?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20250311T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-039 – Aviation Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnZOcXpmd01XMEIwckQ5Y2k5Ym5CT3pxLTFSWms3NHB5U2ZrZVVGMnJ2MWVYVmJrTTJYdlZURWVnQTFSZjk0Zi1RbHpmeFY2T1phRWNxZnk5d19rdjRrSTlZQkFEc3lrYVE4LW10Qm1DZXhLWGo2VFhOSnhFMExFLTh4cmd5dmNMM2JWQi1tOVY4MkI5SVM0RVd4dXJPcjZuaUFnQ20zUUhXWGdmVGRidGMxajg1NXZ1TXBMV09LQmYxSng4ci05VTdsaXl1UQ?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260615T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-066 – Motorcycle Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV0FtMnUxYXlRMGRxQy05N1FJZ1NOR2xrVmUxNVhYbjYtdDFJYjhZRzNQamU1ZWhCaEI0NTdXczJ5TVVkM3V2LTVONlNST0d6QzN2TFl2UWJ4SEhZNGlWRWtOSlBwamdoRU5nS3VMMm9hN1BnTFRJZ25YMUVJclU0UmZtMDBOWEpEdnJpYVFVd2xYVnJsMHNoZFZjOXZMeEVoV1VxNFNMQkRQS3NnNmVHbTlnakhZdEdabkxIbV9Pd01FelhHXzBsbkd6NjJKNG01dkFQTXFuYzdWeHB1UXk4?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260917T070000Z",
-          "pinned": false
-        },
-        {
-          "title": "2 pilots treated for injuries in Apache crash during Utah National Guard exercise",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQTlnVGdSM2hRMy1VZlFNYjhCMW1Cc2Y3QjNKbmI2RlhINmJRSXRaeTVTTlVidVFuMUtpYWRHbnlSdHY3SU53TWRiZEpEcDJrTzhDd3hqN3k3MG1hRU9abkVQWG5GQUFTSjRTdElMS2R1NzFaSE5RMmxaTi1pQlNxbVhuRERYVzhBSHhqZVlWZzNmSkRkTWg4enRyRQ?oc=5",
-          "domain": "stripes.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20240213T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 26-051 – Motorcycle Mishap Claims One Soldier's Life",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaVpiYzFyRVhaWHZuV2VuVzVoM050d0FnTzR1QVZlQnZkVE14WWpvQXZjY3BXMDF3SW1URFc0VC1DS1pHeWdXeDU3T2hHN1NuZjI0dXp4b1Z3STJlMEw4RFEtb05KeWxQWnpoV3JCYmR3U0dPVFJfQ0ZGTmdrX2ZtN2ZrdzdyTmRhZ1BGZ0JpX2NMTFYyNzhlUVV0dk9OczVQVlhjeUlYSFNUM1ZOSVUzWkpjQ2NKM2p1bUJNSWNWR0p6emt6VnhEYTJobHluaWlW?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20260720T070000Z",
+          "seen": "20261209T080000Z",
           "pinned": false
         }
       ],
       "incidents": [
+        {
+          "id": "auto-18710d1cc7ac",
+          "reportDate": "2026-12-20",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-7cb2ffe72ee4",
+          "reportDate": "2026-12-20",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Other",
+          "event": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
+          "sourceLabel": "news.uscg.mil"
+        },
         {
           "id": "auto-305e07cf1d34",
           "reportDate": "2026-12-20",
@@ -193,22 +157,22 @@
           "sourceLabel": "news.uscg.mil"
         },
         {
-          "id": "auto-18710d1cc7ac",
-          "reportDate": "2026-12-20",
+          "id": "auto-8bd42afd3682",
+          "reportDate": "2026-12-18",
           "dateBasis": "report discovery date",
           "branch": "Army",
           "department": "Department of the Army",
-          "type": "Aviation",
-          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "type": "Other",
+          "event": "US military says strike killed three in Caribbean",
           "location": "See official source",
           "fatalities": null,
           "injuries": null,
-          "status": "OFFICIAL INTAKE",
+          "status": "REPORTED / UNVALIDATED",
           "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
-          "sourceLabel": "safety.army.mil"
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+          "sourceLabel": "reuters.com"
         },
         {
           "id": "auto-4d9a49cdb3fa",
