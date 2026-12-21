@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T05:34:21.961Z",
+  "generatedAt": "2026-12-21T15:11:29.780Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-21T05:34:21.961Z",
+      "generatedAt": "2026-12-21T15:11:29.780Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3273,7 +3273,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-21T05:34:21.961Z",
+      "generatedAt": "2026-12-21T15:11:29.780Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3309,19 +3309,19 @@
           "pinned": false
         },
         {
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261219T080000Z",
+          "pinned": false
+        },
+        {
           "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkk0M2tiU2lwZnBPek9CWThlekt3SHdmNDJIdVhOYVd2ZmFsQXIzWFdXWkJKczc5SUVQMVpmWW53U295cHpwNHFjN0I2dmhoaWhiR1E3ckVjV0hueVZ2OEJYUGxkZ2tMUDMyNVRwSm9UQk1UOGZjZUVuMEpXYWxoYmpFWXhaa0paMlI2NXJaMmZmNEtoblVxQ3lvem55MGJsN2l2WmxOdFpSOW4tMGFUZWUyNV9GVGVlOTR5Z0tIdW0?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "seen": "20261219T110550Z",
-          "pinned": false
-        },
-        {
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T131551Z",
           "pinned": false
         },
         {
@@ -3333,27 +3333,11 @@
           "pinned": false
         },
         {
-          "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlESnFkX29pTTFCeWI1VERPOThvYXZmMFBKQUFrYWdtS25WTUFZRFlYNWdXTkY0emhkTW5UU2NhVDJNQ1VZbXI5S1VoRmgxYzNRYS13Vm9IX2F1VHI0cmlmbWF4S25QWG5lQ1lWNElWTV96cEdvaG5mODVjbjFXY2M0bVJkbXNwZzlXdXJYRzFkczhUY0w3TElSZFlkcjdYRzFjSzNNeHjSAa4BQVVfeXFMTk9GT1pkU3NKa1FUZlVDT0Q4S2drZ2NMMkR5VUdxZWRqR1BSRmtpMC1qTkNZY2h3WmlEYVdaTHlLTmd5YkEzLVVYUnFRNFVlcXZFVk9IUnVjVGxuSkgwYTVoTjBtZDlHV1dUR29GMGhvMWdUUVREUEpGWmJUMXg5ZWtMVlpUVjNoc1k2NGdHb3B6MVN0aTVvY2tncVBjem96NlZ2VEkzZ3RXaXNLMzB3?oc=5",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261220T154013Z",
-          "pinned": false
-        },
-        {
-          "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T221915Z",
-          "pinned": false
-        },
-        {
-          "title": "Iran war caused $157M in damage to US diplomatic facilities in Iraq: Report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlN3SjhDTmxLeE1VWjR6dzRnVUdwYi16VEtFbGMxTUxHS0lHNm1KZEZ2OEpYWjZJaUc3YVJGOXIyRldNVEVjQ29aUkplbzlkT0VQSHEtOVM4SFQyUm5QWHFBcTJTTTVERllKQWFUOFdXRkl4Qmh4NU9uOUswQ3lXeWNUQWdEcUFISWVjZUtDX0pfc090U1RsenNocFowUVhGUl82RU5hbGVjdy03VTluQ1lPWUU?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261218T052909Z",
+          "seen": "20261220T124144Z",
           "pinned": false
         },
         {
@@ -3373,19 +3357,27 @@
           "pinned": false
         },
         {
-          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261220T124144Z",
+          "seen": "20261220T174148Z",
           "pinned": false
         },
         {
-          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
-          "domain": "aljazeera.com",
+          "title": "Honouring the Canary Girls - the women the wars turned yellow",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FdzVaM2NPWkZtSXZ2LW9tQ3dKdUFYRDNuRHNyNWdDSUNHSGtjQVc1S0F5OTN3Wm1rMHh6NmZBdkJMY0ZsaXBZRkR2SEdFa3FUdXRMVzhLWk9weGs?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261220T125234Z",
+          "seen": "20261221T062011Z",
+          "pinned": false
+        },
+        {
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261221T094129Z",
           "pinned": false
         },
         {
@@ -3397,19 +3389,19 @@
           "pinned": false
         },
         {
+          "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
+          "domain": "interactive.aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261221T054420Z",
+          "pinned": false
+        },
+        {
           "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261218T192400Z",
-          "pinned": false
-        },
-        {
-          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261219T210933Z",
           "pinned": false
         },
         {
@@ -3429,11 +3421,19 @@
           "pinned": false
         },
         {
-          "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
+          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261220T071312Z",
+          "seen": "20261221T084912Z",
+          "pinned": false
+        },
+        {
+          "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261220T202108Z",
           "pinned": false
         },
         {
@@ -3445,19 +3445,11 @@
           "pinned": false
         },
         {
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-          "domain": "aljazeera.com",
+          "title": "Strait of Hormuz ship attacks reach new weekly record",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261219T090025Z",
-          "pinned": false
-        },
-        {
-          "title": "Zelenskyy says Russian attacks kill 4, injure 65 in past 24 hours",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFNfazRsZXVVakFCaEVfSmowb1pvLVRZSUtXVExWdnI3ZFh6MmcxbDZHbTBJMWRpd0o4ZFdFN2RJdFpocnhiN1BMelZPemVJUy15YkJTYjd6N1pFdTlNTGRTNkF4N0RfcXgzNlZack9wcDJmMHpLYzhiNVdhN0RDbmpDa2h3NVhVZUhVOXQ0Mnl5TEhsU1FjbWZZSzhqa29kT25mcDJFRXhCMjJTU2EyZHp0Z0wwNGM?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261220T095551Z",
+          "seen": "20261221T140210Z",
           "pinned": false
         },
         {
@@ -3466,6 +3458,14 @@
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261220T060000Z",
+          "pinned": false
+        },
+        {
+          "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261220T025833Z",
           "pinned": false
         }
       ],
@@ -3507,6 +3507,15 @@
           "reportedAt": "2026-12-19T13:36:10Z"
         },
         {
+          "id": "report-2411fcd3cd7c",
+          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-19T08:00:00Z"
+        },
+        {
           "id": "report-cc6710d3fda1",
           "title": "Ukraine war, Iran talks, Gaza discussed at R4 and E4 meetings: Turkish foreign minister",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdkk0M2tiU2lwZnBPek9CWThlekt3SHdmNDJIdVhOYVd2ZmFsQXIzWFdXWkJKczc5SUVQMVpmWW53U295cHpwNHFjN0I2dmhoaWhiR1E3ckVjV0hueVZ2OEJYUGxkZ2tMUDMyNVRwSm9UQk1UOGZjZUVuMEpXYWxoYmpFWXhaa0paMlI2NXJaMmZmNEtoblVxQ3lvem55MGJsN2l2WmxOdFpSOW4tMGFUZWUyNV9GVGVlOTR5Z0tIdW0?oc=5",
@@ -3514,15 +3523,6 @@
           "sourceTier": "State-affiliated reporting",
           "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
           "reportedAt": "2026-12-19T11:05:50Z"
-        },
-        {
-          "id": "report-2411fcd3cd7c",
-          "title": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2xvUi1jQzkzdmtKTkZyWnllazFGNnA4TGJ4eUxKMjEyd0ZzVXFEZEM0ZF9WY3FFeldWYWVKN3BQbWRMaEtERDRYaFEzYnFKSU9LYV9ScTgxUTdGUlI5Y28zQUhCcFFmdlBUd0o1Q2tZX1UtUVFpYklSLXpJdm95Wk81Z00yYlExUEVKNjVmaTNNS09oR3lvRmYxNHhoT2I1R0xISVROcWRpUnpsbElvam1pOHBfSEXSAbwBQVVfeXFMTkRXNjUxRDJnb3ZUam9hSjROejNjTkgwWFhENkxHRUdpSmNieFB6YWwyREc5QS1TU1B3OU9fSkNTY0RDQ1BIWFBqRnFnd3piQTlHbzhvZG5LSTJrUTMwZlJGTl9BMmVfRGRFUUY0a2dmRjNFYnNrY1J1Q016SUhtUTZ0dEQxWmJvLUdYR21JUTdIT1dHSHBHcF9WRjFpdmNudWZPRmNIWlJ3RHRnQlhYMzVaZVJTbUxGdDBuVzI?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T13:15:51Z"
         },
         {
           "id": "report-5f4f71ba6014",
@@ -3534,31 +3534,13 @@
           "reportedAt": "2026-12-19T07:00:26Z"
         },
         {
-          "id": "report-0d2684d5996d",
-          "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQmlESnFkX29pTTFCeWI1VERPOThvYXZmMFBKQUFrYWdtS25WTUFZRFlYNWdXTkY0emhkTW5UU2NhVDJNQ1VZbXI5S1VoRmgxYzNRYS13Vm9IX2F1VHI0cmlmbWF4S25QWG5lQ1lWNElWTV96cEdvaG5mODVjbjFXY2M0bVJkbXNwZzlXdXJYRzFkczhUY0w3TElSZFlkcjdYRzFjSzNNeHjSAa4BQVVfeXFMTk9GT1pkU3NKa1FUZlVDT0Q4S2drZ2NMMkR5VUdxZWRqR1BSRmtpMC1qTkNZY2h3WmlEYVdaTHlLTmd5YkEzLVVYUnFRNFVlcXZFVk9IUnVjVGxuSkgwYTVoTjBtZDlHV1dUR29GMGhvMWdUUVREUEpGWmJUMXg5ZWtMVlpUVjNoc1k2NGdHb3B6MVN0aTVvY2tncVBjem96NlZ2VEkzZ3RXaXNLMzB3?oc=5",
+          "id": "report-179869d109c3",
+          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T15:40:13Z"
-        },
-        {
-          "id": "report-09e08bb78c66",
-          "title": "Ukraine war: latest strikes on Kerch Bridge 'completely halt' rail traffic, officials say",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T22:19:15Z"
-        },
-        {
-          "id": "report-f023a9c03936",
-          "title": "Iran war caused $157M in damage to US diplomatic facilities in Iraq: Report",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlN3SjhDTmxLeE1VWjR6dzRnVUdwYi16VEtFbGMxTUxHS0lHNm1KZEZ2OEpYWjZJaUc3YVJGOXIyRldNVEVjQ29aUkplbzlkT0VQSHEtOVM4SFQyUm5QWHFBcTJTTTVERllKQWFUOFdXRkl4Qmh4NU9uOUswQ3lXeWNUQWdEcUFISWVjZUtDX0pfc090U1RsenNocFowUVhGUl82RU5hbGVjdy03VTluQ1lPWUU?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-18T05:29:09Z"
+          "reportedAt": "2026-12-20T12:41:44Z"
         },
         {
           "id": "report-4073c56ca380",
@@ -3579,22 +3561,31 @@
           "reportedAt": "2026-12-18T18:17:00Z"
         },
         {
-          "id": "report-179869d109c3",
-          "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
+          "id": "report-4af216a485df",
+          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T12:41:44Z"
+          "reportedAt": "2026-12-20T17:41:48Z"
         },
         {
-          "id": "report-e2fec6dd65c6",
-          "title": "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbDFiWnhvRjYtT0hTU2htcEVfdUgyX1ZmOFlQTTlsM1J3emdGRzZxajMzaVdudFU4MmExNjhQYlNjSjl0QVU3eEhnc1BNa1ZMc00tQzRyMTNCNXBoTThoaWItc1c2R2VDVl9Lb01XbkhFQl95YjExVGZhVExlQU5veEFaSXZOcmstd2lEVktNOTNyRmxnemc2SE10blNVUGNlOVhqZWJ6WjBubE9GRVVTQm930gG3AUFVX3lxTE8xQ2hsVHA0NmRuN3pKNFRBanNOcFBwRS16azZzb0t2dHVQTjJCWFVFeXBXZDVSVG5mMGtpOEJzeE1vZXhpYjFSVS1aNTdUS3EwTUxlb0dabE5oTzRRei1Ebk9neHVhVE9rdlRYSTlweUY1WFNSaGxWSmNUanM1RzRqR0Q3LXFrdGduU2JDZDhPekZHcFp4WG1RWjdWcFJ6bUZiUVNsQS1pS25NOVk4RUxMT1Q4T3JfVQ?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-7e56408734ea",
+          "title": "Honouring the Canary Girls - the women the wars turned yellow",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FdzVaM2NPWkZtSXZ2LW9tQ3dKdUFYRDNuRHNyNWdDSUNHSGtjQVc1S0F5OTN3Wm1rMHh6NmZBdkJMY0ZsaXBZRkR2SEdFa3FUdXRMVzhLWk9weGs?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T12:52:34Z"
+          "reportedAt": "2026-12-21T06:20:11Z"
+        },
+        {
+          "id": "report-09e08bb78c66",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MXzAtUE5ZeExpdkNzUWRlZ200MkpKYURHdWdPRm5WeWwwZGZ6X0Nya2l1R0IwMXVLNU9ic19BQlVWS2h3a2J0RmljRHlsY0dpWnZyQThWblNEMlE?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-21T09:41:29Z"
         },
         {
           "id": "report-2245f3adf1ba",
@@ -3606,6 +3597,15 @@
           "reportedAt": "2026-12-19T15:55:35Z"
         },
         {
+          "id": "report-74dfc8bf2440",
+          "title": "Mapping every ship to cross the Strait of Hormuz since the Iran war began",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYOC13U05wZThibS05MV9qcm1nM0x1VWFYb1JRbVpJaDFrc0RCaUFsc2NhUWpEV0t2MGVqejhybEQyeE5vYmZYUlVjaUVhZ09VMGpDY2t3WHFxQVZWa1hpaUotSVRia0xCNHVwZG9n?oc=5",
+          "domain": "interactive.aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-21T05:44:20Z"
+        },
+        {
           "id": "report-811773848230",
           "title": "Iran-backed Houthi rebels say an airstrike in Yemen killed 2 children, and other Mideast news",
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbllBVWV3WEVqak8zQUpSLVU4NjFLc3NSLWswWnk3cXFoak9kc1BLbTFHeFJHSkxpcGVVVDMtUzhtVnh2Rm5nTXltM0pKWHpxQXVoN3cwVkNPcFo5emZfUG1IdWhpUW9LRXdOTTB2bnBRYWpiX0dHME55QW53NEVXMlBMcTJrS0UxNHBacjhia2Yxd2hyV0RJTWs3dXVOcE5CMklkQQ?oc=5",
@@ -3613,15 +3613,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-18T19:24:00Z"
-        },
-        {
-          "id": "report-4ac0758712bb",
-          "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTm5FOVpTcXcteFlTeHdVZklsNnZPc1U1eXRCUE84TE5YajNEOWlWQXdFYXJYaEJXSGFRaWU0YXNCSEdVOExpc1pBMFJYMURBTGdBdjFVaHFpakoxNnQxZzlKTXo1ZTRPclNzQlpNZW9UNTlaZmcyNGVpbWc1VzlTSmRpVm5QOXZqUWo3b2h1V0RqTlE4dks1amZZSXN3Y0VWMzVtQVhVQ3BSbk1lM3fSAbMBQVVfeXFMT2IxdW1sVEJlaTRIaWUwTWx3LVgtaGRXUTBmOWZQeHppT2wzN3pTVVNLb2tGVmpGNkx0ZWF5bEktSEIxbUptZ191ZDdlc0FfN2RHOHhkTlBiZlV0bVNpbFNYeDZjcDRpSnBZdzY3bEFBbDBzZmlkUllTWUN3cTdIbU5Na3FWcmNGTmNiMFhXQ2ZvZkNVR0d5OG1rTFptZUZvNDFyNUF6S01jNTlJb1BqS0swWm8?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-19T21:09:33Z"
         },
         {
           "id": "report-cb377b6d7c1c",
@@ -3642,13 +3633,22 @@
           "reportedAt": "2026-12-19T17:07:00Z"
         },
         {
-          "id": "report-46225b1c8652",
-          "title": "Israeli strikes on Gaza kill 11 people, including mother and daughter",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmV4a3JrM1k1eDByNlZnTUpnRzlSTVdLLTNFUXRoaER6dVh2ZVNsM0xnUnUwVkxNTnpzYlVjLTdRSmw2R3gzb184ZmdaaEdDLUFzcmNkalNUUHYzbnV4UUp2YUN3aHMxRndsOXY3eVI5S0wxMkJKU1BERFYtQlBFNWNwd29yaWktb29JQVE2Wm9aTExvdkFPMWtrbUQ5NnFSQlNwM3pOYzc0aHBlWXRMX1g1cVjSAboBQVVfeXFMTy1YUkszbTdVYVFCZGpVVG11ZjJpM1JZZ0FQWEh1TUhaSHZOYkMwTDcxMnBaZjRlUDNjMmlzeEtob3ZTNHg5NGZVMk91bXJSVks0dWJmSVJGQkZCWkwxRFVrbDk3M0RwbXJJX2pMVVltYUJLX3hfeGZnSkVWT0UyTlZsOU5pXy1vbDQzVS1OTzVnTUp0RUdOV2hwMnVJcnhaLVBwcmNBRER5MFdRdUFYZjFvY0ZSX1VsQVZn?oc=5",
+          "id": "report-40a48168b03c",
+          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T07:13:12Z"
+          "reportedAt": "2026-12-21T08:49:12Z"
+        },
+        {
+          "id": "report-4e6785a5ab78",
+          "title": "Ukraine attempted 1st ballistic missile attack on Moscow, says Russian military official",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaUZ6cUxwbVJubXFsbWpHbm9MWG5NNWN6Y2hMa3c1Y3ZGZ21GOERVUlE0d29nNEtlV0QzbmZsR1pYRWtTUTFuaGlXcVpyUmdaNlNsaFYwOVk2RU8zdVBPZDJoMTlhenlwR1MyaC1GWF9OVWZQYXlNQlY2YnhITElOWFpmOHlBS3Ytb0NDaEdaQWRuQzdrNkRZRzg1dmpCVnZFaFlSbjhEVFpWRllLbUVXTXVYUXE3OWJtUFR6UVFqdV9EQlJWeUhlcmN4R1ZBTWJnRXJ5Ni1HRQ?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-20T20:21:08Z"
         },
         {
           "id": "report-2a5357ea207e",
@@ -3660,22 +3660,13 @@
           "reportedAt": "2026-12-19T20:59:12Z"
         },
         {
-          "id": "report-d4ca3af2d592",
-          "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2FnU2JNTEZGSFJWM2NTSGoxUlRsSHpMUGxsa2dPdFdwdENTV2VqZjNGclNHalFSWG44M3BnY05tRzJKMW1CU2ZkeElNLUlGTzYyQ0dZeUtJTHlKUFROa1Rzb09aYmF5ZUVsU3FwYlFRTFpqVl84LTh3QXJ6TFZ3aWthNkd6TXN2Q1BKYmdJdTY2ODlIdy14SERiQk9XeUIzNy10N1A2LUtsYk9YWFZNdtIBtgFBVV95cUxPM0RwOWxxTkVjYkJuTnYwYzZSQm9XU0JPakJjWGVRSEttUm1rQVVXQjlZaGZOTjl4T0tqSjBFNTJzQV9POUQwYm5TOXRzQ2gwZGFYa2oxVWJKUHhvQ3VhUWhpVFBaYjRNY2NZUXlXcV9WQklUZzdaLWlULTRtMFVZMmxtTWRPQXBwX3M0Smp4NS0yTlBkQ1gwMUJ6T0I0U2VCWUtRanJHR1JFcjBxS0ZVZEp0Qm9uQQ?oc=5",
-          "domain": "aljazeera.com",
+          "id": "report-fe65ff4b8503",
+          "title": "Strait of Hormuz ship attacks reach new weekly record",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
+          "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-19T09:00:25Z"
-        },
-        {
-          "id": "report-450b4dbe9f81",
-          "title": "Zelenskyy says Russian attacks kill 4, injure 65 in past 24 hours",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFNfazRsZXVVakFCaEVfSmowb1pvLVRZSUtXVExWdnI3ZFh6MmcxbDZHbTBJMWRpd0o4ZFdFN2RJdFpocnhiN1BMelZPemVJUy15YkJTYjd6N1pFdTlNTGRTNkF4N0RfcXgzNlZack9wcDJmMHpLYzhiNVdhN0RDbmpDa2h3NVhVZUhVOXQ0Mnl5TEhsU1FjbWZZSzhqa29kT25mcDJFRXhCMjJTU2EyZHp0Z0wwNGM?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-20T09:55:51Z"
+          "reportedAt": "2026-12-21T14:02:10Z"
         },
         {
           "id": "report-8c83054b061b",
@@ -3685,6 +3676,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-20T06:00:00Z"
+        },
+        {
+          "id": "report-3ed64995c127",
+          "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUXFWTVFCVWlRS0ppYjNCTmhEMVZfX0N1elZQdWZ0UnV1ZHFneFJpN2I5NGJ2ZlV4MHRiNFNWc3ZuVEJJTUJOYThCNFNMZ0hUVlZnSkpjanF1Zm5PQmlaRUdTUGYxaEkwb1pmcXo0YnotN0RPdEJESmhrdzFGbURwMTFvb3VySlQtb3lYSTQ4Y3ZJVlh1VldLbUpDdEtjQjduVnp4RFY1LTNWblN0MlRYVkhSTUjSAboBQVVfeXFMT0E5YVVZelloV1dzN1NnSEh2bmJGRkFoQlVBemlYLTYxSU5YMC1najM3aF84YWJDY3h1NUhfWXJCR1dWNldaT1I5T0JJUU8wR0k1eXBmcmRFT0NMbHVhcWFqaDhKVGJpN3Z4WjE3cC05VW8wY05DR0xsZ0Z0VVlNc280NzFubGNrX3RNNVE2QUhDQ1ZCSkJPOXJPZEM1MkZ0S0dkNnZxRHB0TEtyRVRWLURDZWt2MlFFSlNB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-20T02:58:33Z"
         },
         {
           "id": "report-3cb668fae712",
