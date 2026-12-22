@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:57:51.049Z",
+  "generatedAt": "2026-12-22T21:03:39.134Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-21T22:45:47.033Z",
+      "generatedAt": "2026-12-22T21:03:39.134Z",
       "cadence": "daily",
       "items": [
         {
@@ -19,22 +19,6 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
-        },
-        {
-          "title": "US military says strike killed three in Caribbean",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
-          "domain": "reuters.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261218T032600Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 27-013 – Off-Duty PMV Pedestrian/Non-Motorist Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261214T080000Z",
-          "pinned": false
         },
         {
           "title": "PLR 27-012 – Automobile Mishap Claims One Soldier’s Life",
@@ -61,6 +45,14 @@
           "pinned": false
         },
         {
+          "title": "Coast Guard, partners searching for missing swimmer near Sunset Cliffs",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGR1SVpIWlV4TDRHYXBzMm1CTXJrSF96R2l4SW9PX1R4a213TWRMZHo0cXR4RW1zSU5EYVVHN1FUbl8tTkhVMHQ1MGg4MkVJZ2R0ZVRxeTE5eDdDVHZhQm40NnJNZC1xb1dLeElIcnZkYmZFc3p4dXBlcWJmai1BV2hVSVBGVVJUU0pVMTdHajBVYUsxUFplQWxMMWZGb2d2Z0IxdkJ4d21zUXl0aG42eVJjb0p2MHNFd0kxa1ROOVVhSE5Bc3c?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261220T064204Z",
+          "pinned": false
+        },
+        {
           "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
           "domain": "news.uscg.mil",
@@ -82,14 +74,6 @@
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261202T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Coast Guard, partners searching for missing swimmer near Sunset Cliffs",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGR1SVpIWlV4TDRHYXBzMm1CTXJrSF96R2l4SW9PX1R4a213TWRMZHo0cXR4RW1zSU5EYVVHN1FUbl8tTkhVMHQ1MGg4MkVJZ2R0ZVRxeTE5eDdDVHZhQm40NnJNZC1xb1dLeElIcnZkYmZFc3p4dXBlcWJmai1BV2hVSVBGVVJUU0pVMTdHajBVYUsxUFplQWxMMWZGb2d2Z0IxdkJ4d21zUXl0aG42eVJjb0p2MHNFd0kxa1ROOVVhSE5Bc3c?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261220T064204Z",
           "pinned": false
         },
         {
@@ -121,24 +105,6 @@
           "sourceLabel": "safety.army.mil"
         },
         {
-          "id": "auto-7cb2ffe72ee4",
-          "reportDate": "2026-12-20",
-          "dateBasis": "report discovery date",
-          "branch": "Coast Guard",
-          "department": "Department of Homeland Security",
-          "type": "Other",
-          "event": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "OFFICIAL INTAKE",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
-          "sourceLabel": "news.uscg.mil"
-        },
-        {
           "id": "auto-305e07cf1d34",
           "reportDate": "2026-12-20",
           "dateBasis": "report discovery date",
@@ -154,6 +120,24 @@
           "sourceTier": "Official military source",
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSGR1SVpIWlV4TDRHYXBzMm1CTXJrSF96R2l4SW9PX1R4a213TWRMZHo0cXR4RW1zSU5EYVVHN1FUbl8tTkhVMHQ1MGg4MkVJZ2R0ZVRxeTE5eDdDVHZhQm40NnJNZC1xb1dLeElIcnZkYmZFc3p4dXBlcWJmai1BV2hVSVBGVVJUU0pVMTdHajBVYUsxUFplQWxMMWZGb2d2Z0IxdkJ4d21zUXl0aG42eVJjb0p2MHNFd0kxa1ROOVVhSE5Bc3c?oc=5",
+          "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-7cb2ffe72ee4",
+          "reportDate": "2026-12-20",
+          "dateBasis": "report discovery date",
+          "branch": "Coast Guard",
+          "department": "Department of Homeland Security",
+          "type": "Other",
+          "event": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
           "sourceLabel": "news.uscg.mil"
         },
         {
