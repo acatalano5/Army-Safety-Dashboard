@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T05:58:26.572Z",
+  "generatedAt": "2026-12-23T13:45:37.994Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-23T05:58:26.572Z",
+      "generatedAt": "2026-12-23T13:45:37.994Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3221,7 +3221,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-23T05:58:26.572Z",
+      "generatedAt": "2026-12-23T13:45:37.994Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3230,6 +3230,14 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261220T101519Z",
+          "pinned": false
+        },
+        {
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T130138Z",
           "pinned": false
         },
         {
@@ -3249,6 +3257,14 @@
           "pinned": false
         },
         {
+          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261222T112102Z",
+          "pinned": false
+        },
+        {
           "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5",
           "domain": "aljazeera.com",
@@ -3257,11 +3273,19 @@
           "pinned": false
         },
         {
-          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+          "title": "Are the US and Israel shifting strategy in the war on Iran?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261222T112102Z",
+          "seen": "20261223T100929Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T110931Z",
           "pinned": false
         },
         {
@@ -3273,35 +3297,11 @@
           "pinned": false
         },
         {
-          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "seen": "20261221T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T001838Z",
-          "pinned": false
-        },
-        {
           "title": "Can the war in Sudan widen into a regional conflict?",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261222T194101Z",
-          "pinned": false
-        },
-        {
-          "title": "Why are US servicemen leaving the military?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZ5OV9XNk1sTXlKZ1JEdVAxalo3TVB2bHZ1LTNhMTNUXzJCbzl0Q0lLTHhnTklESTBsM1hRdXBRWTdYRm9JelpyaVhYOFgtSzB2Q2pNbkkyYVRhUkthZGtsQXoyLVBYNGtTdVEwakx2NC13UFFjcDR1WEU3bUE1QWFvWHRyVmtLVmhNVjdrQVB0b0UwalQ3TkR30gGfAUFVX3lxTE5KbW9MNjNySTllWk9zRHA3OUJFcHo3X2RTRFJUUFVuVVk0U2ZNc1VUeVRsSTRPOEdBQk5CVkg1TUc3TlZxZFJVM2V0X2JySGxqWkJ2TF8tZlF2aDczbG1QaTVya0FfbER6bEJKd1JXTnNTQTk2V21zOUpTRmY1OUZ5aFJPWFBHN3dqODAtYlJTQlVwSUllUG5TQk53dzB0Yw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T011719Z",
           "pinned": false
         },
         {
@@ -3313,19 +3313,19 @@
           "pinned": false
         },
         {
-          "title": "Alleged Serbian war criminal to be extradited",
+          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "seen": "20261221T080000Z",
+          "pinned": false
+        },
+        {
+          "title": "Alleged Serbian war criminal from Bedford to be extradited",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261222T174849Z",
-          "pinned": false
-        },
-        {
-          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T174148Z",
           "pinned": false
         },
         {
@@ -3334,6 +3334,14 @@
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261222T180000Z",
+          "pinned": false
+        },
+        {
+          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261220T174148Z",
           "pinned": false
         },
         {
@@ -3350,6 +3358,14 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261222T105734Z",
+          "pinned": false
+        },
+        {
+          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T124100Z",
           "pinned": false
         },
         {
@@ -3377,6 +3393,14 @@
           "pinned": false
         },
         {
+          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T124900Z",
+          "pinned": false
+        },
+        {
           "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
           "domain": "apnews.com",
@@ -3391,30 +3415,6 @@
           "sourceTier": "Independent reporting",
           "seen": "20261221T140210Z",
           "pinned": false
-        },
-        {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T021602Z",
-          "pinned": false
-        },
-        {
-          "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3ZMbnJYaVpLNVVtcVJLbjRKOFZDWERqZ252eG5kMzJJcDUxSGpqaWg5a1g4Zlh1dWs3T0NoZzZOSmdwRi1SN3l0aW1XbDI4eWdGYWsyd0JfY0tfa191VEJXaWs1LTBVazUzbEZSTGV5bTViSVEyR05TaWVVOFZNWWJQWmc0SGh1MFBaNzVBbVZhcTFvZEYwb1RoMDJqcDZFa0lNbGNVb3puNlpHTkxkYndKdTbSAboBQVVfeXFMUElYdU9pTF8ybG5VcjhIZFMzOFB1eGVRVWdKVFQ0bnNyaV85Yzd5OHdLZFZ5aExEM0k1b29telYyRm5BcW9KQ0c4VWJvcXpqYXZpWGlMeUxuMl9OUmprZzF2b2JnOFZVVGZiWWVJSmJ6Y3otQmc4WUZpamkza3owVEQ5X2VxS1hXN3IxYW1HZUF4MTIweGowbXNSUUpzY0lSc1lUV0JMX0lxeVdvQmdnRmdSWXRkTWxiSWhR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261222T130504Z",
-          "pinned": false
-        },
-        {
-          "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261221T233650Z",
-          "pinned": false
         }
       ],
       "reports": [
@@ -3426,6 +3426,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-20T10:15:19Z"
+        },
+        {
+          "id": "report-278a44c8d5ce",
+          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T13:01:38Z"
         },
         {
           "id": "report-541d18687fb0",
@@ -3446,6 +3455,15 @@
           "reportedAt": "2026-12-22T12:10:15Z"
         },
         {
+          "id": "report-beb10714d5a8",
+          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-22T11:21:02Z"
+        },
+        {
           "id": "report-34706826f5be",
           "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5",
@@ -3455,13 +3473,22 @@
           "reportedAt": "2026-12-22T09:17:41Z"
         },
         {
-          "id": "report-beb10714d5a8",
-          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5",
+          "id": "report-d057cf6bb240",
+          "title": "Are the US and Israel shifting strategy in the war on Iran?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-22T11:21:02Z"
+          "reportedAt": "2026-12-23T10:09:29Z"
+        },
+        {
+          "id": "report-5258153a3f16",
+          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T11:09:31Z"
         },
         {
           "id": "report-179869d109c3",
@@ -3473,24 +3500,6 @@
           "reportedAt": "2026-12-20T12:34:01Z"
         },
         {
-          "id": "report-c76d04b7e1bf",
-          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-21T08:00:00Z"
-        },
-        {
-          "id": "report-5258153a3f16",
-          "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeTNwWkFpYnhubTJ2bEUxSVZxdVoyNjE4NGhiQy1LdFpRT3VHYm5wQk1VUXcxbUpCMFNSNnMwSEtvdDdrdkRFdE1RWDFOLU5LZVZaa0lxTTRNLW16dDJEYzZyVm1IY25CRllnMnFYRjZtMlg4ang1aG52LVpBNEt1OHk3Yy1IWWtmZXF3Vks2OEM1R05wSTJxNEhkYm9UNjhWRUxRVXloT1VKa0RnQ0hHYtIBtgFBVV95cUxOTnFaMXowOVk1YjFwTXVqU09QSFFqOEIzSUViNEdTOG9yYXk5Unk2OHhNZWZKTk13YzNXSldKdWNlNXJoVUNBSDdkM2J2dE1IX19NVXpkYWVtMW54Tkp0WWhUcGQ2MmxqcWc4V0Vpb3FyMFVzUXgzS2lOZ1gtWkZWcVhHaXJJajE3UnljOFNiRzBqR1RrakViXzJEQjFxMk5TdXZjRjR2ZmdGQ09BRW5jbVR2ZXV4UQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T00:18:38Z"
-        },
-        {
           "id": "report-8f0cf8e8f2da",
           "title": "Can the war in Sudan widen into a regional conflict?",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
@@ -3498,15 +3507,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-22T19:41:01Z"
-        },
-        {
-          "id": "report-4073c56ca380",
-          "title": "Why are US servicemen leaving the military?",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWXZ5OV9XNk1sTXlKZ1JEdVAxalo3TVB2bHZ1LTNhMTNUXzJCbzl0Q0lLTHhnTklESTBsM1hRdXBRWTdYRm9JelpyaVhYOFgtSzB2Q2pNbkkyYVRhUkthZGtsQXoyLVBYNGtTdVEwakx2NC13UFFjcDR1WEU3bUE1QWFvWHRyVmtLVmhNVjdrQVB0b0UwalQ3TkR30gGfAUFVX3lxTE5KbW9MNjNySTllWk9zRHA3OUJFcHo3X2RTRFJUUFVuVVk0U2ZNc1VUeVRsSTRPOEdBQk5CVkg1TUc3TlZxZFJVM2V0X2JySGxqWkJ2TF8tZlF2aDczbG1QaTVya0FfbER6bEJKd1JXTnNTQTk2V21zOUpTRmY1OUZ5aFJPWFBHN3dqODAtYlJTQlVwSUllUG5TQk53dzB0Yw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T01:17:19Z"
         },
         {
           "id": "report-fd831f3aeae6",
@@ -3518,22 +3518,22 @@
           "reportedAt": "2026-12-20T20:47:49Z"
         },
         {
+          "id": "report-c76d04b7e1bf",
+          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-21T08:00:00Z"
+        },
+        {
           "id": "report-bcbec8f4b555",
-          "title": "Alleged Serbian war criminal to be extradited",
+          "title": "Alleged Serbian war criminal from Bedford to be extradited",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-22T17:48:49Z"
-        },
-        {
-          "id": "report-4af216a485df",
-          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T17:41:48Z"
         },
         {
           "id": "report-2b7b8abef5a4",
@@ -3543,6 +3543,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-22T18:00:00Z"
+        },
+        {
+          "id": "report-4af216a485df",
+          "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-20T17:41:48Z"
         },
         {
           "id": "report-a901f6baeb87",
@@ -3561,6 +3570,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-22T10:57:34Z"
+        },
+        {
+          "id": "report-900c61081586",
+          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T12:41:00Z"
         },
         {
           "id": "report-40a48168b03c",
@@ -3590,6 +3608,15 @@
           "reportedAt": "2026-12-21T16:05:19Z"
         },
         {
+          "id": "report-21485aa73e8f",
+          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T12:49:00Z"
+        },
+        {
           "id": "report-8c83054b061b",
           "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
@@ -3606,33 +3633,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-21T14:02:10Z"
-        },
-        {
-          "id": "report-6b7e58856d58",
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNX0hHV1h4VzlTNDZ6Zzd1d2tTOU1WZFVXLXdPd2RSd1ZDZ3ZocU5YYzRualloWTlSTDI2OWwwSHcxTkNoZkFqYXNmTk5kSDFYUTVoR3RUakVkLUk?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T02:16:02Z"
-        },
-        {
-          "id": "report-bcf0c0747261",
-          "title": "Deadly Israeli attacks on Gaza surge as Eisenkot set to meet Trump in US",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd3ZMbnJYaVpLNVVtcVJLbjRKOFZDWERqZ252eG5kMzJJcDUxSGpqaWg5a1g4Zlh1dWs3T0NoZzZOSmdwRi1SN3l0aW1XbDI4eWdGYWsyd0JfY0tfa191VEJXaWs1LTBVazUzbEZSTGV5bTViSVEyR05TaWVVOFZNWWJQWmc0SGh1MFBaNzVBbVZhcTFvZEYwb1RoMDJqcDZFa0lNbGNVb3puNlpHTkxkYndKdTbSAboBQVVfeXFMUElYdU9pTF8ybG5VcjhIZFMzOFB1eGVRVWdKVFQ0bnNyaV85Yzd5OHdLZFZ5aExEM0k1b29telYyRm5BcW9KQ0c4VWJvcXpqYXZpWGlMeUxuMl9OUmprZzF2b2JnOFZVVGZiWWVJSmJ6Y3otQmc4WUZpamkza3owVEQ5X2VxS1hXN3IxYW1HZUF4MTIweGowbXNSUUpzY0lSc1lUV0JMX0lxeVdvQmdnRmdSWXRkTWxiSWhR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-22T13:05:04Z"
-        },
-        {
-          "id": "report-b5137420bf94",
-          "title": "Iran says it targeted Patriot missile defense system at Kuwaiti air base",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQamlYdkg1bmo2VFI3MlozcWhKZy10MWpRNDA0WVBIMU14NU1tcEMtZTVQdEhpcmxOekF1LVFjZm1YV1NEb2EzVkR5SS1VdG9vVi1YUlo3b2pFb0FXQkRRYlVXLUxwWllrMl9HN0tXcjgtMDktLXpnMjRSOHFIdmRMOG5ST3RqaVR3Q29IMlJJX1kya3JoQWdiWWlnZGlOZ3JNSnN5dVAwQV9GM19qVHFtdWkzMXNCTlZ4bXBqODVHa1dBZw?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-21T23:36:50Z"
         },
         {
           "id": "report-3cb668fae712",
