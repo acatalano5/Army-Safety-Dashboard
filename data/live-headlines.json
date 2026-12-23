@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T13:45:37.994Z",
+  "generatedAt": "2026-12-23T20:55:03.866Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-22T21:03:39.134Z",
+      "generatedAt": "2026-12-23T20:55:03.866Z",
       "cadence": "daily",
       "items": [
         {
@@ -19,6 +19,14 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
+        },
+        {
+          "title": "PLR 27-013 – Off-Duty PMV Pedestrian/Non-Motorist Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261214T080000Z",
+          "pinned": false
         },
         {
           "title": "PLR 27-012 – Automobile Mishap Claims One Soldier’s Life",
