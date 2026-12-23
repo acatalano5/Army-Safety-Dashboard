@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T20:55:03.866Z",
+  "generatedAt": "2026-12-23T22:56:06.010Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-23T13:45:37.994Z",
+      "generatedAt": "2026-12-23T22:56:06.010Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3229,9 +3229,17 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-23T13:45:37.994Z",
+      "generatedAt": "2026-12-23T22:56:06.010Z",
       "cadence": "every 6 hours",
       "items": [
+        {
+          "title": "Iran’s strategy for a wider war and building economic resilience",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T154828Z",
+          "pinned": false
+        },
         {
           "title": "War and poverty put pregnant women’s lives at risk in Yemen",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOWk1MUMyUEE3V3RYem9jTjVuWW5qX1RER0J6enQtZnc4M29oMHVpb01FaTlMYjZ0X0NSVE9pWktXbmYzUlFmLWpOai1ZRUYzandyS3ZLZXliRDczVVFrR1NvQ2l1b29pZ3pjTnNRNUdPb19lWThSMHpjQkR6a0hnaWRvS2dEU1J5dVU1XzFRSkZWUDRQaDJBZnY4MGpXNUt6bGVrZnIxTdIBrAFBVV95cUxOeDRZQ1EyNjctb05sV3dLSUNVbHJ6M1Z4Y3VtbXllNXpXbGlKYk83Yk9sRnUydnBZa3hGVXJ1WWtOcXN4SkdtREZ0ZnF4WUZ6YUNYcExYRDlYMkxKYnFtWU5Ya3M0M2Y5bVR3NUFHV1BVOEdOblp6SFlDNm5HNEZIaHNDM0dBeEVUSV9rT19WMmt4RjQ0YjFGUnlXWjNpOGVLeFpMLThjSWZUSUJI?oc=5",
@@ -3241,11 +3249,19 @@
           "pinned": false
         },
         {
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
+          "domain": "cfr.org",
+          "sourceTier": "Structured / analytic",
+          "seen": "20261223T161232Z",
+          "pinned": false
+        },
+        {
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261223T130138Z",
+          "seen": "20261223T184315Z",
           "pinned": false
         },
         {
@@ -3297,14 +3313,6 @@
           "pinned": false
         },
         {
-          "title": "Drone attack in Sudan kills at least 43 civilians, medical charity says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T123401Z",
-          "pinned": false
-        },
-        {
           "title": "Can the war in Sudan widen into a regional conflict?",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
           "domain": "aljazeera.com",
@@ -3313,27 +3321,11 @@
           "pinned": false
         },
         {
-          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDVRSzFodGs1MTcwcWdsSU52S29LUEM2Mk1TZ0swLVlFMERPejktUHZsQWVSOGxoVGUzTng0M1JQRENJV05kX3ZrSTVmOHdzbE53N1hJTWd5blZLdDRZVzk0OUtESGNjeDVLTDVxbk85ekdKX250RHZNYjVLOWs3S1pFaVJRWU9jMmw3a0w3TDl6WnUzVlZESVA1TTEyNklZUHZpREtZRzdzaTdSbnUxZEtMNlI0X0xKN01hWtIBwgFBVV95cUxOQ1pkbDBET3ZZNzZSZ2VOckluel8wMFhkZ0lYY0FpR2t5YzFzdDNJTHNQUTRRLXoxUnBVZkJJUElJaHhlZmlIeU14QWRpaUR6LU5SWVRZS2Q5WnZLMWhKYUlmUzVYemMwYlFEaVFmeGttVXRPMmh2NFhyNXBvb2Y0NFBUTXBSWGM4VjhiTzR6VkRrOGtJOUZRNWxFMHYyTXJ0Nmdpbm8yQ2FRWTJNNzZjYzRmRlozTGFvSGk3MlBGWnJ6dw?oc=5",
+          "title": "Drone attack in Sudan kills at least 43 civilians, medical charity says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261220T204749Z",
-          "pinned": false
-        },
-        {
-          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "seen": "20261221T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Alleged Serbian war criminal from Bedford to be extradited",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261222T174849Z",
+          "seen": "20261220T123401Z",
           "pinned": false
         },
         {
@@ -3345,11 +3337,59 @@
           "pinned": false
         },
         {
+          "title": "Alleged Serbian war criminal to be extradited",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261222T174849Z",
+          "pinned": false
+        },
+        {
+          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T124900Z",
+          "pinned": false
+        },
+        {
+          "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T221553Z",
+          "pinned": false
+        },
+        {
           "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261220T174148Z",
+          "pinned": false
+        },
+        {
+          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T215100Z",
+          "pinned": false
+        },
+        {
+          "title": "PHOTO ESSAY: Fentanyl crisis spills onto the sidewalks in Albuquerque’s ‘War Zone’",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW1VaWVER1RTT0h0QVJ0amxTUHBLRnd5M3o3YVNfZjlONmZTZnRVQ2hkWVZSNXI1bVB4MFBxMzlKcmJGS2h6UkJPejU0NThMM2h4RENBdVBDTnk1OTRBVjZTWE5BRjJQUm0zT09RODR6eDlXck1aVXNnUUhGOHcxQ08xZ0pNc1FPRXA4aUN2Wm1JV0FWYXU5RA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T110700Z",
+          "pinned": false
+        },
+        {
+          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "seen": "20261221T080000Z",
           "pinned": false
         },
         {
@@ -3369,14 +3409,6 @@
           "pinned": false
         },
         {
-          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T124100Z",
-          "pinned": false
-        },
-        {
           "title": "Two more ships attacked in Hormuz as Iran remains defiant",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
           "domain": "aljazeera.com",
@@ -3391,41 +3423,18 @@
           "sourceTier": "Independent reporting",
           "seen": "20261222T200403Z",
           "pinned": false
-        },
-        {
-          "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUJGLUpkSS10TDdwTExHTjg3TGZLRTd4c0k5ZTVWNHZKSDVXeVkzYnFNYlRWWXd6VHZ2T0RSQk43bmRQTk5ybURsMXpjQ2RCU1pBam1ENlZWV1MxRkR2Q2NBdklqTGI5TUZ6bTgzS0dnSmdBSGNtTG9GV2VpQVR2S2ZTQU1ualh3TjI1RXZ0b0Jrd0JsWnY2d0dXTEZEemFyaWlvUnRldmU3aGpV0gGyAUFVX3lxTE5uTFVGOU8xU1hrUmd4T0R2Q01TMlNGUmNlLUNuaUZaN3FmYnpIV1ZNcTZtbkVNVWo0NlZPNHJjOGl2cms1elp4cF9EcWdWY0Q5Q1luUDFqMWhXQzlQaWUydndMNEp5Mmd2X3VGazVOZzVRV002RjZsOHRRRW9ybmZMcUdTaDVkU3ZYdGF2R2IzNl9Md2h4ejNqWmZjRTdtS0JOcDBhVnRHbWZLU2xGUXR5WEE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261221T160519Z",
-          "pinned": false
-        },
-        {
-          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T124900Z",
-          "pinned": false
-        },
-        {
-          "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261220T060000Z",
-          "pinned": false
-        },
-        {
-          "title": "Strait of Hormuz ship attacks reach new weekly record",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261221T140210Z",
-          "pinned": false
         }
       ],
       "reports": [
+        {
+          "id": "report-7a1159bdf8db",
+          "title": "Iran’s strategy for a wider war and building economic resilience",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZmxJQS1maHlUYTRJcGxoaGhQN0tjM0NibGp3cGRCeHVTRXZUaG5CRUU2MUp3YTAyQzRjbmtSNy1meWNZRUstdkZCejFwTHNzeDBCZ2FmTVc4SkVyQ1pDTFlfdy11RHZYYWhqbjREOEZ5bThLQ0VWdVE2QUhzeUhXLVBmQ2lVUEdnUUdLVFRmQkJIbzU1OWFEN1pyNXZrYmM0NVBNTGgza1VRcE9vN3fSAbMBQVVfeXFMTm0ydmp0Y0x6LXluV0xkdFZJNjczMnlwSUNiOWt4a2JfRnU4c1hPSy1IUHZFV0ZuWWJac0pjclBDRkdCenBaTWdPSlpjOHRyZTA0R2lya1JVUkJ3WUZzSTBTbkNEZTg4MmdZTGhrUlByc0lEZVFfYjQ0dnFGanpZRUllYS12d2ZKTkRHeUdMVDZ0Z0Z4UEVyMzBuTm5lcEdsaVBSMlU0WWhjWVZtN3c0LXFUdVk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T15:48:28Z"
+        },
         {
           "id": "report-7c2b0be82a88",
           "title": "War and poverty put pregnant women’s lives at risk in Yemen",
@@ -3436,13 +3445,22 @@
           "reportedAt": "2026-12-20T10:15:19Z"
         },
         {
+          "id": "report-bd49aa388c7c",
+          "title": "How the War in Ukraine Changed in 2026, in Seven Charts",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUmFEY3A0VGIzQnJydkViREppN1puMGoyVHpwOVRFdm5hc3FqSmhoQURTLThJNUhteGFrQzBOc3NFMk0tZ0pjYXhxOVBCcnJCRlFXSkNJdGJpa01fZ2EzQnNPUWRKY0hsNnBXeW5pR2FOcFJlWm5WSW1mN05obGxHU0w4S2Nka0ZfM2xV?oc=5",
+          "domain": "cfr.org",
+          "sourceTier": "Structured / analytic",
+          "confidenceLabel": "ANALYTIC REPORT",
+          "reportedAt": "2026-12-23T16:12:32Z"
+        },
+        {
           "id": "report-278a44c8d5ce",
-          "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03QklpT2dhR2JGa3JHLUdjSEQxaFkzNVFJeHZCRE1QejUtUDhkSnZGejFDRFNSeGtNaDRVTTFkZFFweFQ1S2tHNW1XMU0xMEdleWdqVzBXZkNHSXM?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T13:01:38Z"
+          "reportedAt": "2026-12-23T18:43:15Z"
         },
         {
           "id": "report-541d18687fb0",
@@ -3499,15 +3517,6 @@
           "reportedAt": "2026-12-23T11:09:31Z"
         },
         {
-          "id": "report-179869d109c3",
-          "title": "Drone attack in Sudan kills at least 43 civilians, medical charity says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T12:34:01Z"
-        },
-        {
           "id": "report-8f0cf8e8f2da",
           "title": "Can the war in Sudan widen into a regional conflict?",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
@@ -3517,31 +3526,13 @@
           "reportedAt": "2026-12-22T19:41:01Z"
         },
         {
-          "id": "report-fd831f3aeae6",
-          "title": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDVRSzFodGs1MTcwcWdsSU52S29LUEM2Mk1TZ0swLVlFMERPejktUHZsQWVSOGxoVGUzTng0M1JQRENJV05kX3ZrSTVmOHdzbE53N1hJTWd5blZLdDRZVzk0OUtESGNjeDVLTDVxbk85ekdKX250RHZNYjVLOWs3S1pFaVJRWU9jMmw3a0w3TDl6WnUzVlZESVA1TTEyNklZUHZpREtZRzdzaTdSbnUxZEtMNlI0X0xKN01hWtIBwgFBVV95cUxOQ1pkbDBET3ZZNzZSZ2VOckluel8wMFhkZ0lYY0FpR2t5YzFzdDNJTHNQUTRRLXoxUnBVZkJJUElJaHhlZmlIeU14QWRpaUR6LU5SWVRZS2Q5WnZLMWhKYUlmUzVYemMwYlFEaVFmeGttVXRPMmh2NFhyNXBvb2Y0NFBUTXBSWGM4VjhiTzR6VkRrOGtJOUZRNWxFMHYyTXJ0Nmdpbm8yQ2FRWTJNNzZjYzRmRlozTGFvSGk3MlBGWnJ6dw?oc=5",
+          "id": "report-179869d109c3",
+          "title": "Drone attack in Sudan kills at least 43 civilians, medical charity says",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaTRnaDAwbUtsVUJHblRSdV9GQzZkY21tV2R6RnNtTkdTQXU0NlBBMDV5SzFJTk5pVXpTTUlCWUluSDU1aVdnaTMtOTIwWk5fX00yVGViRm04cXpDQ2tYaFRwLU9nWTY3alB4RzR5VFpBWDhvanJwZTZaYXlxLV9EN2gxZWFjN09velhBY1U4S1ZtVURDdGxSblBiOVJ6NHJVblHSAacBQVVfeXFMTlUwYVBpTWxPT2RyOGowN1oyalpCQVFVT3RfVG1tUFVyYVVpVjFISDlrVWZqZmVUbndxd3JKLTE5M0x0XzBzTU1TYUdTb0hfNElwb3JRRmk3bGFqaVA1Wndia1dxN3o2RFBhZFNfR3c1LWxXVGNVQ1dESERzMk5EQjBYYVJ3a2FiX2JLS3A5Mk92M1p1UGp3anBNNTBESE0tRmstNk55Ujg?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T20:47:49Z"
-        },
-        {
-          "id": "report-c76d04b7e1bf",
-          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
-          "domain": "al-monitor.com",
-          "sourceTier": "Regional reporting",
-          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-21T08:00:00Z"
-        },
-        {
-          "id": "report-bcbec8f4b555",
-          "title": "Alleged Serbian war criminal from Bedford to be extradited",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-22T17:48:49Z"
+          "reportedAt": "2026-12-20T12:34:01Z"
         },
         {
           "id": "report-2b7b8abef5a4",
@@ -3553,6 +3544,33 @@
           "reportedAt": "2026-12-22T18:00:00Z"
         },
         {
+          "id": "report-bcbec8f4b555",
+          "title": "Alleged Serbian war criminal to be extradited",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZnFWb3F4c1dLNktVRkdkNVJFNW1ieWFMVno1TVBDVHhDVm1jYVVvekQzajVjVzJGbXpJMS1KbEZEQ3M2UnJ6TkVXejk1X0Jldm85djRSeEt2M1E?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-22T17:48:49Z"
+        },
+        {
+          "id": "report-21485aa73e8f",
+          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T12:49:00Z"
+        },
+        {
+          "id": "report-a626d96dd07d",
+          "title": "Russian strikes kill at least 20 across Ukraine before Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDF5Um1lWmFIYVlpTFVIUVNZbk4tenduX2VFWnRxa1U1RklDcnZzeXF2aXFjbklaa1hyMmVfOE9tcGwyLVJyUU9ITkduSDN2R2xhajk3MGwtM0EwVXJZTEtnT3pLRm9pMzRveVZkckx6ZzFKU0JZQXpWUmV5N3B6eDBPVFpwWUx6bGN2ZkIwMU9INWl2Y2llMEFUN2EyVmVuYWp6MllDRFdxa0ROdHdTUDdjQnfSAboBQVVfeXFMTVB4cDlTX1JFeWV2S0U1VG16VDVyTTg4d25CSkdKdnEwZzJUX2RiTllFQ3RfS3NGTTRvbzZzQVlyRGpWMVdWcnhBUWNGQ1RqMENrVl9YLTg2MzF3MXNHNk9sdDY4cmVzSjJvSzN0Z1VmT0ZleEhQOEFqa0VxQVhPZGRIZV9yRHBxTTM4d3VmbXByczNQNFVLMmF1d0RXd3E1MEFOUEVVVVBWR3V4WkJWQzlQUTR1ZU9kVkV3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T22:15:53Z"
+        },
+        {
           "id": "report-4af216a485df",
           "title": "WHO chief calls for ceasefire during visit to Ebola-hit eastern DRC",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORVNKWG1MazY4bldXZDNwSEVZMlFZb1o2bFZxQTBuZnJzdmxlUjNYOWZ5VG5xclJIWDFYR25sYkxfTHdKcG1aMjl0eS1FdW1JNUl4WVFqTXZENWZ3cFE4dkRNQXpTaUx3UlQtMi1kU0NhaTg2bFVITmpleGVtLUUwNUl2c0ZMd1ZMQWpvNy15aUgyNzB1aFpLd1ZmTl83a2dRUWl6aVl2Z0hCeUJ4SzVRWE5Xc3NWXy1WMWZr0gHAAUFVX3lxTE9CY2tTbl9FSjZzRmlmamotcjJZU3ZLOWlqN05DQk1QLWl1WTg0eXQ1S1h1WngwdWY4Yi12RC0xbThTWmplbHdsRFJCSlpUOW81Y0otbElWY3VwYzgtRWVSYXlKMHh2VXdhVlpjTVhHRENOSUx3cjhSVG9PVGp5SDNRb3FNbVJrbUk4WWdhMnFaUWhqWmhGVi1GcWtTejFKWUwzNTk4V0FqRGVYRk93VUpaUlpRUUdnUXFnQzRMSjlyUA?oc=5",
@@ -3560,6 +3578,33 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-20T17:41:48Z"
+        },
+        {
+          "id": "report-900c61081586",
+          "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T21:51:00Z"
+        },
+        {
+          "id": "report-ea3bbb543522",
+          "title": "PHOTO ESSAY: Fentanyl crisis spills onto the sidewalks in Albuquerque’s ‘War Zone’",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTW1VaWVER1RTT0h0QVJ0amxTUHBLRnd5M3o3YVNfZjlONmZTZnRVQ2hkWVZSNXI1bVB4MFBxMzlKcmJGS2h6UkJPejU0NThMM2h4RENBdVBDTnk1OTRBVjZTWE5BRjJQUm0zT09RODR6eDlXck1aVXNnUUhGOHcxQ08xZ0pNc1FPRXA4aUN2Wm1JV0FWYXU5RA?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T11:07:00Z"
+        },
+        {
+          "id": "report-c76d04b7e1bf",
+          "title": "Exclusive-US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Al-Monitor",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTUs3Rm1DMEFBTzlJTTZNRVlHQl8tZTNSelNEa183amhESmh3SVlna1llV2dTSzF2VklzNlNzY2ZLR2RvNnRNQ1d1YkZNUXg5SXFLZTA5VTFLSFhPYmwxeDVWcXpSMHpvcDk4RGxHanZ5eTVBZGt0TGZtenp1OEtDemVGakQzUUJGQ0UxWlZ4aXdOV0k1anZBVXZMWmlGbWtWWWtzeE9xUEw2b1JWS2lFXzRHTzZCZDRmVEpOYV85UFY?oc=5",
+          "domain": "al-monitor.com",
+          "sourceTier": "Regional reporting",
+          "confidenceLabel": "REGIONAL REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-21T08:00:00Z"
         },
         {
           "id": "report-a901f6baeb87",
@@ -3580,15 +3625,6 @@
           "reportedAt": "2026-12-22T10:57:34Z"
         },
         {
-          "id": "report-900c61081586",
-          "title": "Russian missile barrages kill civilians in Ukrainian cities on eve of Christmas ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T12:41:00Z"
-        },
-        {
           "id": "report-40a48168b03c",
           "title": "Two more ships attacked in Hormuz as Iran remains defiant",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
@@ -3605,42 +3641,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-22T20:04:03Z"
-        },
-        {
-          "id": "report-8ab272e40f0d",
-          "title": "Sudan drone attack kills more than 40 civilians, says MSF",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUUJGLUpkSS10TDdwTExHTjg3TGZLRTd4c0k5ZTVWNHZKSDVXeVkzYnFNYlRWWXd6VHZ2T0RSQk43bmRQTk5ybURsMXpjQ2RCU1pBam1ENlZWV1MxRkR2Q2NBdklqTGI5TUZ6bTgzS0dnSmdBSGNtTG9GV2VpQVR2S2ZTQU1ualh3TjI1RXZ0b0Jrd0JsWnY2d0dXTEZEemFyaWlvUnRldmU3aGpV0gGyAUFVX3lxTE5uTFVGOU8xU1hrUmd4T0R2Q01TMlNGUmNlLUNuaUZaN3FmYnpIV1ZNcTZtbkVNVWo0NlZPNHJjOGl2cms1elp4cF9EcWdWY0Q5Q1luUDFqMWhXQzlQaWUydndMNEp5Mmd2X3VGazVOZzVRV002RjZsOHRRRW9ybmZMcUdTaDVkU3ZYdGF2R2IzNl9Md2h4ejNqWmZjRTdtS0JOcDBhVnRHbWZLU2xGUXR5WEE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-21T16:05:19Z"
-        },
-        {
-          "id": "report-21485aa73e8f",
-          "title": "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSERBY2xSbmNXRVJncklqVFVtRXl2M0dEUzNSVkpFUFFYa2YwSHAwMkllSTk1d0kyVmo3dGtMNkJJLTFPVWl3RE5LMVdDY2JxQkd5YWZqWTAwQ1NPMHRsUEp5SFhycU5qSnFjeThTSXZfNE5aNGFtVy1ETjUwVnN5RmYwZjNpOXRrVktWcXpybFg4R2FkMU9ER2tQeGJiei1PLW5yYUI0WUE0ZF81WXpEODRrOA?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T12:49:00Z"
-        },
-        {
-          "id": "report-8c83054b061b",
-          "title": "Neither at war nor at peace, NATO weighs security needs on its eastern flank as new challenges loom",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS2xvaGdfdEhwQWZvN3pxSjk5eS1EZjZrYUczZEVoWnZhLXVSanV3QTNJUnN1VzZTVG9PNk4tTXRhVjVqOWxENkdoZkl0VEg2bW1nTWNPZWZvaDF5MVFMSERuZlVKTHJLc2tBZWpHaGVjMkc5N1ZwSEpxdHhubmg4RlFEakc1MTdNR19SMjJ6T0llcEtyd0U0ejlyWEtVQWxUZWl6dmpMRm5ldzRKUkhxeWNGUQ?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-20T06:00:00Z"
-        },
-        {
-          "id": "report-fe65ff4b8503",
-          "title": "Strait of Hormuz ship attacks reach new weekly record",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tb0VKSkxjc3JidW44SFR2NzV0Nkw5QlVieVl3Z3VuR2paOGY3TXNzdm1zRjVqa3BUZHZkYy1RQU40WDg3T001NmpQWVRIYmJFTi1xdUxjMzlKYzg?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-21T14:02:10Z"
         },
         {
           "id": "report-3cb668fae712",
