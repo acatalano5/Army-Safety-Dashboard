@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:53:03.304Z",
+  "generatedAt": "2026-12-24T22:51:58.450Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-24T13:48:45.923Z",
+      "generatedAt": "2026-12-24T22:51:58.450Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3273,7 +3273,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-24T13:48:45.923Z",
+      "generatedAt": "2026-12-24T22:51:58.450Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3282,6 +3282,22 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261223T154828Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261224T104742Z",
+          "pinned": false
+        },
+        {
+          "title": "Yemen’s children take on the burden of feeding families as war rages",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkdoeThqbEpWZHlDcWVwa0VOZGlpOTdqSjdQcFZVU2l3ZTZFTkxualFpU3BBSWVKRnY1c1N6WlBWdS1CcDFmWEJ0dXlQVExUb3FkVUpIMlpBNVZWbFcyTm9paVVSMkh2azF4YlNQZEtyUmpDQU1OWG1pbVI1XzBqV0ZRb29GX01tR1Uwam1Ba3RmUnFyS2FzdzRFTDRTRVVEUTY2RjJ0bmtPbGQ1dXfSAbMBQVVfeXFMUFd5V3pCNEFqczR6WGpXVDVXVkVaaEVsRC12MHUzS25ZLWgwTHdWOWJIRFNpYTl2UEdKa0RjeWRFYmR3d3ZqcnBta01uTXBXM2Z5LUVyY2VCck1SQzdtbFN4bzdtU2JVQnJjTWo2aDc5TWlRX19fZXhyTWYwUnJhYnZnSUtzTExLeXoxX2Y1U3lBaHJWZy1ITmYwcGVYWkJZVjZXMlJ2b2hzODF2QWZzTGhlZkk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261224T174100Z",
           "pinned": false
         },
         {
@@ -3301,22 +3317,6 @@
           "pinned": false
         },
         {
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261224T104115Z",
-          "pinned": false
-        },
-        {
-          "title": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd2tXVXFJTWdZdjR3QmlNNEJWQnZfTmNHbC1iM0VxaW4xMmhZVm51STV3RGxxTThRR292WVNDQnZIMGR3UHdLX01zOUlhZnVVd2NxYmVlZEpvbzNSa0RuZXItWDhoNHdoY3RXS2dMcktFbUtybFhsT1Z0eWNYS2tnaFVMckdvaGdLZ2FzYncxX0dxMVVEVjFvV05lZ1hOaFY3ODBCUTVxM25fbFNua013S196MWI2X3h2SFNoZFA1V3ZtZG1JYTRCUE5PcXJINS1CdkE?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261222T083702Z",
-          "pinned": false
-        },
-        {
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
           "domain": "bbc.com",
@@ -3333,11 +3333,19 @@
           "pinned": false
         },
         {
-          "title": "Macron says ‘return to war’ with Iran is not solution ahead of Trump-Eisenkot meeting",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTE3N2pnSHIyRmtEejlSUFhZallmZ3lGSnlVVzZldE80VlF1LU5HRk0wOGdBM1MtbkdwdGpNNWx6b3ZxeWtTcWZuRk93YVdndzY2VmlQczFIR0NkTVZnNXU5ZXNUc05pbDB0QXhJakk0MmZFLVNoMHBhV05Mck4yT1BVSW5IUExVdE9kWHhYS094U21KQUI2cW00MmZ2M2FFOURoaW5rUW0yM09LcXl0akE1R1lwQlM2Qk5qRzhLd0c?oc=5",
+          "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261224T180422Z",
+          "pinned": false
+        },
+        {
+          "title": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd2tXVXFJTWdZdjR3QmlNNEJWQnZfTmNHbC1iM0VxaW4xMmhZVm51STV3RGxxTThRR292WVNDQnZIMGR3UHdLX01zOUlhZnVVd2NxYmVlZEpvbzNSa0RuZXItWDhoNHdoY3RXS2dMcktFbUtybFhsT1Z0eWNYS2tnaFVMckdvaGdLZ2FzYncxX0dxMVVEVjFvV05lZ1hOaFY3ODBCUTVxM25fbFNua013S196MWI2X3h2SFNoZFA1V3ZtZG1JYTRCUE5PcXJINS1CdkE?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
-          "seen": "20261222T121015Z",
+          "seen": "20261222T083702Z",
           "pinned": false
         },
         {
@@ -3365,6 +3373,14 @@
           "pinned": false
         },
         {
+          "title": "Macron says ‘return to war’ with Iran is not solution ahead of Trump-Eisenkot meeting",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTE3N2pnSHIyRmtEejlSUFhZallmZ3lGSnlVVzZldE80VlF1LU5HRk0wOGdBM1MtbkdwdGpNNWx6b3ZxeWtTcWZuRk93YVdndzY2VmlQczFIR0NkTVZnNXU5ZXNUc05pbDB0QXhJakk0MmZFLVNoMHBhV05Mck4yT1BVSW5IUExVdE9kWHhYS094U21KQUI2cW00MmZ2M2FFOURoaW5rUW0yM09LcXl0akE1R1lwQlM2Qk5qRzhLd0c?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261222T121015Z",
+          "pinned": false
+        },
+        {
           "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5",
           "domain": "aljazeera.com",
@@ -3373,11 +3389,35 @@
           "pinned": false
         },
         {
+          "title": "Are the US and Israel shifting strategy in the war on Iran?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T100929Z",
+          "pinned": false
+        },
+        {
           "title": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261224T022701Z",
+          "pinned": false
+        },
+        {
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WlJKRDQzSzZMbWF3ZVd5SGFWSlpNUDJpTlcwX3NNb2g0aC1xR0hQcnFlODRjQUtBbjc2STZiTW9xNkdhU0U1R1ZKRjN4c2xIaVdwZi1IVFk?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T140812Z",
+          "pinned": false
+        },
+        {
+          "title": "Can the war in Sudan widen into a regional conflict?",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261222T194101Z",
           "pinned": false
         },
         {
@@ -3397,19 +3437,11 @@
           "pinned": false
         },
         {
-          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WlJKRDQzSzZMbWF3ZVd5SGFWSlpNUDJpTlcwX3NNb2g0aC1xR0hQcnFlODRjQUtBbjc2STZiTW9xNkdhU0U1R1ZKRjN4c2xIaVdwZi1IVFk?oc=5",
-          "domain": "bbc.com",
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUk1OHNuMURlX1luYUZ3Y3dQOG80akhFYlVIQnNXS2Q4YThHaFk3STNhb05SV0U3Tk9oUGU0dzNBeGZ5aldSaU1CeWYwZk43UXZRVzA3dFZ2ZktzNzF2SjM2VW1HSkJ4SDJVQk9FLUJjTHRlOWNCdmJaYVVzLVY3U3ZQdjNvaHI2WnpKSWF0QmNDbWVaekt6U045TjhBb0N6bFFMVjh1NnEzamZRZGs0X0toRWJlakNB0gG-AUFVX3lxTE5XdEV2OTRUVlR2R1VKSEJmaDNMdUppcVFTeEwwLVNmSkhIYTNYMkw1WWVEb0Y1QmR4Z2RkdTdHZW15bFhwY3hKaUUzNldrMmlpZTNtdUREdHgtSk9KVEs4LVVaNG1MTG0tRWl1ODl0Y05lYnotZDF4QXB3Wlc1ckctWU1wQXd2NjNBT2p6V0ZzMGNBSk0xbTZQMnRCZTR2SnVRY0pmSXFxX3RoWUo4dFJSOXVmQWxRR2dNbG8xYlE?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261223T140812Z",
-          "pinned": false
-        },
-        {
-          "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261222T180000Z",
+          "seen": "20261223T205748Z",
           "pinned": false
         },
         {
@@ -3421,51 +3453,19 @@
           "pinned": false
         },
         {
+          "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261222T180000Z",
+          "pinned": false
+        },
+        {
           "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261223T215100Z",
-          "pinned": false
-        },
-        {
-          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU1raUN1UkdpN1Z3ZGZZNTdaTG83NWtTRE1mSFVQMW1nNlhjWjhlTVJoSUdZU21ZeWI1Z21ZM1VubkpCc0Vqd1ZfTnRYVDdYZ3hVLVlFUjBDR1p4Q1IzUWNpdlFRVU14OXNZVDE1MEJZYXluemExMVpfeng0MFdWUkFyVW1kaGFBakM3SWY5ald1SF9OdHF3U212aTgzNkE2eWxXajZDNWp3ZDdfREFtONIBtgFBVV95cUxNR2xSUldWT0pLdlRaX1ZHXzZKOWFNZkJwR2k4cjVDN0lRSHdISFJ6c3dxYW1BMHNOZUQ3Vlc2c3hPQXQtOHh4ODRCcjZ1X2NNcnFUYnE2ckFiMkl3ZHpzQ2lyNmtvM1kyMmVyVGNpWVZkMDhsa0daQXNKamRwUEZmcWYxSGZvOGFjaUUtM2NKd0l6SFNQRVNJZHpVTW9rVlBnUVQ2Q2ZhWlV6cE9lUldPMlJ4V0Nndw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261222T105734Z",
-          "pinned": false
-        },
-        {
-          "title": "Global News Podcast | Ukraine-Russia Christmas ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TS1F5bHBmMHUxYnN3bDNhMGtjbDJ0RzhMLXNjSEI5R0NoU3I2eHozcnBYZ2k4cjAzc0ZhajdHeVd3X2xrazVxWS1xRExPT1pY?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261224T060421Z",
-          "pinned": false
-        },
-        {
-          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261221T084912Z",
-          "pinned": false
-        },
-        {
-          "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbV95S2ZZWlZwVmxQSEIwT2J2Q0JkTnJJTWxSa2NHRlQ4UnRsU2hJSDhxdnZPUzRsTnRxZnZOdHVZdGc2SnNmeVl0bnZ5YWNxSklBbjM2N29uR1U4bXVZYU5YRzBsTnZ0MjEyb2ctNFNqazc5SWNtWTdVTF9iWGlwVDkwYkpGQ1FIbVFBclJyZFlyMDk3cFl1WlJJSDhWZw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T161600Z",
-          "pinned": false
-        },
-        {
-          "title": "The World Tonight | Two-day Ukraine and Russia ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WaGQ1TWszd2RsMV9zNzBfMnBhaTJzXzdWVnJpdDIyZGpISV9hdmRSVnIwM1NzeXNBTmVTeHIyMThmakUtVXJVNmVpNURzbXN3?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261224T010053Z",
           "pinned": false
         }
       ],
@@ -3478,6 +3478,24 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-23T15:48:28Z"
+        },
+        {
+          "id": "report-2be730ceba28",
+          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-24T10:47:42Z"
+        },
+        {
+          "id": "report-eff46b03c0e7",
+          "title": "Yemen’s children take on the burden of feeding families as war rages",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUkdoeThqbEpWZHlDcWVwa0VOZGlpOTdqSjdQcFZVU2l3ZTZFTkxualFpU3BBSWVKRnY1c1N6WlBWdS1CcDFmWEJ0dXlQVExUb3FkVUpIMlpBNVZWbFcyTm9paVVSMkh2azF4YlNQZEtyUmpDQU1OWG1pbVI1XzBqV0ZRb29GX01tR1Uwam1Ba3RmUnFyS2FzdzRFTDRTRVVEUTY2RjJ0bmtPbGQ1dXfSAbMBQVVfeXFMUFd5V3pCNEFqczR6WGpXVDVXVkVaaEVsRC12MHUzS25ZLWgwTHdWOWJIRFNpYTl2UEdKa0RjeWRFYmR3d3ZqcnBta01uTXBXM2Z5LUVyY2VCck1SQzdtbFN4bzdtU2JVQnJjTWo2aDc5TWlRX19fZXhyTWYwUnJhYnZnSUtzTExLeXoxX2Y1U3lBaHJWZy1ITmYwcGVYWkJZVjZXMlJ2b2hzODF2QWZzTGhlZkk?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-24T17:41:00Z"
         },
         {
           "id": "report-bd49aa388c7c",
@@ -3498,24 +3516,6 @@
           "reportedAt": "2026-12-23T18:43:15Z"
         },
         {
-          "id": "report-2be730ceba28",
-          "title": "Russia-Ukraine ceasefire begins. History suggests these deals rarely hold",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOb2dIXzI0b2dYMVFoZktyaDlPRHlsZWNDQkY2X1NSMjhMRVVjU21VenpxN1h6VEx0akhRdXdKYUFWUzhBT09QeVo3TXJBSDcyN3FydUg1ZkFZQWxjZm5FTWZlUVBTdlNFbXBBa0tGb0Yza1BibDhtVWJGTVM1R3MtemdkX0VZbWsxS19IVnJXX2ZYbmNtQVZhSGZVYWhNWXBma3lfQUJOQVVlb1FrZ3kteGpiQWzSAboBQVVfeXFMT25Ld2pJd1hVZXRrWXBjNHBQRlQ1eFNFSmI0OGx6UHpaZ3JlaWFsb29yM3BDQlpkWElfNVlHXzFpYk1hTmVrMWpQYk5zTnRTeVdNUHRlcHF0NHp1QWFkVmpLcjJNOFFCM1VFb3Z1VlllaUxzZGgwcnZNd3czQWxsS3ZHdE92MHd0SWd1YkVHZUo1cGI2ZUVEWnBFMTllOHFTcG1KYUE3SERNZnpSYXFNNjJ4MXp6QWNTM1J3?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-24T10:41:15Z"
-        },
-        {
-          "id": "report-c847d737fde8",
-          "title": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd2tXVXFJTWdZdjR3QmlNNEJWQnZfTmNHbC1iM0VxaW4xMmhZVm51STV3RGxxTThRR292WVNDQnZIMGR3UHdLX01zOUlhZnVVd2NxYmVlZEpvbzNSa0RuZXItWDhoNHdoY3RXS2dMcktFbUtybFhsT1Z0eWNYS2tnaFVMckdvaGdLZ2FzYncxX0dxMVVEVjFvV05lZ1hOaFY3ODBCUTVxM25fbFNua013S196MWI2X3h2SFNoZFA1V3ZtZG1JYTRCUE5PcXJINS1CdkE?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-22T08:37:02Z"
-        },
-        {
           "id": "report-07f80d30951a",
           "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ld2NtWTdFekRWQV9ZMVhmVk16ZGstQkxBWlJlYlN0dkRZc1FVVUtEWWZrM3NsMWUxYVQ4SnJENkZiNkNjd2QzSnFwOTB5NUFjRkV3WXd4WWZoQ28?oc=5",
@@ -3534,13 +3534,22 @@
           "reportedAt": "2026-12-22T21:32:03Z"
         },
         {
-          "id": "report-88393117450e",
-          "title": "Macron says ‘return to war’ with Iran is not solution ahead of Trump-Eisenkot meeting",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTE3N2pnSHIyRmtEejlSUFhZallmZ3lGSnlVVzZldE80VlF1LU5HRk0wOGdBM1MtbkdwdGpNNWx6b3ZxeWtTcWZuRk93YVdndzY2VmlQczFIR0NkTVZnNXU5ZXNUc05pbDB0QXhJakk0MmZFLVNoMHBhV05Mck4yT1BVSW5IUExVdE9kWHhYS094U21KQUI2cW00MmZ2M2FFOURoaW5rUW0yM09LcXl0akE1R1lwQlM2Qk5qRzhLd0c?oc=5",
+          "id": "report-9bf6476e9581",
+          "title": "Ukraine and Russia accuse each other of violating Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVkxWOG53Zzg0VmY1WTRTcUxYZjB2OFp0UHk5WjMwN1RVQXdpd3FPTjJmZHFpX3VUS21lNWZ2QmFBMzhiejJhNVVYYmozejN3U0RJVk9HQ1FGMll1aTQxYzd1X2hHdlowWU5rYk1Xck5mWmpreUNHbEhkcV9IejRob1d2eFUycUN1Tmt5NjBmdXUxNmN4aEJVOE9EdHhrUVVaUktGNHJCMGZuZU1aUm1PZ3Vn0gG3AUFVX3lxTE14VUMwdDRteVhIUmdtWUtwQmhqaHZqb2VuRjhsd2dkZEp6enFsOTVYOWF5cmFkRFNTSlhrUUFxNHl2czkxNk9pek50LVR5M1ByTUFoLTNsVzg5SWc0T3h4MjE4cDZNVHJwejdTMnhZWktYQ3FkWmQzWTFULVFzWmZiX1VHRGQ2VGpvY2xCcnN5cHNmQTFaVklEckRkMVNFSlFYNV96TDBoZWdSMXZfcExXQ09keURBbw?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-24T18:04:22Z"
+        },
+        {
+          "id": "report-c847d737fde8",
+          "title": "Kuwait warns continued Iranian attacks threaten regional security, violate international law",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd2tXVXFJTWdZdjR3QmlNNEJWQnZfTmNHbC1iM0VxaW4xMmhZVm51STV3RGxxTThRR292WVNDQnZIMGR3UHdLX01zOUlhZnVVd2NxYmVlZEpvbzNSa0RuZXItWDhoNHdoY3RXS2dMcktFbUtybFhsT1Z0eWNYS2tnaFVMckdvaGdLZ2FzYncxX0dxMVVEVjFvV05lZ1hOaFY3ODBCUTVxM25fbFNua013S196MWI2X3h2SFNoZFA1V3ZtZG1JYTRCUE5PcXJINS1CdkE?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-22T12:10:15Z"
+          "reportedAt": "2026-12-22T08:37:02Z"
         },
         {
           "id": "report-212ecfde5c60",
@@ -3570,6 +3579,15 @@
           "reportedAt": "2026-12-24T10:49:16Z"
         },
         {
+          "id": "report-88393117450e",
+          "title": "Macron says ‘return to war’ with Iran is not solution ahead of Trump-Eisenkot meeting",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTE3N2pnSHIyRmtEejlSUFhZallmZ3lGSnlVVzZldE80VlF1LU5HRk0wOGdBM1MtbkdwdGpNNWx6b3ZxeWtTcWZuRk93YVdndzY2VmlQczFIR0NkTVZnNXU5ZXNUc05pbDB0QXhJakk0MmZFLVNoMHBhV05Mck4yT1BVSW5IUExVdE9kWHhYS094U21KQUI2cW00MmZ2M2FFOURoaW5rUW0yM09LcXl0akE1R1lwQlM2Qk5qRzhLd0c?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-22T12:10:15Z"
+        },
+        {
           "id": "report-34706826f5be",
           "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeHd2dnQ0TmpvM2w0amJqeHhHSlh4bHo0dVBFVkg1aHBodFRHY212R1dZTWJMRjI1S0Jwa2RzbFNRZzFtOFZvV2l6OVRFRUdJZUZFdVc0a1lUZWhMaU9GeHRCdGJTdE8yOVJUX1JySUpkSkl4aWpJaTdOVEk5WWdzdlVBRWVZYkF5TDZlVXNUT0s0Rk5kSlR1dUtpRDczWGpCNTdoTU1zazA3RDByalpQMtIBtgFBVV95cUxObmlobFRXbk9rckpBdDJIdEFsOFU1eXdFSU0xbzRvcEtPWEkyZ25XR0p1VTU0R216d3dXbERYN2pEcjZGQjN4OUY0XzhjWkJGXzl5U1BSMWliWHlDM1Rncy1veENrbDRwZ3RGYWNtdUJNM0poTzFvektOU2VnU1BZakRZaHBBQXRUMlU1RHZZT3ExaW1vdzk1RFhRMEpvRl81dEhFT3BhdkpjQldIT1lQcWRNTEQydw?oc=5",
@@ -3579,6 +3597,15 @@
           "reportedAt": "2026-12-22T09:17:41Z"
         },
         {
+          "id": "report-d057cf6bb240",
+          "title": "Are the US and Israel shifting strategy in the war on Iran?",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOakk1S1lqSXFHbzNiOXY2OGxqbi1yMFlxV3VJNjVITWtlT0djWE1NQlRkMWcxU1NpNEJ1ZXhHSm5NRGtFaDdUbEJTSU1sSHBQdldVYmt5dHl5a2JTenNmTVI0WFc2UDlUdlpTcy1PUzN2MU5jTjA0SGk4bFJSWDFJMkVtRkJILWt5OUJSN1JfWlRnMTF2cnVRQWdycDbSAaIBQVVfeXFMTVBmOWtqaUxJclNVVm95WjdSUmdXSWx1Wld6RFVMeXJvSU5fVGJucWVVX2ZYcUJlRUZvcjhRTDN5eDZkeHkweXlCQV9BdjZsbFpuM0d2WlM4WFlpVVlkOHQta0pnSXdMMDZwLURHeFppQldWaGl6cWhHWVVDbUgza1V0UnBOcnlIMkJEM0tfU1QzWFBFOFZaWmR0S3NwZWZnX0dn?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T10:09:29Z"
+        },
+        {
           "id": "report-74fa1d6a14a7",
           "title": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
@@ -3586,6 +3613,24 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-24T02:27:01Z"
+        },
+        {
+          "id": "report-c173bcc3dbfc",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WlJKRDQzSzZMbWF3ZVd5SGFWSlpNUDJpTlcwX3NNb2g0aC1xR0hQcnFlODRjQUtBbjc2STZiTW9xNkdhU0U1R1ZKRjN4c2xIaVdwZi1IVFk?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-23T14:08:12Z"
+        },
+        {
+          "id": "report-8f0cf8e8f2da",
+          "title": "Can the war in Sudan widen into a regional conflict?",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTQ0RGJlWFhaV1I4SDBrQUI3enRrRFk4eEVBMGJMdUlGRWljYWprMUlMZXREbERqS2gzUW1BT0F1aDhtcktqN1pFMmhOVHEzX2N5d0lDd29oX3RZR0RkZXZGenlUZU1HckI5Z1dmNVJuaVJTa2RMVU1nZDB2SXFSYW5JZWg1VTNudFFyZVNCVlVkbmR4VTJXbjN2ZWxFN2UwSENMSVdSNVVYb2_SAbABQVVfeXFMTmhKT3VqTTBRWUcxUGtGVzM2dVZsTzc1Q3ozMG40TGJ1ZEVMcGx0bFhfTlJ2YjhIeFE2cGVnQkx0RGhld1VwVmpFbF9KcHpWZ3F3eGh2clJMd2tJcjFxcWhXTmtNenFyTDJ4X3NxMWxabzE3dmNlcUxkSVRFLUFCdHh2REd1dlZGaVBwMXZ1alZCVmZrMkIzOEN2ZTJHbThseldEUTVFOGx1UC03ZnF5YWg?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-22T19:41:01Z"
         },
         {
           "id": "report-5258153a3f16",
@@ -3606,22 +3651,13 @@
           "reportedAt": "2026-12-23T22:38:37Z"
         },
         {
-          "id": "report-c173bcc3dbfc",
-          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15WlJKRDQzSzZMbWF3ZVd5SGFWSlpNUDJpTlcwX3NNb2g0aC1xR0hQcnFlODRjQUtBbjc2STZiTW9xNkdhU0U1R1ZKRjN4c2xIaVdwZi1IVFk?oc=5",
-          "domain": "bbc.com",
+          "id": "report-bc2d697e7276",
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONUk1OHNuMURlX1luYUZ3Y3dQOG80akhFYlVIQnNXS2Q4YThHaFk3STNhb05SV0U3Tk9oUGU0dzNBeGZ5aldSaU1CeWYwZk43UXZRVzA3dFZ2ZktzNzF2SjM2VW1HSkJ4SDJVQk9FLUJjTHRlOWNCdmJaYVVzLVY3U3ZQdjNvaHI2WnpKSWF0QmNDbWVaekt6U045TjhBb0N6bFFMVjh1NnEzamZRZGs0X0toRWJlakNB0gG-AUFVX3lxTE5XdEV2OTRUVlR2R1VKSEJmaDNMdUppcVFTeEwwLVNmSkhIYTNYMkw1WWVEb0Y1QmR4Z2RkdTdHZW15bFhwY3hKaUUzNldrMmlpZTNtdUREdHgtSk9KVEs4LVVaNG1MTG0tRWl1ODl0Y05lYnotZDF4QXB3Wlc1ckctWU1wQXd2NjNBT2p6V0ZzMGNBSk0xbTZQMnRCZTR2SnVRY0pmSXFxX3RoWUo4dFJSOXVmQWxRR2dNbG8xYlE?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T14:08:12Z"
-        },
-        {
-          "id": "report-2b7b8abef5a4",
-          "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-22T18:00:00Z"
+          "reportedAt": "2026-12-23T20:57:48Z"
         },
         {
           "id": "report-bcbec8f4b555",
@@ -3633,6 +3669,15 @@
           "reportedAt": "2026-12-22T17:48:49Z"
         },
         {
+          "id": "report-2b7b8abef5a4",
+          "title": "Democrats are calling Hegseth and other Pentagon officials to testify about the Iran war",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFZUeFBsQ2gzX091eTB0MEFtLUpJVFBqRF9IMDVDWlB6Vm5fRUNYVGpWZlI2RlVXcFdFYWhnTVhFTHhWVjhuRG52ZGF5M1J1RE9fSFc3alBsN0ZHaGpGTnhPbUJNeFNGbkMwZG9CekF3UENpckd6Mm1TQXN0ODIwOExfb2dzSGJvYTFKN1NRcnlaSE9VRjNNRWpZSzE5TndxZmVZU0I0bw?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-22T18:00:00Z"
+        },
+        {
           "id": "report-900c61081586",
           "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
@@ -3640,51 +3685,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-23T21:51:00Z"
-        },
-        {
-          "id": "report-4e9db32fb8bd",
-          "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUU1raUN1UkdpN1Z3ZGZZNTdaTG83NWtTRE1mSFVQMW1nNlhjWjhlTVJoSUdZU21ZeWI1Z21ZM1VubkpCc0Vqd1ZfTnRYVDdYZ3hVLVlFUjBDR1p4Q1IzUWNpdlFRVU14OXNZVDE1MEJZYXluemExMVpfeng0MFdWUkFyVW1kaGFBakM3SWY5ald1SF9OdHF3U212aTgzNkE2eWxXajZDNWp3ZDdfREFtONIBtgFBVV95cUxNR2xSUldWT0pLdlRaX1ZHXzZKOWFNZkJwR2k4cjVDN0lRSHdISFJ6c3dxYW1BMHNOZUQ3Vlc2c3hPQXQtOHh4ODRCcjZ1X2NNcnFUYnE2ckFiMkl3ZHpzQ2lyNmtvM1kyMmVyVGNpWVZkMDhsa0daQXNKamRwUEZmcWYxSGZvOGFjaUUtM2NKd0l6SFNQRVNJZHpVTW9rVlBnUVQ2Q2ZhWlV6cE9lUldPMlJ4V0Nndw?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-22T10:57:34Z"
-        },
-        {
-          "id": "report-f72830075099",
-          "title": "Global News Podcast | Ukraine-Russia Christmas ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1TS1F5bHBmMHUxYnN3bDNhMGtjbDJ0RzhMLXNjSEI5R0NoU3I2eHozcnBYZ2k4cjAzc0ZhajdHeVd3X2xrazVxWS1xRExPT1pY?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-24T06:04:21Z"
-        },
-        {
-          "id": "report-40a48168b03c",
-          "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLXBZVVBXRWxPd0NyeFlDOVdXTXlOUlgyTlhHM2dtSUFRb0hqbTdjcE4yZmNQeDRyQ0tfcXUybmRkc2FGaTI0Z29nbmhNaGgxbVJVdlc0UkFpMVo2MGhEekpvSEZERGFwNS1PczdpT2NBOGtpWGZlbktwWWF2ZzRJZ2htcEwtRDVaRldoQmlRZUh6RkJRODhodXRjWFZtOFpT0gGmAUFVX3lxTFBnbE51WG9WY3Y1MmJucUJLU2VhZWtXc0FOUUFFVHFQTDZwd2V5bl9WdFJxWFdsTkVWMlI0NnZEYmFMSW1rUnM2cGtqaEVaRTF2NzRTWnlwb1BMMm1pcHp0U2pXQnlfaV9FMWtaVmJPY0psdlZfUUJrYmhUeU1ZSUlBUlNWR0NYT3hsOHUtclpLa1o2dlRfbXlmT0ZRYU1VQ1dnQWJ0d2c?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-21T08:49:12Z"
-        },
-        {
-          "id": "report-399ad51966f9",
-          "title": "Myanmar’s military-backed leader announces 36-hour unilateral ceasefire for Christmas",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbV95S2ZZWlZwVmxQSEIwT2J2Q0JkTnJJTWxSa2NHRlQ4UnRsU2hJSDhxdnZPUzRsTnRxZnZOdHVZdGc2SnNmeVl0bnZ5YWNxSklBbjM2N29uR1U4bXVZYU5YRzBsTnZ0MjEyb2ctNFNqazc5SWNtWTdVTF9iWGlwVDkwYkpGQ1FIbVFBclJyZFlyMDk3cFl1WlJJSDhWZw?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-23T16:16:00Z"
-        },
-        {
-          "id": "report-c6c37ba6c807",
-          "title": "The World Tonight | Two-day Ukraine and Russia ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9WaGQ1TWszd2RsMV9zNzBfMnBhaTJzXzdWVnJpdDIyZGpISV9hdmRSVnIwM1NzeXNBTmVTeHIyMThmakUtVXJVNmVpNURzbXN3?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-24T01:00:53Z"
         },
         {
           "id": "report-3cb668fae712",
