@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T13:48:45.923Z",
+  "generatedAt": "2026-12-24T20:53:03.304Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-23T20:55:03.866Z",
+      "generatedAt": "2026-12-24T20:53:03.304Z",
       "cadence": "daily",
       "items": [
         {
@@ -21,11 +21,19 @@
           "pinned": true
         },
         {
-          "title": "PLR 27-013 – Off-Duty PMV Pedestrian/Non-Motorist Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeXhDZHQ3eXJSTVlhc0RNU1J1U3JackNQWnlXUGVURDBpZHlHRDJfU3BBUi1FS2JDSFlIQlh3eXpPT29GaXhZNFF5MEhWbHZDdkVia3lGZHM3NlctTmcxYmYzLThjeVU1U0xVYjZzaVZXa0pONUtFZm1PZmNidF81aTVVTndpd3c4MW5PM2hCV2xlN05mV2p1SzJJVFVjajBtQ3NhX0N3LVNzN1B4ak93MDlKeFVUb3VuWjl3S0lyOXRmQXhUQ21OYjBQbFJkZ3M0SGxaVjBYcUQ0Z2JzMFFFWExSOTV6ak5BdWszN3FMVkNVa3d4cGJuZnY2Y3FManc5?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261214T080000Z",
+          "title": "Air Force Airman Sentenced to 8 Years, Dishonorably Discharged After Deadly St. Louis Crash",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMU92Wi04elVjZmpqdEgtbFZVQUZBaE53UE9pVVdSUE15em9LM0E4NWtsWkllR3ZZSG9JQTVrN3VmR2ZVdkhGMUhpZEt2NGF4MGc4eTVrR3A4SERzOW92cHhSNThNZDQ5b3N2cm9wbDc1dHRGZjUzM3BsWGxrc1ZBMHZkMFhtVXgyZ3FXYm0zTTdvaW1WUExLV0U4QTE0cFBYWWs4TUZ5RENWbWJUWU9EeE1KRWY?oc=5",
+          "domain": "military.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261223T163332Z",
+          "pinned": false
+        },
+        {
+          "title": "Japan-based airman reported missing in Vietnam is in police custody, Air Force says",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEJ1bnNTd1ZyaWUzRUZ1alhyRWdfZ3pMVGwtRTZ5T1hvTENXZFJLYU1KQ2k4V3VObG04S0VRN1g5d2FzM2xYTU9idzRuaFRZNWNnbXA2LU5GQjl5NUxsR3dBX3ZPaEo4Sk90NmNWYS0zQVlrWnVaeWRjN2tCREJodjJCYTFsNXBNRkJPUExyLXRsS05XOW1qWWxZZVBoVDFVaWJ1VWZ3?oc=5",
+          "domain": "stripes.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261218T215949Z",
           "pinned": false
         },
         {
@@ -37,19 +45,19 @@
           "pinned": false
         },
         {
+          "title": "PLR 27-009 – Motorcycle Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261203T080000Z",
+          "pinned": false
+        },
+        {
           "title": "Mishap Investigation Advice",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc19FY29CaU9ZS05HZ010VnR3R2FGa1JBMFZTb2tZdEJLZkpfRTRLdm9VdGEwallmUi14dGlYNC12dmhYU3ZxaXJrQWJBM25LdmxadFFOanlYUWhkZFhmVTF2NG5iTUtfNHVJaWpiRVZ6UmdoVkxxUlU4OFFVVG13UA?oc=5",
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
           "seen": "20261213T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261220T055844Z",
           "pinned": false
         },
         {
@@ -95,22 +103,22 @@
       ],
       "incidents": [
         {
-          "id": "auto-18710d1cc7ac",
-          "reportDate": "2026-12-20",
+          "id": "auto-6a86794cabe2",
+          "reportDate": "2026-12-23",
           "dateBasis": "report discovery date",
-          "branch": "Army",
-          "department": "Department of the Army",
+          "branch": "Air Force",
+          "department": "Department of the Air Force",
           "type": "Aviation",
-          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "event": "Air Force Airman Sentenced to 8 Years, Dishonorably Discharged After Deadly St. Louis Crash",
           "location": "See official source",
           "fatalities": null,
           "injuries": null,
-          "status": "OFFICIAL INTAKE",
+          "status": "REPORTED / UNVALIDATED",
           "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
-          "sourceLabel": "safety.army.mil"
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMU92Wi04elVjZmpqdEgtbFZVQUZBaE53UE9pVVdSUE15em9LM0E4NWtsWkllR3ZZSG9JQTVrN3VmR2ZVdkhGMUhpZEt2NGF4MGc4eTVrR3A4SERzOW92cHhSNThNZDQ5b3N2cm9wbDc1dHRGZjUzM3BsWGxrc1ZBMHZkMFhtVXgyZ3FXYm0zTTdvaW1WUExLV0U4QTE0cFBYWWs4TUZ5RENWbWJUWU9EeE1KRWY?oc=5",
+          "sourceLabel": "military.com"
         },
         {
           "id": "auto-305e07cf1d34",
@@ -147,6 +155,42 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
           "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-18710d1cc7ac",
+          "reportDate": "2026-12-20",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
+        {
+          "id": "auto-83db0195ddb9",
+          "reportDate": "2026-12-18",
+          "dateBasis": "report discovery date",
+          "branch": "Air Force",
+          "department": "Department of the Air Force",
+          "type": "Other",
+          "event": "Japan-based airman reported missing in Vietnam is in police custody, Air Force says",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEJ1bnNTd1ZyaWUzRUZ1alhyRWdfZ3pMVGwtRTZ5T1hvTENXZFJLYU1KQ2k4V3VObG04S0VRN1g5d2FzM2xYTU9idzRuaFRZNWNnbXA2LU5GQjl5NUxsR3dBX3ZPaEo4Sk90NmNWYS0zQVlrWnVaeWRjN2tCREJodjJCYTFsNXBNRkJPUExyLXRsS05XOW1qWWxZZVBoVDFVaWJ1VWZ3?oc=5",
+          "sourceLabel": "stripes.com"
         },
         {
           "id": "auto-8bd42afd3682",
