@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T05:57:12.948Z",
+  "generatedAt": "2026-12-25T20:53:45.908Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-24T20:53:03.304Z",
+      "generatedAt": "2026-12-25T20:53:45.908Z",
       "cadence": "daily",
       "items": [
         {
@@ -29,11 +29,11 @@
           "pinned": false
         },
         {
-          "title": "Japan-based airman reported missing in Vietnam is in police custody, Air Force says",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEJ1bnNTd1ZyaWUzRUZ1alhyRWdfZ3pMVGwtRTZ5T1hvTENXZFJLYU1KQ2k4V3VObG04S0VRN1g5d2FzM2xYTU9idzRuaFRZNWNnbXA2LU5GQjl5NUxsR3dBX3ZPaEo4Sk90NmNWYS0zQVlrWnVaeWRjN2tCREJodjJCYTFsNXBNRkJPUExyLXRsS05XOW1qWWxZZVBoVDFVaWJ1VWZ3?oc=5",
-          "domain": "stripes.com",
+          "title": "US military says strike killed three in Caribbean",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
+          "domain": "reuters.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261218T215949Z",
+          "seen": "20261218T032600Z",
           "pinned": false
         },
         {
@@ -69,14 +69,6 @@
           "pinned": false
         },
         {
-          "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
-          "domain": "news.uscg.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261220T230707Z",
-          "pinned": false
-        },
-        {
           "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
           "domain": "news.uscg.mil",
@@ -98,6 +90,14 @@
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
           "seen": "20261209T080000Z",
+          "pinned": false
+        },
+        {
+          "title": "Coast Guard suspends search for missing swimmer off Sunset Cliffs",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
+          "domain": "news.uscg.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261220T230707Z",
           "pinned": false
         }
       ],
@@ -175,24 +175,6 @@
           "sourceLabel": "safety.army.mil"
         },
         {
-          "id": "auto-83db0195ddb9",
-          "reportDate": "2026-12-18",
-          "dateBasis": "report discovery date",
-          "branch": "Air Force",
-          "department": "Department of the Air Force",
-          "type": "Other",
-          "event": "Japan-based airman reported missing in Vietnam is in police custody, Air Force says",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "REPORTED / UNVALIDATED",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
-          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEJ1bnNTd1ZyaWUzRUZ1alhyRWdfZ3pMVGwtRTZ5T1hvTENXZFJLYU1KQ2k4V3VObG04S0VRN1g5d2FzM2xYTU9idzRuaFRZNWNnbXA2LU5GQjl5NUxsR3dBX3ZPaEo4Sk90NmNWYS0zQVlrWnVaeWRjN2tCREJodjJCYTFsNXBNRkJPUExyLXRsS05XOW1qWWxZZVBoVDFVaWJ1VWZ3?oc=5",
-          "sourceLabel": "stripes.com"
-        },
-        {
           "id": "auto-8bd42afd3682",
           "reportDate": "2026-12-18",
           "dateBasis": "report discovery date",
@@ -209,6 +191,24 @@
           "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
           "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
           "sourceLabel": "reuters.com"
+        },
+        {
+          "id": "auto-83db0195ddb9",
+          "reportDate": "2026-12-18",
+          "dateBasis": "report discovery date",
+          "branch": "Air Force",
+          "department": "Department of the Air Force",
+          "type": "Other",
+          "event": "Japan-based airman reported missing in Vietnam is in police custody, Air Force says",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEJ1bnNTd1ZyaWUzRUZ1alhyRWdfZ3pMVGwtRTZ5T1hvTENXZFJLYU1KQ2k4V3VObG04S0VRN1g5d2FzM2xYTU9idzRuaFRZNWNnbXA2LU5GQjl5NUxsR3dBX3ZPaEo4Sk90NmNWYS0zQVlrWnVaeWRjN2tCREJodjJCYTFsNXBNRkJPUExyLXRsS05XOW1qWWxZZVBoVDFVaWJ1VWZ3?oc=5",
+          "sourceLabel": "stripes.com"
         },
         {
           "id": "auto-4d9a49cdb3fa",
