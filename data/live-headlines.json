@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T12:58:29.410Z",
+  "generatedAt": "2026-12-26T19:43:42.478Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-25T20:53:45.908Z",
+      "generatedAt": "2026-12-26T19:43:42.478Z",
       "cadence": "daily",
       "items": [
         {
@@ -29,11 +29,11 @@
           "pinned": false
         },
         {
-          "title": "US military says strike killed three in Caribbean",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcDhGazAyWTJ4OFB6WnBtMmhWNmxsWVZycWpKWktxUlR4MzZINEt1RjNJLXA3WGExb3JZbTRFM2F5bENKRHJ4TldDdFJ2SGkzbmVtVng4Ulp6YkVtREgyN1BmNlpNY3d5TzU4T0laZ3NYVTdEQ0JJZ0RqaFNxUGRfa1RTVlFMNlFFRnl1SWFQRGRhUQ?oc=5",
-          "domain": "reuters.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261218T032600Z",
+          "title": "PLR 27-010 – Automobile Mishap Claims Two Soldiers’ Lives",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQjJFdHdzUUY0R2RYa2Y4NVo2TzBQVkJoYm5yeWJfUjNlTGlabDNrLVJMQWRiWndhazhnOGF2RzdILWpNSFVkeUZnalMxZXZaZ2Z0cDlYejFQMXljRVAtYjJSVzhSU2lVbWVGMzdheDFVQkRma1lQSmFJeERVaTVScUJBbHFyT3BDUzZhbmhPVkNBU3p3dFdkNEVRbUNUc0tRYjZNTmtKb2dueUZkRWxNclg0YnNuZzV6c1lDdWp3Y3VqUEwwRVdCQjlRWmxhTEN6Wi01VzB2OW5hOFpTN0tNNA?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261209T080000Z",
           "pinned": false
         },
         {
@@ -281,6 +281,24 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
           "sourceLabel": "news.uscg.mil"
+        },
+        {
+          "id": "auto-5c2e01572700",
+          "reportDate": "2026-12-09",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Other",
+          "event": "PLR 27-010 – Automobile Mishap Claims Two Soldiers’ Lives",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNQjJFdHdzUUY0R2RYa2Y4NVo2TzBQVkJoYm5yeWJfUjNlTGlabDNrLVJMQWRiWndhazhnOGF2RzdILWpNSFVkeUZnalMxZXZaZ2Z0cDlYejFQMXljRVAtYjJSVzhSU2lVbWVGMzdheDFVQkRma1lQSmFJeERVaTVScUJBbHFyT3BDUzZhbmhPVkNBU3p3dFdkNEVRbUNUc0tRYjZNTmtKb2dueUZkRWxNclg0YnNuZzV6c1lDdWp3Y3VqUEwwRVdCQjlRWmxhTEN6Wi01VzB2OW5hOFpTN0tNNA?oc=5",
+          "sourceLabel": "safety.army.mil"
         },
         {
           "id": "auto-7075b893ab57",
