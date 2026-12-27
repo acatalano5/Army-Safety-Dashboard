@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T05:41:35.168Z",
+  "generatedAt": "2026-12-27T13:12:06.944Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-27T05:41:35.168Z",
+      "generatedAt": "2026-12-27T13:12:06.944Z",
       "cadence": "every 6 hours",
       "items": []
     },
@@ -3291,7 +3291,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-27T05:41:35.168Z",
+      "generatedAt": "2026-12-27T13:12:06.944Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3351,6 +3351,22 @@
           "pinned": false
         },
         {
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261227T042756Z",
+          "pinned": false
+        },
+        {
+          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261226T171326Z",
+          "pinned": false
+        },
+        {
           "title": "Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlVrbVJ3TTJ3ZXBPbkwwdWVEM2Q2UEM3ZWFKNEdhZWw1ZUJINHlORTNPTW9ncjUxZUpKc3JZQllSMXZkekdfYUlaLVBNMW5lRks1aElCQk5lWURxeXJCLVRuaDNjUDdIUTB6bXZoMjIwUG1CUFQ3UzNDQWNkTk1WZE44ZVJTLVhBbmhEWXdIcjhtVTJsZHVUTXpIZkl4em5MVG1MNUx1YzVhQ2I1QU1SYVFPTUhfeFkzaktrVU1UTFNBNG0xX0ZlTnBDWFBtMTdjOVRJNHlUWQ?oc=5",
           "domain": "aa.com.tr",
@@ -3367,11 +3383,11 @@
           "pinned": false
         },
         {
-          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261226T171326Z",
+          "seen": "20261225T073040Z",
           "pinned": false
         },
         {
@@ -3383,11 +3399,11 @@
           "pinned": false
         },
         {
-          "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
+          "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261225T073040Z",
+          "seen": "20261227T121115Z",
           "pinned": false
         },
         {
@@ -3396,14 +3412,6 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261224T175500Z",
-          "pinned": false
-        },
-        {
-          "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261227T023331Z",
           "pinned": false
         },
         {
@@ -3431,22 +3439,6 @@
           "pinned": false
         },
         {
-          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261227T042756Z",
-          "pinned": false
-        },
-        {
-          "title": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261224T022701Z",
-          "pinned": false
-        },
-        {
           "title": "Ukrainian war widow joins border guards after husband’s death",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDhZcHlJbHlUU0Rfd2xSZWJnWnJPVDlBMm9lcGp2ZUxCYkExZGc0VGNGOHVFQUFkZU5ZOEpXai1fOEZ0aTFISlNzaUFCYThUa2tlS3pnYjFLZGo1MUFHTW52SXBtOWctU0czTWhwYjZCVWpUN2RXU2FicEtoWXhwTFBXeERlbTJFRGFfR1E4VDRKZFJwWW1UMDBXRHkwbzJmeTZfbF9Db0tvenJUbmJmLWF0RUI1Z9IBuwFBVV95cUxOcTJjWS1pbnV5cWhrNU12dElCbjVqXzI2OFJhNjc0OVpXUkp1dVY3NzgtTWVhc1RWTE5vRXZsdVZUdF85OGJiMTNoYmtmaEk4THlLcTFDbkxsTElmOWF1MkhVMXZISEFSbVlxSDdMNE43aWhmQ18xbW5WN3d2Sjc4ZHBWNlV1ZHRSeUZENHdjdXJWSXloeFFsQzR6X0gxSTlDX0FXcVUxME4wY0hoY3p2N2IwY3Y0Sks3TEFv?oc=5",
           "domain": "aljazeera.com",
@@ -3463,11 +3455,11 @@
           "pinned": false
         },
         {
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
-          "domain": "bbc.com",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261227T003841Z",
+          "seen": "20261225T221948Z",
           "pinned": false
         },
         {
@@ -3475,7 +3467,7 @@
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261226T202900Z",
+          "seen": "20261226T085412Z",
           "pinned": false
         },
         {
@@ -3484,6 +3476,14 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261226T033250Z",
+          "pinned": false
+        },
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261224T205602Z",
           "pinned": false
         }
       ],
@@ -3552,6 +3552,24 @@
           "reportedAt": "2026-12-26T10:35:17Z"
         },
         {
+          "id": "report-b1ddc7b43e14",
+          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-27T04:27:56Z"
+        },
+        {
+          "id": "report-a9b3f5b01ba1",
+          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-26T17:13:26Z"
+        },
+        {
           "id": "report-dc353134896a",
           "title": "Israeli defense minister to seek prosecution of Netanyahu over ‘last-minute’ Iran strike order: Report",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQlVrbVJ3TTJ3ZXBPbkwwdWVEM2Q2UEM3ZWFKNEdhZWw1ZUJINHlORTNPTW9ncjUxZUpKc3JZQllSMXZkekdfYUlaLVBNMW5lRks1aElCQk5lWURxeXJCLVRuaDNjUDdIUTB6bXZoMjIwUG1CUFQ3UzNDQWNkTk1WZE44ZVJTLVhBbmhEWXdIcjhtVTJsZHVUTXpIZkl4em5MVG1MNUx1YzVhQ2I1QU1SYVFPTUhfeFkzaktrVU1UTFNBNG0xX0ZlTnBDWFBtMTdjOVRJNHlUWQ?oc=5",
@@ -3570,13 +3588,13 @@
           "reportedAt": "2026-12-24T08:44:03Z"
         },
         {
-          "id": "report-a9b3f5b01ba1",
-          "title": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5",
+          "id": "report-3941de4484d2",
+          "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-26T17:13:26Z"
+          "reportedAt": "2026-12-25T07:30:40Z"
         },
         {
           "id": "report-972d55d68236",
@@ -3588,13 +3606,13 @@
           "reportedAt": "2026-12-25T05:35:32Z"
         },
         {
-          "id": "report-3941de4484d2",
-          "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUF9iSGFNLWNNR1Yxei14QV9BOURORkU1VEVNczNldFBlUUk0aS1iZC05d2U1UkFfMlNTTzE0NTRLeUlTbWFFaWRkNV9CUzJWY1d4bEZWM05fTnVhcE83UERKMXdCR1ZaVlhrT3lkeHkxbUtRczBxQ2t4NHdZRUpmeVI2R3ZnRll3RGdvZEpxa0JZcmhHOW9FUzNRMmljUTdqQ2xSNWhTelgxUG1zQjBwYVRyUdIBuAFBVV95cUxPUmROUzhmRjBHd0pSa3lid2xHd29jb3kyRTlQcE9tSTVMdVR5cXl2QjJiWTZBTXQxdGNJWm02YV9OdXhqanQxZHN2RVM5cGRFaFlpWXJfcXRNdjF0OHZVcUdELVczekZ6S1gwNEwtclpFbVh0QjdvV08zOWItWFU3VjhRc0syMVBZLTM0YkJqREJWRnlIUXZxMlppUUpCMXhoZ1VrZTNZRmNKQWhqR0wwUU5YZkZ4aUtz?oc=5",
+          "id": "report-9355fbe0dbe0",
+          "title": "Could Sudan’s eastern front draw Ethiopia into a wider conflict?",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-25T07:30:40Z"
+          "reportedAt": "2026-12-27T12:11:15Z"
         },
         {
           "id": "report-9bf6476e9581",
@@ -3604,15 +3622,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-24T17:55:00Z"
-        },
-        {
-          "id": "report-9355fbe0dbe0",
-          "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzZSeFRlTnVKdXUtQVpPbFNDOFNhbXR1OVFrblJVdDBUNXcwNnM2eFNiMGc0a3loOVk3aTEwN0p4NDBIMVdKY0Jlam8zU0xCa0t3ckJyUlFzcGtPcjVVVjNNS3d6Wm9scU9IWFducV85dWpLck9jb3dMSERiLUhicVQ2c1p6RmI4bUFTTmV0VG1vNEZmMlpUVVZxSG80OFZhS3BMedIBqgFBVV95cUxPQ01tZ2V3ZE9IR09iYjNxN0JnRlJSX0RFODdxMTU3M1NhaHp2MUhJQUlBMnJOTE5zb0xXVXMzXzlWbm1YMWdYMkFyNTZnNXpZVkhZNFdMeUxFUHhaN0hadVpTbTFLWmpZR1A4dHAtVUFzc3FlNVZSVzliRFVFX0lybFJTZ2tPRTZtR1F1QXc1MmFyOWJ3NUJFVUJZQ1p6QmhTTHFfVUktRDZQQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-27T02:33:31Z"
         },
         {
           "id": "report-212ecfde5c60",
@@ -3642,24 +3651,6 @@
           "reportedAt": "2026-12-24T10:49:16Z"
         },
         {
-          "id": "report-b1ddc7b43e14",
-          "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-27T04:27:56Z"
-        },
-        {
-          "id": "report-74fa1d6a14a7",
-          "title": "Afghanistan claims attacks on Pakistan after deadly air raids in Paktika",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQ1haUE1TRU5abkY0WWdhZVhFNWdrLVI4R05YV3RpLWhDVnVVQTdjSDZDU0Z6c0hlUWNRNS1YTy1kcVRRbHRhUFM0aXUzYWRNMnFTb1Izc0RNdnV0QlU5elZQbzdFMnFTQ0lmTVNFMXlvWW9ZRGlKSmUwRk1aal90UWF2RnJkOWdIYTd5bV9COWZ0RUZLYk5zY0I0RdIBoAFBVV95cUxPZTBTTld1RU16bnotVkZZNlktVGs1T2xBc2pPUHN4R0kyRzl5QUhWWkNIQXJlVjU3eFA4b1pKa2t2UjN2M2gzdV9LckRHTUhPbC0xb01mZzdzbEljZlBwdFZwMWxMWm9mcGZueEJoVnRidU9XVElJcnVENXlWNHdYMTEtOGlFTkRlbnNTZkRkWERqR25TNzhRdzNaNnlnajd4?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-24T02:27:01Z"
-        },
-        {
           "id": "report-155de03aab4a",
           "title": "Ukrainian war widow joins border guards after husband’s death",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeDhZcHlJbHlUU0Rfd2xSZWJnWnJPVDlBMm9lcGp2ZUxCYkExZGc0VGNGOHVFQUFkZU5ZOEpXai1fOEZ0aTFISlNzaUFCYThUa2tlS3pnYjFLZGo1MUFHTW52SXBtOWctU0czTWhwYjZCVWpUN2RXU2FicEtoWXhwTFBXeERlbTJFRGFfR1E4VDRKZFJwWW1UMDBXRHkwbzJmeTZfbF9Db0tvenJUbmJmLWF0RUI1Z9IBuwFBVV95cUxOcTJjWS1pbnV5cWhrNU12dElCbjVqXzI2OFJhNjc0OVpXUkp1dVY3NzgtTWVhc1RWTE5vRXZsdVZUdF85OGJiMTNoYmtmaEk4THlLcTFDbkxsTElmOWF1MkhVMXZISEFSbVlxSDdMNE43aWhmQ18xbW5WN3d2Sjc4ZHBWNlV1ZHRSeUZENHdjdXJWSXloeFFsQzR6X0gxSTlDX0FXcVUxME4wY0hoY3p2N2IwY3Y0Sks3TEFv?oc=5",
@@ -3678,13 +3669,13 @@
           "reportedAt": "2026-12-26T13:05:14Z"
         },
         {
-          "id": "report-bb3d6e3c6629",
-          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MaXJsR2JiV01mZUJBUkUzQVJsVVd0eFdVWmFtRmNHbVJSbERJNkY5YXN5cUVJRFZaZW5kQnY5b0hYWk1zUXpKVWFnbDFpSTFEd2hRYWVqUTJRZUk?oc=5",
-          "domain": "bbc.com",
+          "id": "report-833c8a456674",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+          "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-27T00:38:41Z"
+          "reportedAt": "2026-12-25T22:19:48Z"
         },
         {
           "id": "report-e94999abb0e6",
@@ -3693,7 +3684,7 @@
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-26T20:29:00Z"
+          "reportedAt": "2026-12-26T08:54:12Z"
         },
         {
           "id": "report-dd6bf506d52f",
@@ -3703,6 +3694,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-26T03:32:50Z"
+        },
+        {
+          "id": "report-01134d44ac04",
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFZ0kxbG5TM3Y1WUFDUks1WHdhcVpPZDNqTkpQSWdRU1laNmtNdFo3VndtMWJ2T1dDWVRTanRra1ZDTGxhZktIbEJ0NXNWYm1heFZpUDVFSVhQMkU?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-24T20:56:02Z"
         },
         {
           "id": "report-bd49aa388c7c",
