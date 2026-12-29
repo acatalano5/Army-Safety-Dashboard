@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T19:56:41.956Z",
+  "generatedAt": "2026-12-29T21:56:15.769Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-29T00:19:22.485Z",
+      "generatedAt": "2026-12-29T21:56:15.769Z",
       "cadence": "daily",
       "items": [
         {
@@ -34,6 +34,14 @@
           "domain": "reuters.com",
           "sourceTier": "Independent reporting",
           "seen": "20261228T114403Z",
+          "pinned": false
+        },
+        {
+          "title": "US soldier dies after vehicle crash in Jordan, third such death this month",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3lqVENucmZQSkRjRTJVaGZzbUlaVlB0Q29iaF9HaWRUN3hLOXNVTDNNUVpSeEotRGc4clJKajhnTWZFek02ZjB0TC1Bd3N2cjRfdzFKeGpKelR5NzhlczhhM0t3QUdvSmw2WTg4OGV5YU9UQmhfYkFqaUowMmh0ZGZrYno2ZTRaQXBUVDNvc2UwQXlKWWxia2ZLOGh0MTZL?oc=5",
+          "domain": "stripes.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261229T093335Z",
           "pinned": false
         },
         {
@@ -110,6 +118,24 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-b0b706949dc6",
+          "reportDate": "2026-12-29",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "US soldier dies after vehicle crash in Jordan, third such death this month",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "REPORTED / UNVALIDATED",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "OPEN-SOURCE REPORT · UNVALIDATED",
+          "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3lqVENucmZQSkRjRTJVaGZzbUlaVlB0Q29iaF9HaWRUN3hLOXNVTDNNUVpSeEotRGc4clJKajhnTWZFek02ZjB0TC1Bd3N2cjRfdzFKeGpKelR5NzhlczhhM0t3QUdvSmw2WTg4OGV5YU9UQmhfYkFqaUowMmh0ZGZrYno2ZTRaQXBUVDNvc2UwQXlKWWxia2ZLOGh0MTZL?oc=5",
+          "sourceLabel": "stripes.com"
+        },
         {
           "id": "auto-899ee3a62c93",
           "reportDate": "2026-12-28",
