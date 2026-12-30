@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:25:23.743Z",
+  "generatedAt": "2026-12-30T21:41:28.942Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -9,7 +9,7 @@
       "items": []
     },
     "safety": {
-      "generatedAt": "2026-12-29T21:56:15.769Z",
+      "generatedAt": "2026-12-30T21:41:28.942Z",
       "cadence": "daily",
       "items": [
         {
@@ -19,14 +19,6 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
-        },
-        {
-          "title": "Air Force Airman Sentenced to 8 Years, Dishonorably Discharged After Deadly St. Louis Crash",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMU92Wi04elVjZmpqdEgtbFZVQUZBaE53UE9pVVdSUE15em9LM0E4NWtsWkllR3ZZSG9JQTVrN3VmR2ZVdkhGMUhpZEt2NGF4MGc4eTVrR3A4SERzOW92cHhSNThNZDQ5b3N2cm9wbDc1dHRGZjUzM3BsWGxrc1ZBMHZkMFhtVXgyZ3FXYm0zTTdvaW1WUExLV0U4QTE0cFBYWWs4TUZ5RENWbWJUWU9EeE1KRWY?oc=5",
-          "domain": "military.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261223T163332Z",
-          "pinned": false
         },
         {
           "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
@@ -41,7 +33,15 @@
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3lqVENucmZQSkRjRTJVaGZzbUlaVlB0Q29iaF9HaWRUN3hLOXNVTDNNUVpSeEotRGc4clJKajhnTWZFek02ZjB0TC1Bd3N2cjRfdzFKeGpKelR5NzhlczhhM0t3QUdvSmw2WTg4OGV5YU9UQmhfYkFqaUowMmh0ZGZrYno2ZTRaQXBUVDNvc2UwQXlKWWxia2ZLOGh0MTZL?oc=5",
           "domain": "stripes.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261229T093335Z",
+          "seen": "20261229T110604Z",
+          "pinned": false
+        },
+        {
+          "title": "PLR 27-009 – Motorcycle Mishap Claims One Soldier’s Life",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261203T080000Z",
           "pinned": false
         },
         {
@@ -58,14 +58,6 @@
           "domain": "safety.army.mil",
           "sourceTier": "Official military source",
           "seen": "20261210T080000Z",
-          "pinned": false
-        },
-        {
-          "title": "PLR 27-009 – Motorcycle Mishap Claims One Soldier’s Life",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMTdSNnh4UTQ3WFphMkV6VHlDS1QydmtUalFFTWJPRlFVaVlkUkxEVzZOQmxOc1YxSDI1XzE4SnJhQXZBLThrWHBzWEYxVHBCYWNPUjlBWjZsS09FX2ZITUllUTJmSGhCTWFjQWRwUjRsTXh0cU5nM3VYbjZJRjExcHlZaktYRHhyZEMyZ1p4QXR1SlZaN3o3S3ZvZFNycmhHN2h5MmJvanU5TnR5YW9rZENzMk00NHJybmxzTWFoVXRWUWtGUUgxdk84aW5aMjliWUxQSjlFeERFWU02clF3?oc=5",
-          "domain": "safety.army.mil",
-          "sourceTier": "Official military source",
-          "seen": "20261203T080000Z",
           "pinned": false
         },
         {
