@@ -1,12 +1,24 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:41:28.942Z",
+  "generatedAt": "2026-12-30T23:37:05.998Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-30T14:25:23.743Z",
+      "generatedAt": "2026-12-30T23:37:05.998Z",
       "cadence": "every 6 hours",
-      "items": []
+      "items": [
+        {
+          "title": "News - VMGR-252 conducts cold-weather training exercise",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcV83R1JXVVoySE1hSjNmNmdGXzktd2FRdzZKSzB1MnVTc3JPbmRtc0FaLUVHS2tRb1pPeXY5Tnlndy1STE10b1FQcmhfcTRSel9rT1FaUkl6d0ZRVm9iMkM0VmdWbVFnQ2twMDI1dktINjl3T2VlVm5Ebl95MUdjNTZRVmJvNXhxZ3B5bi1n?oc=5",
+          "domain": "dvidshub.net",
+          "sourceTier": "Official military source",
+          "seen": "20261230T165000Z",
+          "pinned": false,
+          "components": [
+            "Component not specified"
+          ]
+        }
+      ]
     },
     "safety": {
       "generatedAt": "2026-12-30T21:41:28.942Z",
@@ -3335,7 +3347,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-30T14:25:23.743Z",
+      "generatedAt": "2026-12-30T23:37:05.998Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3355,11 +3367,27 @@
           "pinned": false
         },
         {
+          "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T154256Z",
+          "pinned": false
+        },
+        {
           "title": "Can Sudan’s war finally end in 2027?",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHhnUHMzYVJBMWUyeGdHMHlYQ01zaEpOYVFvNzNnU1N5X2lHSTBQNU1yV0hrVlh6R3AxR29KR1MteHpIUEpMZ001OEViLUlOckV0UTFOQVBuOUVFTXJHckhLX1NhbldsZGhvWHhDY0I0TWpUWE1rRjROWVVlOWstMTlB0gGHAUFVX3lxTE81bUZmS3JIR0dENG1EZ2ZzWWxrV2x1OUpUeDQ5V3o2OHFDMFh1eVRmWk04SWRfcE5wajBmNzU0d1FvVHhEanVQc0ZNMGk5WW9QYk5CUk9pLUJFSFdoYTZZckQ3UWd1bW5BNVBXTXMtLVd3NEFLS1djeFd1WUVFYXJQOXVCaTRMcw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261228T144653Z",
+          "pinned": false
+        },
+        {
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T210327Z",
           "pinned": false
         },
         {
@@ -3371,19 +3399,19 @@
           "pinned": false
         },
         {
-          "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T121717Z",
-          "pinned": false
-        },
-        {
           "title": "Wartime budget leaves Iranian workers facing runaway inflation",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261227T182216Z",
+          "pinned": false
+        },
+        {
+          "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2MwbkVUamU2YVJ5Rkt6V3Q5QUdaeXZhLXNRdDRLZy05U2tGZHhtN0gyU3ZRekFOWlZZeThCU3BoWGhzbS1IZ204RDBXcW4yeGJTdllweW13bDMyVkNQLU5ZTllUdkZzRmF2RDBFRWFabGd3Vm9aZWFwTVF5eXJnZjlIemJvdmw5N2g3d3ZQWDFrZl85VzFZdFE3ald5dW9MWWp0X252T2ZYWUJWdmoxM3MzQ0picEF00gG-AUFVX3lxTE4xTlJONWNWMDBaVFBXNDBtRzZGZTRWRXdxQVpzcC1SVzhrdXhrbWgydWRJZktjVjI0YUk0aXRuNFpHRzFhMVRRbHhPdGd3R0NvR0ctd3ZUNkVrZlhvcC1VTTVESWEzc2t6RnhPVUJSaVRvUnJETGRWWnAyXzZqWHRkR3JfVkxmdEcxTkY4S3NTZVFQUjJLNm9mRDBvUHgzSUlwZHk5WjVELVpNWmVYWmliWi1pdDl3bU9OclRYbFE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T073047Z",
           "pinned": false
         },
         {
@@ -3400,14 +3428,6 @@
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261228T192507Z",
-          "pinned": false
-        },
-        {
-          "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2MwbkVUamU2YVJ5Rkt6V3Q5QUdaeXZhLXNRdDRLZy05U2tGZHhtN0gyU3ZRekFOWlZZeThCU3BoWGhzbS1IZ204RDBXcW4yeGJTdllweW13bDMyVkNQLU5ZTllUdkZzRmF2RDBFRWFabGd3Vm9aZWFwTVF5eXJnZjlIemJvdmw5N2g3d3ZQWDFrZl85VzFZdFE3ald5dW9MWWp0X252T2ZYWUJWdmoxM3MzQ0picEF00gG-AUFVX3lxTE4xTlJONWNWMDBaVFBXNDBtRzZGZTRWRXdxQVpzcC1SVzhrdXhrbWgydWRJZktjVjI0YUk0aXRuNFpHRzFhMVRRbHhPdGd3R0NvR0ctd3ZUNkVrZlhvcC1VTTVESWEzc2t6RnhPVUJSaVRvUnJETGRWWnAyXzZqWHRkR3JfVkxmdEcxTkY4S3NTZVFQUjJLNm9mRDBvUHgzSUlwZHk5WjVELVpNWmVYWmliWi1pdDl3bU9OclRYbFE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T073047Z",
           "pinned": false
         },
         {
@@ -3467,27 +3487,27 @@
           "pinned": false
         },
         {
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T020400Z",
-          "pinned": false
-        },
-        {
-          "title": "Israel releases footage of deadly airstrike in southern Syria",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29jWkU2eUxod3h3Q3p3dThLTXpvbExJVEZMaXpJZ3ZPdlZpU1A5UVdmekRURmRlcUFZR1drMjg0RlA4bGc2eHVMLU1hd2UxS2FGZTBDT041WmJIYU1uZTB3TFVXTUY4NEJTNWEwRWh3UUpKWFV3UjdONm5MMHI0TU5jOXF6Z1d1R3pXeVRPLTdCMGhsSGZGM1V1djg2VEdVbTNNallCM0MtQVVmT3JXRDhEZ9IBuAFBVV95cUxOY2EyQ0pIOWxadGJjdll3RkctbGVqMlJrVTVGdXF0cVF6Q215OWloTjRIRE1XaGY2XzdYT1dxdEsxdnZFQ0tZSTFiUkZ6akJUeDIwazhVZm55Ti04Z3VxV25BRkF6OENYTmY2bzRYZWpRSWVmeEhCR1I0QWxNdVJZMnVtQTl3N09UQWl0d0JBcXFvSjVFbFVVNlZzNjlGbHlLS2lXR0RpNW02N090eGQyeHpDcnFnUV9J?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261227T041118Z",
-          "pinned": false
-        },
-        {
           "title": "World reacts to US military attack on Cuba",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261228T192507Z",
+          "pinned": false
+        },
+        {
+          "title": "Newshour | Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40OEZGUXZzOVQtQ3luazZSNHJLR3Q1ZnFTU1FxOGRUSjRpTVNQM0hZaGpvcTFjaFJBZTlpMTJHdjM3dEJnbHh1Nm1kWDlNV1NCQmEyT0ZaWXlBdw?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T205523Z",
+          "pinned": false
+        },
+        {
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261228T074224Z",
           "pinned": false
         },
         {
@@ -3499,35 +3519,27 @@
           "pinned": false
         },
         {
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T184924Z",
+          "pinned": false
+        },
+        {
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T154357Z",
+          "pinned": false
+        },
+        {
           "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "seen": "20261229T155300Z",
-          "pinned": false
-        },
-        {
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T054836Z",
-          "pinned": false
-        },
-        {
-          "title": "Macron and UN say US strikes on Cuba violated international law",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T011143Z",
-          "pinned": false
-        },
-        {
-          "title": "Protests held in Los Angeles and New York after US strikes Cuba in major escalation",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSi1JUi13N3FrU1FsMFBFUlJ6YmVkbVA2ZndpZGRyMEF2eU13VnNFaE50UkdYZWVmQzZOWTFzWW9sUHcwQUdZOWNSeHhka0FxTmpKUkZpa3hOc2VUTEViRHk0XzVHX3NWTW9DUlVFbVB4eUZWenA3T0xzWDcyTjBiMmpvWEh4bDNOd2xpWUthN1Q2aFRzOVEwM2NrQ1YyZjlUeTNmUS1SVmxVZnJEclZZdXdiMnV3eFJ0U1pNbjFaUWJHdlh0NTVYRWJ6Z1FXamxlVHFYTmZ2MGo?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T034800Z",
           "pinned": false
         }
       ],
@@ -3551,6 +3563,15 @@
           "reportedAt": "2026-12-28T22:04:17Z"
         },
         {
+          "id": "report-21e40c5392d4",
+          "title": "Russia and Ukraine begin prisoner swap, escalate attacks before ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T15:42:56Z"
+        },
+        {
           "id": "report-b3305ab7ddfd",
           "title": "Can Sudan’s war finally end in 2027?",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHhnUHMzYVJBMWUyeGdHMHlYQ01zaEpOYVFvNzNnU1N5X2lHSTBQNU1yV0hrVlh6R3AxR29KR1MteHpIUEpMZ001OEViLUlOckV0UTFOQVBuOUVFTXJHckhLX1NhbldsZGhvWHhDY0I0TWpUWE1rRjROWVVlOWstMTlB0gGHAUFVX3lxTE81bUZmS3JIR0dENG1EZ2ZzWWxrV2x1OUpUeDQ5V3o2OHFDMFh1eVRmWk04SWRfcE5wajBmNzU0d1FvVHhEanVQc0ZNMGk5WW9QYk5CUk9pLUJFSFdoYTZZckQ3UWd1bW5BNVBXTXMtLVd3NEFLS1djeFd1WUVFYXJQOXVCaTRMcw?oc=5",
@@ -3558,6 +3579,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-28T14:46:53Z"
+        },
+        {
+          "id": "report-1e0a67932ea5",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T21:03:27Z"
         },
         {
           "id": "report-b1ddc7b43e14",
@@ -3569,15 +3599,6 @@
           "reportedAt": "2026-12-27T04:27:56Z"
         },
         {
-          "id": "report-21e40c5392d4",
-          "title": "Russian attacks on Ukraine kill at least one person, trap miners underground",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU3lMUTRQRTU4WW5LS05fY05FT1B2MW1RcW5kUW9uMEItY3hpUGM4ME9TRGNhWXVXZ0lVay10MEJyRnREeVRKMVdQY2NuaFFJWkJUUG1EOUp1TDRveW9YcktFVXZ4WVdmVDlaSlNkeWdCWVMyQi1ZeU8ydHpvZzFrUGtkTWFRRlRhUVl2MWZFcUd0N3duaVgzbWx1Q3NhOWx0LXVaeE1BbHE4YlBSVFF30gG0AUFVX3lxTE9nNFcwTzBrRTdHdGNfSGlfNERjR2dodWgwQkpwRFF1bUtqRXEzd1JZMV9oOS13WHZHZ1FQcm5BTEUweGp1WXlrM3FUem42NTBQUUt6NzVCQU44OTZyWVk2QS1rdHhkTktXSk1nMWtqbWh5a3JfY3V1Sm1PYXBmZ1RxMG9Kbkt3Qzl6ODNlUEl3N0I5bzVHTUp4U2FqeGpGd2lTMDUtOUhHWUR0TUF3a1poRHJweQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T12:17:17Z"
-        },
-        {
           "id": "report-61cf8ad4371a",
           "title": "Wartime budget leaves Iranian workers facing runaway inflation",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLTdOTmxDYl9qelFMMmtqRlNtSXlzQW8wVlNQTER2TlA2X1pTU2xnMXZhaHVYQmFYQzROVXBEVWoxQkFPbU9Vb0lPSGI4Q1gzd21zclMxcGZReDZTR1hPZnFBU2NweUN6SzhDTk1nRUZLLVYyc2JRWkxZWnVCNWJhQ21XcVFFQmVlRmpHMzVZVURmUF9FamZGblJVRHJwQW5ERWJ4N3pZRlBwQnPSAbABQVVfeXFMUElsWWFHOWpqX2g0UGhRWkk4czk4US1oYjZVaU5rWGFWa0dmcXNrVktCS2xNaVFoeE90ZXo0bEx0WmdTdGkxMURHVS11cjFLbXUzeUVwY3dYSFVPNEdzRllJMW1Xa05kd1BzQk84ODJtVFBKVzBUTnFOOE51UmFZdFVYblZfLU1yUFVzaWlpMjJaRjdnMENIVXV2LThrYWRjb09jMV9ldW1GM1FaMnplUVM?oc=5",
@@ -3585,6 +3606,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-27T18:22:16Z"
+        },
+        {
+          "id": "report-9ca7ac1e2d4b",
+          "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2MwbkVUamU2YVJ5Rkt6V3Q5QUdaeXZhLXNRdDRLZy05U2tGZHhtN0gyU3ZRekFOWlZZeThCU3BoWGhzbS1IZ204RDBXcW4yeGJTdllweW13bDMyVkNQLU5ZTllUdkZzRmF2RDBFRWFabGd3Vm9aZWFwTVF5eXJnZjlIemJvdmw5N2g3d3ZQWDFrZl85VzFZdFE3ald5dW9MWWp0X252T2ZYWUJWdmoxM3MzQ0picEF00gG-AUFVX3lxTE4xTlJONWNWMDBaVFBXNDBtRzZGZTRWRXdxQVpzcC1SVzhrdXhrbWgydWRJZktjVjI0YUk0aXRuNFpHRzFhMVRRbHhPdGd3R0NvR0ctd3ZUNkVrZlhvcC1VTTVESWEzc2t6RnhPVUJSaVRvUnJETGRWWnAyXzZqWHRkR3JfVkxmdEcxTkY4S3NTZVFQUjJLNm9mRDBvUHgzSUlwZHk5WjVELVpNWmVYWmliWi1pdDl3bU9OclRYbFE?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T07:30:47Z"
         },
         {
           "id": "report-eafdf6b7d24c",
@@ -3603,15 +3633,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-28T19:25:07Z"
-        },
-        {
-          "id": "report-9ca7ac1e2d4b",
-          "title": "Between blueberries and a ‘ceasefire’: A year of fighting for life in Gaza",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQ2MwbkVUamU2YVJ5Rkt6V3Q5QUdaeXZhLXNRdDRLZy05U2tGZHhtN0gyU3ZRekFOWlZZeThCU3BoWGhzbS1IZ204RDBXcW4yeGJTdllweW13bDMyVkNQLU5ZTllUdkZzRmF2RDBFRWFabGd3Vm9aZWFwTVF5eXJnZjlIemJvdmw5N2g3d3ZQWDFrZl85VzFZdFE3ald5dW9MWWp0X252T2ZYWUJWdmoxM3MzQ0picEF00gG-AUFVX3lxTE4xTlJONWNWMDBaVFBXNDBtRzZGZTRWRXdxQVpzcC1SVzhrdXhrbWgydWRJZktjVjI0YUk0aXRuNFpHRzFhMVRRbHhPdGd3R0NvR0ctd3ZUNkVrZlhvcC1VTTVESWEzc2t6RnhPVUJSaVRvUnJETGRWWnAyXzZqWHRkR3JfVkxmdEcxTkY4S3NTZVFQUjJLNm9mRDBvUHgzSUlwZHk5WjVELVpNWmVYWmliWi1pdDl3bU9OclRYbFE?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T07:30:47Z"
         },
         {
           "id": "report-681ca8d87e1e",
@@ -3677,24 +3698,6 @@
           "reportedAt": "2026-12-27T15:32:57Z"
         },
         {
-          "id": "report-cc121e2b167d",
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T02:04:00Z"
-        },
-        {
-          "id": "report-019c89f2988c",
-          "title": "Israel releases footage of deadly airstrike in southern Syria",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ29jWkU2eUxod3h3Q3p3dThLTXpvbExJVEZMaXpJZ3ZPdlZpU1A5UVdmekRURmRlcUFZR1drMjg0RlA4bGc2eHVMLU1hd2UxS2FGZTBDT041WmJIYU1uZTB3TFVXTUY4NEJTNWEwRWh3UUpKWFV3UjdONm5MMHI0TU5jOXF6Z1d1R3pXeVRPLTdCMGhsSGZGM1V1djg2VEdVbTNNallCM0MtQVVmT3JXRDhEZ9IBuAFBVV95cUxOY2EyQ0pIOWxadGJjdll3RkctbGVqMlJrVTVGdXF0cVF6Q215OWloTjRIRE1XaGY2XzdYT1dxdEsxdnZFQ0tZSTFiUkZ6akJUeDIwazhVZm55Ti04Z3VxV25BRkF6OENYTmY2bzRYZWpRSWVmeEhCR1I0QWxNdVJZMnVtQTl3N09UQWl0d0JBcXFvSjVFbFVVNlZzNjlGbHlLS2lXR0RpNW02N090eGQyeHpDcnFnUV9J?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-27T04:11:18Z"
-        },
-        {
           "id": "report-5c6281b87c1c",
           "title": "World reacts to US military attack on Cuba",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc0F0SGFSWlJhN0Fjd1llTlVjM2xaa0ZKRm9NWWtSdmRXNm9hSEpsT3pKbVJKLU1ESUFzWGl3QjAyeUVtUzVrVjFwWk5IQ3NxT2hvdTJFcDBRZWh6YllUUjc2bVV4ZDIxelRabVVOdVdxZnprSTZnUzVFVmtnNkRoYTUtQnBGYzNnd09wdtIBkgFBVV95cUxQNFhNZi1VWjVIUEE3X1lab2lFdFlTakpjcWR0SXVzX2JYZDZOdVNEcHE5Sk9UU3c3VG9sQndUVkthcmxQZUZfQy11VFZ6bkhYT2pLTTYtWERfT1FqZExKYmkwQ0dBQnBJMFlFTXdQLWoxbUJBMjFEUXljLXJnUHJPRjVTVmZKVjF3b0c5Vm4xOXN2dw?oc=5",
@@ -3702,6 +3705,24 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-28T19:25:07Z"
+        },
+        {
+          "id": "report-a25023274a60",
+          "title": "Newshour | Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40OEZGUXZzOVQtQ3luazZSNHJLR3Q1ZnFTU1FxOGRUSjRpTVNQM0hZaGpvcTFjaFJBZTlpMTJHdjM3dEJnbHh1Nm1kWDlNV1NCQmEyT0ZaWXlBdw?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T20:55:23Z"
+        },
+        {
+          "id": "report-cc121e2b167d",
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-28T07:42:24Z"
         },
         {
           "id": "report-4a4f5b821782",
@@ -3713,6 +3734,24 @@
           "reportedAt": "2026-12-28T13:07:48Z"
         },
         {
+          "id": "report-ca000e580147",
+          "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T18:49:24Z"
+        },
+        {
+          "id": "report-320cbeddbc57",
+          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T15:43:57Z"
+        },
+        {
           "id": "report-6d1bdd0bf24e",
           "title": "Russia and Ukraine will swap more POWs as Kyiv warns of a major missile strike before ceasefire",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
@@ -3720,33 +3759,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-29T15:53:00Z"
-        },
-        {
-          "id": "report-76fa6f64c577",
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T05:48:36Z"
-        },
-        {
-          "id": "report-2cf867010485",
-          "title": "Macron and UN say US strikes on Cuba violated international law",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T01:11:43Z"
-        },
-        {
-          "id": "report-7adc7013a7c0",
-          "title": "Protests held in Los Angeles and New York after US strikes Cuba in major escalation",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSi1JUi13N3FrU1FsMFBFUlJ6YmVkbVA2ZndpZGRyMEF2eU13VnNFaE50UkdYZWVmQzZOWTFzWW9sUHcwQUdZOWNSeHhka0FxTmpKUkZpa3hOc2VUTEViRHk0XzVHX3NWTW9DUlVFbVB4eUZWenA3T0xzWDcyTjBiMmpvWEh4bDNOd2xpWUthN1Q2aFRzOVEwM2NrQ1YyZjlUeTNmUS1SVmxVZnJEclZZdXdiMnV3eFJ0U1pNbjFaUWJHdlh0NTVYRWJ6Z1FXamxlVHFYTmZ2MGo?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T03:48:00Z"
         },
         {
           "id": "report-bd49aa388c7c",
