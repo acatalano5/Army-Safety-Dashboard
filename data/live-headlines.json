@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T14:33:01.815Z",
+  "generatedAt": "2026-12-31T21:33:27.281Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -21,7 +21,7 @@
       ]
     },
     "safety": {
-      "generatedAt": "2026-12-30T21:41:28.942Z",
+      "generatedAt": "2026-12-31T21:33:27.281Z",
       "cadence": "daily",
       "items": [
         {
@@ -31,6 +31,14 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
+        },
+        {
+          "title": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWEMzdHFlQlkwUzhVTEVaVnBBMmZYVWpHTjdUT2FsR1pEZEhSVi00cDI0bUlmY1ZjRzZ4Ym9SamVVVFB0Z0VnazRzOHpkOVMtRWZWa2JWREJpY0xQMHZRSFVrR2dzYUxWbjVwazZEYVJDcDk3Rk1FX1JfT3QtSG41dVNVRGlveTdhMWhvSkNiQmZVZWxQQnVOVDh0VldaMWlFY25ySFRTVXliX3FnaVFBMWt2U0tyc2J0WWZ5eXRBZzF0aFl4ZWhNVHBCQzVjYnRabVo4a0Y0YndNQQ?oc=5",
+          "domain": "dvidshub.net",
+          "sourceTier": "Official military source",
+          "seen": "20261229T223100Z",
+          "pinned": false
         },
         {
           "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
@@ -122,6 +130,24 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-b18b943f1663",
+          "reportDate": "2026-12-29",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Ground",
+          "event": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWEMzdHFlQlkwUzhVTEVaVnBBMmZYVWpHTjdUT2FsR1pEZEhSVi00cDI0bUlmY1ZjRzZ4Ym9SamVVVFB0Z0VnazRzOHpkOVMtRWZWa2JWREJpY0xQMHZRSFVrR2dzYUxWbjVwazZEYVJDcDk3Rk1FX1JfT3QtSG41dVNVRGlveTdhMWhvSkNiQmZVZWxQQnVOVDh0VldaMWlFY25ySFRTVXliX3FnaVFBMWt2U0tyc2J0WWZ5eXRBZzF0aFl4ZWhNVHBCQzVjYnRabVo4a0Y0YndNQQ?oc=5",
+          "sourceLabel": "dvidshub.net"
+        },
         {
           "id": "auto-b0b706949dc6",
           "reportDate": "2026-12-29",
