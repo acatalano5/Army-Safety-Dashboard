@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:16:42.394Z",
+  "generatedAt": "2026-12-31T14:33:01.815Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2026-12-31T06:16:42.394Z",
+      "generatedAt": "2026-12-31T14:33:01.815Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3347,9 +3347,25 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2026-12-31T06:16:42.394Z",
+      "generatedAt": "2026-12-31T14:33:01.815Z",
       "cadence": "every 6 hours",
       "items": [
+        {
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T111100Z",
+          "pinned": false
+        },
+        {
+          "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWW9WeUVfY2xOekZKVG96WVJmZVVjUGJGTlYzU2tTRVRtNVluQjhWbm9wUTBpTXhHR0ZsY0ZDT2ZXRkRfYkJ4MlhtQTNLUmVkajI0S2J0LWJEU3daaVY3Tm9sUXNaZTV1SXIybGFUd3NvOC1POFBxbUtneUk5Ri1WYzkxYWROQnA0VFotNDRRMHozVkVHakNOQ2prZXBhbVpSV3FvNdIBqgFBVV95cUxQN2pyWWlsNE1uMDFfY2JXa1FRUjcyYmVDQ2xoQUg3UTk4Q3RtU3J3cXI2THlTTTFPOG1qcWd4VzNnMG9PQ2pSUk1lVnFRSlBVb0hOWjRHYkl3VFk3Z3BHSlJnWGVoclQxTVl1aW9XdEVPMkhiSmJzd2ZmbGp1X2F4U2tXM2RITVNMd3d2NThqeFhLR3J4U2YzZFVZVXJsVXlkNzlDWGg5TE83QQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T072523Z",
+          "pinned": false
+        },
         {
           "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDk2ODVpUFo5Rm9VUl9KSldVV0x4UUtZWmdJbzRyeFZsNGdubUVpTERkN1FFbWlmaXVOeFNOVWhBaEwzOUVXX0gyYlVqRktRZWc4dGJhMlc1UXhUUHdQbTdjcDVfQXFGeHlBY2ZSenB0SUs3dEMwZENZNEZCTUZXSmNKVzd5NzBXRGxqS09JVGpqbkp0TnFLdThLczFLRFp2YWfSAacBQVVfeXFMUFBRdUY2Vmo1bWtmZm54V0dMb2ZrYVRlT3h4Z1FnSFQ2V0xWT3RWTi1peHRZWXZQX3NuSWZxWS1PX2p1YjZUSV9Pb3hUYThTT2pIOUJWejN4U0VDVm1LYlNWcHdVTndDUVBUY1BwRFNWc3Y2ZEdUQ3liSkFrcU52R2JYRWZzWktqZGJlTXhRRzZxUm41RXliSzZtcWFxNTVEQ19GbFc5eFk?oc=5",
@@ -3367,6 +3383,14 @@
           "pinned": false
         },
         {
+          "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUlVRFpWd19YaWljbHhyYnVvWjlzVGFNQUdnM0NfWHdTR3lzVXE3ZFZOdEJQREdrUlN4YU5tdE5abmFWX1NnZHlLTUtVdGNJRUFuTEVtN3dXVTBFTjd0dU5KQnRraFBvNFlzTHdkLWJPWmpDRTlrZXh3WDVyZHZoTlBuV3htNExhNm9IdkNfNVBmWDB2ZGc5akVDcnNjRjVmZVByRkhvb2dnNFI4R0Vn0gG0AUFVX3lxTE14ekFJLVFtbm9IcEctYVlUNGYxTjIzcVlTbm52TjhlR0RwbkFpTDdPUzA5VlJoMFVsTXY5dEhYWUlfcC1aanI1WmFIQXNCUWVzczV2bjFYOElFYmkzX3NXdkNXMXpvSEtKSnptUG5IRlIwdERFYXF4eHE5NHNGOUlmRF9mUGxmMS02YUJKdW1XNFA4LU9Dc1lkbWQ1WTBGeUI2REJTMWRaX1E1amFYeUJzNFlLYw?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T071722Z",
+          "pinned": false
+        },
+        {
           "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWZuZTlFREhnYVcyeWJsckV5SThTampmdW5NWDZCZEZYVHRobDRma1FEY0RodXBxWHBzbzdSTWY1dS1fTlNIdE5wMmJmU1ZiMkhBblozQ2QtNWhmQVU4UkktUkRrVDFyaFFRWTZ2QUpRZWJ5X3VsZEFWYWpiUVFUMWNLY2tIVVVkUWpDVGxxMm8zNUREOHZINVFyQjRPOUhPQTdXSS1kVy1OamJPUGtR0gG0AUFVX3lxTFBqVkFJTXE5dmxhTHBFeDU0WmwwNVctMlBnVDFuVmR6RU50TmFLOHNnMHM0SnJIbkFNSENIU3M0RVc5anRqQXVFak5nU1VXODFkMG5NeEV5dXJjNTQwWS1kSm5GcDZwcFBCa3hmS3JuRlZkR1M4X2ZKcFlzeWFzM2tnY3p2cTJZcE1FbGtieV8yQXNjdVRWbURlZXhaV1lybG5hMWI0RlpwQVRIaDBvdG44Ukd1VQ?oc=5",
           "domain": "aljazeera.com",
@@ -3375,19 +3399,19 @@
           "pinned": false
         },
         {
+          "title": "Russia-Ukraine war: New year ceasefire appears to hold",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T112536Z",
+          "pinned": false
+        },
+        {
           "title": "Can Sudan’s war finally end in 2027?",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHhnUHMzYVJBMWUyeGdHMHlYQ01zaEpOYVFvNzNnU1N5X2lHSTBQNU1yV0hrVlh6R3AxR29KR1MteHpIUEpMZ001OEViLUlOckV0UTFOQVBuOUVFTXJHckhLX1NhbldsZGhvWHhDY0I0TWpUWE1rRjROWVVlOWstMTlB0gGHAUFVX3lxTE81bUZmS3JIR0dENG1EZ2ZzWWxrV2x1OUpUeDQ5V3o2OHFDMFh1eVRmWk04SWRfcE5wajBmNzU0d1FvVHhEanVQc0ZNMGk5WW9QYk5CUk9pLUJFSFdoYTZZckQ3UWd1bW5BNVBXTXMtLVd3NEFLS1djeFd1WUVFYXJQOXVCaTRMcw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261228T144653Z",
-          "pinned": false
-        },
-        {
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T210327Z",
           "pinned": false
         },
         {
@@ -3427,15 +3451,7 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWxEbWlhUDZiQTM0ZjdpR202ZzUzYU9jTE5zbHkzMHcxWWlRN3A5cVRzRlJnNjVwZjFhZi1wTHJER0JhRmVaYkg5aTNXc1dWa09qXzJxcE9fUWZvVUN2M0ZpNkZUX1dpajU1OHp4V0NNOE5Zai1fTXlOeE5FMUMxLWs2YVFVQzg?oc=5",
           "domain": "cfr.org",
           "sourceTier": "Structured / analytic",
-          "seen": "20261228T163322Z",
-          "pinned": false
-        },
-        {
-          "title": "European countries voice concern over US strikes on Cuba, urge de-escalation",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmhRSG1UU28xZklRbEVoV19INXRHYURLUHFFNXpZcTJpMDdPb21vekR3UmRfMnJmU2xaSG9rZ1ZGQ1Bja0s3Q1JIcUVsMmVRX01fMmUxMFptS2kwY2RoTzdHYjAwamNsS1l6TWFzUHl3Z3pnbnItdDhqRnJkRUJDRTZNa3hQV3VOZ0twdjU2MFhlelF4bW51OUdUYzg1NHJjc0ZlYnRKYVNqcHp5OWxxZA?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261228T151155Z",
+          "seen": "20261229T213000Z",
           "pinned": false
         },
         {
@@ -3455,19 +3471,11 @@
           "pinned": false
         },
         {
-          "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVo4VFVkYk91QWFrd0hLS0ZxcmlZd0pwS04zbmN3TkVXdmkwb2huS2sta0ltRlhkVFFJNV85ZU5qRThLOFU4R0g1MHIwWjdWYUZIa0FILUxBa2xPa0J2NGlIaEM4aUJ4YW5mX1ctOXlrYU9PamxuZE02b2huVXVBLUJPVWRYeEtXVl9hMWtsc0VWUW84UlVsZVNUUHdqSHg1OXI1bU9tajBSREx6Q2ZXVzlR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T180912Z",
-          "pinned": false
-        },
-        {
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T020400Z",
+          "title": "European countries voice concern over US strikes on Cuba, urge de-escalation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmhRSG1UU28xZklRbEVoV19INXRHYURLUHFFNXpZcTJpMDdPb21vekR3UmRfMnJmU2xaSG9rZ1ZGQ1Bja0s3Q1JIcUVsMmVRX01fMmUxMFptS2kwY2RoTzdHYjAwamNsS1l6TWFzUHl3Z3pnbnItdDhqRnJkRUJDRTZNa3hQV3VOZ0twdjU2MFhlelF4bW51OUdUYzg1NHJjc0ZlYnRKYVNqcHp5OWxxZA?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "seen": "20261228T151155Z",
           "pinned": false
         },
         {
@@ -3479,19 +3487,27 @@
           "pinned": false
         },
         {
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCd29fTXBTYmV3QVY1XzhlX2JaX1M5X0NocjYzaDlwdjV1SF9GUVhYd0FFV2JWdlVIMXlyV05VbVBkZU1tUEFjRkdMZEpDclVLT0s3ZmwwaW0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T081611Z",
+          "pinned": false
+        },
+        {
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261229T020400Z",
+          "pinned": false
+        },
+        {
           "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261230T184924Z",
-          "pinned": false
-        },
-        {
-          "title": "Germany says it ‘lacks sufficient evidence to justify’ US strikes against Cuba",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSERqSlVfd3MyR0V4UWx1TTlpaURLRXlqc2FBeVZmTkVlTWFVYmNYVHE0Mm5wVF84SmxPRTRpZW04cGx5WDgwN1pLX2R1Qjc0X1RaS0llX0liS25POFFVVC1QdlNrdURRRzV0aUxlQTRnTk96eFI5MHl2S2lsTEYwWWNFYVVXWW9NdnpUVG1wT3NpR1FVT1pQSHp3RVpscVNqa3NKNVVrTGhHRW1aa0lxeHRnYW5VQQ?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "seen": "20261228T130748Z",
           "pinned": false
         },
         {
@@ -3519,31 +3535,33 @@
           "pinned": false
         },
         {
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261228T205000Z",
-          "pinned": false
-        },
-        {
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T054836Z",
-          "pinned": false
-        },
-        {
-          "title": "Macron and UN say US strikes on Cuba violated international law",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
+          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261229T011143Z",
+          "seen": "20261230T155700Z",
           "pinned": false
         }
       ],
       "reports": [
+        {
+          "id": "report-1818922452ca",
+          "title": "Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T11:11:00Z"
+        },
+        {
+          "id": "report-f958ae6a9f28",
+          "title": "I study war for a living. Here’s why I’m hopeful about 2027",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWW9WeUVfY2xOekZKVG96WVJmZVVjUGJGTlYzU2tTRVRtNVluQjhWbm9wUTBpTXhHR0ZsY0ZDT2ZXRkRfYkJ4MlhtQTNLUmVkajI0S2J0LWJEU3daaVY3Tm9sUXNaZTV1SXIybGFUd3NvOC1POFBxbUtneUk5Ri1WYzkxYWROQnA0VFotNDRRMHozVkVHakNOQ2prZXBhbVpSV3FvNdIBqgFBVV95cUxQN2pyWWlsNE1uMDFfY2JXa1FRUjcyYmVDQ2xoQUg3UTk4Q3RtU3J3cXI2THlTTTFPOG1qcWd4VzNnMG9PQ2pSUk1lVnFRSlBVb0hOWjRHYkl3VFk3Z3BHSlJnWGVoclQxTVl1aW9XdEVPMkhiSmJzd2ZmbGp1X2F4U2tXM2RITVNMd3d2NThqeFhLR3J4U2YzZFVZVXJsVXlkNzlDWGg5TE83QQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T07:25:23Z"
+        },
         {
           "id": "report-01e874a06ac3",
           "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
@@ -3563,6 +3581,15 @@
           "reportedAt": "2026-12-31T00:22:10Z"
         },
         {
+          "id": "report-3234b5754fdb",
+          "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQUlVRFpWd19YaWljbHhyYnVvWjlzVGFNQUdnM0NfWHdTR3lzVXE3ZFZOdEJQREdrUlN4YU5tdE5abmFWX1NnZHlLTUtVdGNJRUFuTEVtN3dXVTBFTjd0dU5KQnRraFBvNFlzTHdkLWJPWmpDRTlrZXh3WDVyZHZoTlBuV3htNExhNm9IdkNfNVBmWDB2ZGc5akVDcnNjRjVmZVByRkhvb2dnNFI4R0Vn0gG0AUFVX3lxTE14ekFJLVFtbm9IcEctYVlUNGYxTjIzcVlTbm52TjhlR0RwbkFpTDdPUzA5VlJoMFVsTXY5dEhYWUlfcC1aanI1WmFIQXNCUWVzczV2bjFYOElFYmkzX3NXdkNXMXpvSEtKSnptUG5IRlIwdERFYXF4eHE5NHNGOUlmRF9mUGxmMS02YUJKdW1XNFA4LU9Dc1lkbWQ1WTBGeUI2REJTMWRaX1E1amFYeUJzNFlLYw?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T07:17:22Z"
+        },
+        {
           "id": "report-65e97df1523d",
           "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWZuZTlFREhnYVcyeWJsckV5SThTampmdW5NWDZCZEZYVHRobDRma1FEY0RodXBxWHBzbzdSTWY1dS1fTlNIdE5wMmJmU1ZiMkhBblozQ2QtNWhmQVU4UkktUkRrVDFyaFFRWTZ2QUpRZWJ5X3VsZEFWYWpiUVFUMWNLY2tIVVVkUWpDVGxxMm8zNUREOHZINVFyQjRPOUhPQTdXSS1kVy1OamJPUGtR0gG0AUFVX3lxTFBqVkFJTXE5dmxhTHBFeDU0WmwwNVctMlBnVDFuVmR6RU50TmFLOHNnMHM0SnJIbkFNSENIU3M0RVc5anRqQXVFak5nU1VXODFkMG5NeEV5dXJjNTQwWS1kSm5GcDZwcFBCa3hmS3JuRlZkR1M4X2ZKcFlzeWFzM2tnY3p2cTJZcE1FbGtieV8yQXNjdVRWbURlZXhaV1lybG5hMWI0RlpwQVRIaDBvdG44Ukd1VQ?oc=5",
@@ -3572,6 +3599,15 @@
           "reportedAt": "2026-12-28T22:04:17Z"
         },
         {
+          "id": "report-1e0a67932ea5",
+          "title": "Russia-Ukraine war: New year ceasefire appears to hold",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T11:25:36Z"
+        },
+        {
           "id": "report-b3305ab7ddfd",
           "title": "Can Sudan’s war finally end in 2027?",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHhnUHMzYVJBMWUyeGdHMHlYQ01zaEpOYVFvNzNnU1N5X2lHSTBQNU1yV0hrVlh6R3AxR29KR1MteHpIUEpMZ001OEViLUlOckV0UTFOQVBuOUVFTXJHckhLX1NhbldsZGhvWHhDY0I0TWpUWE1rRjROWVVlOWstMTlB0gGHAUFVX3lxTE81bUZmS3JIR0dENG1EZ2ZzWWxrV2x1OUpUeDQ5V3o2OHFDMFh1eVRmWk04SWRfcE5wajBmNzU0d1FvVHhEanVQc0ZNMGk5WW9QYk5CUk9pLUJFSFdoYTZZckQ3UWd1bW5BNVBXTXMtLVd3NEFLS1djeFd1WUVFYXJQOXVCaTRMcw?oc=5",
@@ -3579,15 +3615,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-28T14:46:53Z"
-        },
-        {
-          "id": "report-1e0a67932ea5",
-          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T21:03:27Z"
         },
         {
           "id": "report-9ca7ac1e2d4b",
@@ -3632,16 +3659,7 @@
           "domain": "cfr.org",
           "sourceTier": "Structured / analytic",
           "confidenceLabel": "ANALYTIC REPORT",
-          "reportedAt": "2026-12-28T16:33:22Z"
-        },
-        {
-          "id": "report-681ca8d87e1e",
-          "title": "European countries voice concern over US strikes on Cuba, urge de-escalation",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmhRSG1UU28xZklRbEVoV19INXRHYURLUHFFNXpZcTJpMDdPb21vekR3UmRfMnJmU2xaSG9rZ1ZGQ1Bja0s3Q1JIcUVsMmVRX01fMmUxMFptS2kwY2RoTzdHYjAwamNsS1l6TWFzUHl3Z3pnbnItdDhqRnJkRUJDRTZNa3hQV3VOZ0twdjU2MFhlelF4bW51OUdUYzg1NHJjc0ZlYnRKYVNqcHp5OWxxZA?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-28T15:11:55Z"
+          "reportedAt": "2026-12-29T21:30:00Z"
         },
         {
           "id": "report-5e581af9f4d0",
@@ -3662,22 +3680,13 @@
           "reportedAt": "2026-12-29T15:03:20Z"
         },
         {
-          "id": "report-03460a2f4f25",
-          "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVo4VFVkYk91QWFrd0hLS0ZxcmlZd0pwS04zbmN3TkVXdmkwb2huS2sta0ltRlhkVFFJNV85ZU5qRThLOFU4R0g1MHIwWjdWYUZIa0FILUxBa2xPa0J2NGlIaEM4aUJ4YW5mX1ctOXlrYU9PamxuZE02b2huVXVBLUJPVWRYeEtXVl9hMWtsc0VWUW84UlVsZVNUUHdqSHg1OXI1bU9tajBSREx6Q2ZXVzlR?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T18:09:12Z"
-        },
-        {
-          "id": "report-cc121e2b167d",
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T02:04:00Z"
+          "id": "report-681ca8d87e1e",
+          "title": "European countries voice concern over US strikes on Cuba, urge de-escalation",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmhRSG1UU28xZklRbEVoV19INXRHYURLUHFFNXpZcTJpMDdPb21vekR3UmRfMnJmU2xaSG9rZ1ZGQ1Bja0s3Q1JIcUVsMmVRX01fMmUxMFptS2kwY2RoTzdHYjAwamNsS1l6TWFzUHl3Z3pnbnItdDhqRnJkRUJDRTZNa3hQV3VOZ0twdjU2MFhlelF4bW51OUdUYzg1NHJjc0ZlYnRKYVNqcHp5OWxxZA?oc=5",
+          "domain": "aa.com.tr",
+          "sourceTier": "State-affiliated reporting",
+          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
+          "reportedAt": "2026-12-28T15:11:55Z"
         },
         {
           "id": "report-5c6281b87c1c",
@@ -3689,6 +3698,24 @@
           "reportedAt": "2026-12-28T19:25:07Z"
         },
         {
+          "id": "report-4a72215b9a47",
+          "title": "Ukrainians hope for respite ahead of new year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCd29fTXBTYmV3QVY1XzhlX2JaX1M5X0NocjYzaDlwdjV1SF9GUVhYd0FFV2JWdlVIMXlyV05VbVBkZU1tUEFjRkdMZEpDclVLT0s3ZmwwaW0?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T08:16:11Z"
+        },
+        {
+          "id": "report-cc121e2b167d",
+          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+          "domain": "apnews.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-29T02:04:00Z"
+        },
+        {
           "id": "report-ca000e580147",
           "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWSmxTLXp4cWtaUm4zeV9IQ2x3RnkwUGRjSDM2ZFBJdVQ2UTk3QnZ3R05lZGFlbzdHVTRONzV5QkhwRE5fUWNhaldEclY1SEZoYWpQWHQ3STRydzA?oc=5",
@@ -3696,15 +3723,6 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-30T18:49:24Z"
-        },
-        {
-          "id": "report-4a4f5b821782",
-          "title": "Germany says it ‘lacks sufficient evidence to justify’ US strikes against Cuba",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSERqSlVfd3MyR0V4UWx1TTlpaURLRXlqc2FBeVZmTkVlTWFVYmNYVHE0Mm5wVF84SmxPRTRpZW04cGx5WDgwN1pLX2R1Qjc0X1RaS0llX0liS25POFFVVC1QdlNrdURRRzV0aUxlQTRnTk96eFI5MHl2S2lsTEYwWWNFYVVXWW9NdnpUVG1wT3NpR1FVT1pQSHp3RVpscVNqa3NKNVVrTGhHRW1aa0lxeHRnYW5VQQ?oc=5",
-          "domain": "aa.com.tr",
-          "sourceTier": "State-affiliated reporting",
-          "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
-          "reportedAt": "2026-12-28T13:07:48Z"
         },
         {
           "id": "report-320cbeddbc57",
@@ -3734,31 +3752,13 @@
           "reportedAt": "2026-12-29T15:53:00Z"
         },
         {
-          "id": "report-b369bdd69c26",
-          "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-28T20:50:00Z"
-        },
-        {
-          "id": "report-76fa6f64c577",
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T05:48:36Z"
-        },
-        {
-          "id": "report-2cf867010485",
-          "title": "Macron and UN say US strikes on Cuba violated international law",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oMXF4SVFzTFZFamkxa0RfbEtkLVhvZWpzQnFFMkJFcjV5M1BsU2pCdENUdWV5NHVzMm5iT2w4T2UyWHpwSFVRazlQRmI0dWFBbGhXSEw5anJ0M1U?oc=5",
+          "id": "report-da73af32617f",
+          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T01:11:43Z"
+          "reportedAt": "2026-12-30T15:57:00Z"
         },
         {
           "id": "report-bd49aa388c7c",
