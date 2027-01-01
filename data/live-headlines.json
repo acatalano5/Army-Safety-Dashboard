@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T06:49:15.937Z",
+  "generatedAt": "2027-01-01T19:51:26.374Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
-      "generatedAt": "2027-01-01T06:49:15.937Z",
+      "generatedAt": "2027-01-01T19:51:26.374Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3373,7 +3373,7 @@
       ]
     },
     "conflicts": {
-      "generatedAt": "2027-01-01T06:49:15.937Z",
+      "generatedAt": "2027-01-01T19:51:26.374Z",
       "cadence": "every 6 hours",
       "items": [
         {
@@ -3381,7 +3381,7 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261231T174000Z",
+          "seen": "20270101T071300Z",
           "pinned": false
         },
         {
@@ -3417,6 +3417,14 @@
           "pinned": false
         },
         {
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SN1QtM2NiVTBUb196SlpEVGp5Wkl1TFItWmVpYUhVZi1fZGItdGc5WVc2RHJUWHZvSDNzVFV1Rm5YaG9jOXFwaFo4WGxTdkptMnBKU2xPUFNQb0E?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20270101T061343Z",
+          "pinned": false
+        },
+        {
           "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR3E5c0kzdkhHZWlFaG4zYVBVVWp4ZnZPTEpnUnV0NmhIUGNhNnJEbzJLUVpQQXIzdjRZM0RkMW04YldVNm1SZHVvTkdNd0hTQXVIdU9ESl9hR28?oc=5",
           "domain": "bbc.com",
@@ -3433,11 +3441,11 @@
           "pinned": false
         },
         {
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WW14VC1PNVVRRXlCUm9Qd1AxZV91SHNsV251T1NnYkJBcVh5azB0SHVLSTItQjk2X285Q0lqRWJ1UzZMSDliTlZlcGd0eDlWajBIaVdLbHM2NkE?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261230T114344Z",
+          "seen": "20261229T155158Z",
           "pinned": false
         },
         {
@@ -3450,18 +3458,10 @@
         },
         {
           "title": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFlZbUk2WWxYRGdQWUw5TUZ3WXFEUHdvTzVpNlNPY2YwZGh3QW8zQTAzZVFpYTZtemx0OWY3bHBjSkU5ZWJCSEZTRjVVY1I0bG9wRGRUa045cUdTV0dLSjliUXdKcUg2ZDQzX25FY0NJWWdfdVRuNDI3MjE1UGgwMkR2TjRXSUNSSzVDYWRjRi00NWxubjYyVUVJQkNqYm9DUGxjV2s3bzlLcHgwdmdqUldNb25TWm9LN1FhSw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzYzTUp1YlA3czNmMGFjWUpibHBiam9ZTzFqb2c0SUJzNUw5dFhLckREM2JZRGdfcGdFaFEzcHBSeFFudEZvTno5aktpQ19YcEF5QTM2RzFFZnZzRVR1RE95ZUszNTF4X3ZOV3NYLTBoRGtJRm11TUgxRkUzUVRtaXRCUmxQYms0bktaMXZXWUNmVGo2T1dVVnpEdnBxSmoydExBWXdBYkVjblM0V2tpSDRTb1BzdE0?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "seen": "20261230T142159Z",
-          "pinned": false
-        },
-        {
-          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WW14VC1PNVVRRXlCUm9Qd1AxZV91SHNsV251T1NnYkJBcVh5azB0SHVLSTItQjk2X285Q0lqRWJ1UzZMSDliTlZlcGd0eDlWajBIaVdLbHM2NkE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T155158Z",
           "pinned": false
         },
         {
@@ -3473,19 +3473,19 @@
           "pinned": false
         },
         {
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDFWZUVEUUJCZnNuSmpxLURVQlc2RVdaY3VNNERpSXB0N1BEY003U2ZuU0JXTFktRnVPa0FHS1VFTUpPc05SOGF2SkE2emt5bk5MWFZGS1lSMFU?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261231T211228Z",
-          "pinned": false
-        },
-        {
           "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVo4VFVkYk91QWFrd0hLS0ZxcmlZd0pwS04zbmN3TkVXdmkwb2huS2sta0ltRlhkVFFJNV85ZU5qRThLOFU4R0g1MHIwWjdWYUZIa0FILUxBa2xPa0J2NGlIaEM4aUJ4YW5mX1ctOXlrYU9PamxuZE02b2huVXVBLUJPVWRYeEtXVl9hMWtsc0VWUW84UlVsZVNUUHdqSHg1OXI1bU9tajBSREx6Q2ZXVzlR?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "seen": "20261229T180912Z",
+          "pinned": false
+        },
+        {
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDFWZUVEUUJCZnNuSmpxLURVQlc2RVdaY3VNNERpSXB0N1BEY003U2ZuU0JXTFktRnVPa0FHS1VFTUpPc05SOGF2SkE2emt5bk5MWFZGS1lSMFU?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T211228Z",
           "pinned": false
         },
         {
@@ -3497,11 +3497,19 @@
           "pinned": false
         },
         {
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+          "title": "Putin hails war effort as Russians wish for peace",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlZfZ0hEa0V5QVY0Y0JrZXVEUzVFUmFUcDNTR3Q5MnVqbFplNGludFlQdm1SZ1FoX2U3b19QNDJhUHJweTFEU0hMejFzMTZLWmQtVkd6X0ZLSXlneTBVUnc4SnE5UXA4LXVUV0pTOThzOEdJMTF3eXhRNVV1R183M0FNVl9DdENLaWJqbE5mOC1GRnFqRnF6Y2VmRTJVaG9p0gGmAUFVX3lxTE5hanNGNHBjSFktdFNwdEFOUmhablp2Rm10dFR5cEdHaTlHaF9pbENJZ2FrcXVhTTZaSDBHam9XNF9Wb3BCemI3UlRJeXBKSWZiYWhnWGtkSGxQNWFpOG5HaEpYTldGNWlTMG5fSVpaUGFiRHhFSElOUk5MYU50UUpfVy15dzV1MlpTVzJvTkp1cWVmX21tVEFEWXZZdUc5bHA0UVpNcmc?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261230T054836Z",
+          "seen": "20270101T060539Z",
+          "pinned": false
+        },
+        {
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVl4cktWckh0RkRFUHFhYkNial9lTlFoaE54N0lBWTVrS1Vfa1czVHRiMzdwWjlKb3ZnUTdFNXBackpVdWVDNGlOakUwa0FzcTFSRUpNUjBPQlpGbzYtZWVTUUxLc3BMVDgxVGhRcVZDaV9rS3JNSHlfNjR3d3dwRHUtcHJyT2FEOWNqcTg0eERwMjdmVVhfMVB5Zlk4R0lkdVoxWFhFc9IBrAFBVV95cUxPWXozMzN3TGtkTXFjTU5RODE4cjR5QlVjX2FCRmJSTXUwQmhRaWJsbEQ1b1p5SmdlY3lRRlV1d2tXQlBEdmJCVGZINGZMQTNpYkZoLV9nbF8wZVZmLTFkUUd6SzZQd2o4T19mRnJQQW9hZjlLVUtyc2ZXdWtrRFVpbDd2UEpncFNMbzNCV2NiQTU1b2oxNjZYeVJVQU9sb0UtQ0o1Ym9mX000T0E0?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261231T192519Z",
           "pinned": false
         },
         {
@@ -3513,6 +3521,14 @@
           "pinned": false
         },
         {
+          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T054836Z",
+          "pinned": false
+        },
+        {
           "title": "Ukrainians hope for respite ahead of new year ceasefire",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCd29fTXBTYmV3QVY1XzhlX2JaX1M5X0NocjYzaDlwdjV1SF9GUVhYd0FFV2JWdlVIMXlyV05VbVBkZU1tUEFjRkdMZEpDclVLT0s3ZmwwaW0?oc=5",
           "domain": "bbc.com",
@@ -3521,43 +3537,19 @@
           "pinned": false
         },
         {
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261229T020400Z",
-          "pinned": false
-        },
-        {
-          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20270101T041500Z",
-          "pinned": false
-        },
-        {
-          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
+          "title": "Global News Podcast | Second Ukraine Russia ceasefire underway",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05d0pKS1IwcXN0M1ZVREZabjVXcXgwU29vS01BdG1OX041YURNLUt3TXlvNUFMRWNVakh3MmNaTHA0eFdUZXdjN2FXUHNwb2pB?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261230T155700Z",
+          "seen": "20261231T053334Z",
           "pinned": false
         },
         {
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
-          "seen": "20261230T154357Z",
-          "pinned": false
-        },
-        {
-          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "seen": "20261230T185400Z",
+          "seen": "20270101T141830Z",
           "pinned": false
         },
         {
@@ -3566,6 +3558,14 @@
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "seen": "20261229T011143Z",
+          "pinned": false
+        },
+        {
+          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "seen": "20261230T155700Z",
           "pinned": false
         }
       ],
@@ -3577,7 +3577,7 @@
           "domain": "apnews.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-31T17:40:00Z"
+          "reportedAt": "2027-01-01T07:13:00Z"
         },
         {
           "id": "report-f958ae6a9f28",
@@ -3616,6 +3616,15 @@
           "reportedAt": "2026-12-31T07:17:22Z"
         },
         {
+          "id": "report-25a6b33d315a",
+          "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SN1QtM2NiVTBUb196SlpEVGp5Wkl1TFItWmVpYUhVZi1fZGItdGc5WVc2RHJUWHZvSDNzVFV1Rm5YaG9jOXFwaFo4WGxTdkptMnBKU2xPUFNQb0E?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2027-01-01T06:13:43Z"
+        },
+        {
           "id": "report-060e188b7f6e",
           "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rR3E5c0kzdkhHZWlFaG4zYVBVVWp4ZnZPTEpnUnV0NmhIUGNhNnJEbzJLUVpQQXIzdjRZM0RkMW04YldVNm1SZHVvTkdNd0hTQXVIdU9ESl9hR28?oc=5",
@@ -3634,13 +3643,13 @@
           "reportedAt": "2026-12-31T20:15:31Z"
         },
         {
-          "id": "report-5e581af9f4d0",
-          "title": "What reasons are US leaders giving for Cuba strikes?",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vOFhlaUQyNHBWS01lSmk5OUNNdjNza1dMc1BfLVJwOU02Yk1fWmhDZkQ0UzlSXzNOZERaOXB6TXlacHVyNU81Qm50WXFSQVpQRlFxVFVlNDQzOU0?oc=5",
+          "id": "report-6bf0e3e478c6",
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WW14VC1PNVVRRXlCUm9Qd1AxZV91SHNsV251T1NnYkJBcVh5azB0SHVLSTItQjk2X285Q0lqRWJ1UzZMSDliTlZlcGd0eDlWajBIaVdLbHM2NkE?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T11:43:44Z"
+          "reportedAt": "2026-12-29T15:51:58Z"
         },
         {
           "id": "report-9ca7ac1e2d4b",
@@ -3652,22 +3661,13 @@
           "reportedAt": "2026-12-30T07:30:47Z"
         },
         {
-          "id": "report-9ab3cff72aa5",
+          "id": "report-5ca8e1d8a629",
           "title": "Trump says Putin wants to end Russia-Ukraine war, announces major prisoner swap",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORFlZbUk2WWxYRGdQWUw5TUZ3WXFEUHdvTzVpNlNPY2YwZGh3QW8zQTAzZVFpYTZtemx0OWY3bHBjSkU5ZWJCSEZTRjVVY1I0bG9wRGRUa045cUdTV0dLSjliUXdKcUg2ZDQzX25FY0NJWWdfdVRuNDI3MjE1UGgwMkR2TjRXSUNSSzVDYWRjRi00NWxubjYyVUVJQkNqYm9DUGxjV2s3bzlLcHgwdmdqUldNb25TWm9LN1FhSw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMzYzTUp1YlA3czNmMGFjWUpibHBiam9ZTzFqb2c0SUJzNUw5dFhLckREM2JZRGdfcGdFaFEzcHBSeFFudEZvTno5aktpQ19YcEF5QTM2RzFFZnZzRVR1RE95ZUszNTF4X3ZOV3NYLTBoRGtJRm11TUgxRkUzUVRtaXRCUmxQYms0bktaMXZXWUNmVGo2T1dVVnpEdnBxSmoydExBWXdBYkVjblM0V2tpSDRTb1BzdE0?oc=5",
           "domain": "aa.com.tr",
           "sourceTier": "State-affiliated reporting",
           "confidenceLabel": "PARTY / STATE CLAIM · UNCONFIRMED",
           "reportedAt": "2026-12-30T14:21:59Z"
-        },
-        {
-          "id": "report-6bf0e3e478c6",
-          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55WW14VC1PNVVRRXlCUm9Qd1AxZV91SHNsV251T1NnYkJBcVh5azB0SHVLSTItQjk2X285Q0lqRWJ1UzZMSDliTlZlcGd0eDlWajBIaVdLbHM2NkE?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T15:51:58Z"
         },
         {
           "id": "report-9c8eb1d5c011",
@@ -3679,15 +3679,6 @@
           "reportedAt": "2026-12-29T15:03:20Z"
         },
         {
-          "id": "report-4610ee499827",
-          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDFWZUVEUUJCZnNuSmpxLURVQlc2RVdaY3VNNERpSXB0N1BEY003U2ZuU0JXTFktRnVPa0FHS1VFTUpPc05SOGF2SkE2emt5bk5MWFZGS1lSMFU?oc=5",
-          "domain": "bbc.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-31T21:12:28Z"
-        },
-        {
           "id": "report-03460a2f4f25",
           "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcVo4VFVkYk91QWFrd0hLS0ZxcmlZd0pwS04zbmN3TkVXdmkwb2huS2sta0ltRlhkVFFJNV85ZU5qRThLOFU4R0g1MHIwWjdWYUZIa0FILUxBa2xPa0J2NGlIaEM4aUJ4YW5mX1ctOXlrYU9PamxuZE02b2huVXVBLUJPVWRYeEtXVl9hMWtsc0VWUW84UlVsZVNUUHdqSHg1OXI1bU9tajBSREx6Q2ZXVzlR?oc=5",
@@ -3695,6 +3686,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-29T18:09:12Z"
+        },
+        {
+          "id": "report-4610ee499827",
+          "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95ZDFWZUVEUUJCZnNuSmpxLURVQlc2RVdaY3VNNERpSXB0N1BEY003U2ZuU0JXTFktRnVPa0FHS1VFTUpPc05SOGF2SkE2emt5bk5MWFZGS1lSMFU?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T21:12:28Z"
         },
         {
           "id": "report-8478aee67e5f",
@@ -3706,13 +3706,22 @@
           "reportedAt": "2027-01-01T04:10:27Z"
         },
         {
-          "id": "report-76fa6f64c577",
-          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+          "id": "report-865d81e94d51",
+          "title": "Putin hails war effort as Russians wish for peace",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQlZfZ0hEa0V5QVY0Y0JrZXVEUzVFUmFUcDNTR3Q5MnVqbFplNGludFlQdm1SZ1FoX2U3b19QNDJhUHJweTFEU0hMejFzMTZLWmQtVkd6X0ZLSXlneTBVUnc4SnE5UXA4LXVUV0pTOThzOEdJMTF3eXhRNVV1R183M0FNVl9DdENLaWJqbE5mOC1GRnFqRnF6Y2VmRTJVaG9p0gGmAUFVX3lxTE5hanNGNHBjSFktdFNwdEFOUmhablp2Rm10dFR5cEdHaTlHaF9pbENJZ2FrcXVhTTZaSDBHam9XNF9Wb3BCemI3UlRJeXBKSWZiYWhnWGtkSGxQNWFpOG5HaEpYTldGNWlTMG5fSVpaUGFiRHhFSElOUk5MYU50UUpfVy15dzV1MlpTVzJvTkp1cWVmX21tVEFEWXZZdUc5bHA0UVpNcmc?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T05:48:36Z"
+          "reportedAt": "2027-01-01T06:05:39Z"
+        },
+        {
+          "id": "report-d3eee4e4c46b",
+          "title": "Could the war in Sudan spread beyond its borders?",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeVl4cktWckh0RkRFUHFhYkNial9lTlFoaE54N0lBWTVrS1Vfa1czVHRiMzdwWjlKb3ZnUTdFNXBackpVdWVDNGlOakUwa0FzcTFSRUpNUjBPQlpGbzYtZWVTUUxLc3BMVDgxVGhRcVZDaV9rS3JNSHlfNjR3d3dwRHUtcHJyT2FEOWNqcTg0eERwMjdmVVhfMVB5Zlk4R0lkdVoxWFhFc9IBrAFBVV95cUxPWXozMzN3TGtkTXFjTU5RODE4cjR5QlVjX2FCRmJSTXUwQmhRaWJsbEQ1b1p5SmdlY3lRRlV1d2tXQlBEdmJCVGZINGZMQTNpYkZoLV9nbF8wZVZmLTFkUUd6SzZQd2o4T19mRnJQQW9hZjlLVUtyc2ZXdWtrRFVpbDd2UEpncFNMbzNCV2NiQTU1b2oxNjZYeVJVQU9sb0UtQ0o1Ym9mX000T0E0?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-31T19:25:19Z"
         },
         {
           "id": "report-ca000e580147",
@@ -3724,6 +3733,15 @@
           "reportedAt": "2026-12-30T18:49:24Z"
         },
         {
+          "id": "report-76fa6f64c577",
+          "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2FRQjR1WGZWNklyNFVhSm5RWTRXVk5RQkU2a0JNMkM0OGRGXzZIQ1QzLTVFdk1MazZzenlGZHc2Rzk1bDhUN0RKZm1pd0pJNW51OW9od09DdFlSWExmYU9laTR1MVNmd1c2TF9NOFRYUG56R083S1NfVFFqeUJNR3BUQkdDZVlsQllfc3pwZzRWVGNpT0NWWkVlMU1KaERaUVFpM9IBqgFBVV95cUxPZ1FNOFFSWllEaWgzUy16VnlLSFhwQUlidVBnNl82Q1JFbmdCcnZPbmkta1U1aTFja3R0TzJtQ0U2QUw5M2E0VGdBXzRyZGpuSmdUQjB0SmE3M0lXckZuSDRKcWNwWC1lTDY0c1ptU1hoTUdqYndEU3JRaGV5TzFGWnZpT1l2TDA2SGd2WHFmcVB1bV9kRnE2SXB6NUdCN0dEN255YWVLWjZJQQ?oc=5",
+          "domain": "aljazeera.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T05:48:36Z"
+        },
+        {
           "id": "report-4a72215b9a47",
           "title": "Ukrainians hope for respite ahead of new year ceasefire",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCd29fTXBTYmV3QVY1XzhlX2JaX1M5X0NocjYzaDlwdjV1SF9GUVhYd0FFV2JWdlVIMXlyV05VbVBkZU1tUEFjRkdMZEpDclVLT0s3ZmwwaW0?oc=5",
@@ -3733,49 +3751,22 @@
           "reportedAt": "2026-12-31T08:16:11Z"
         },
         {
-          "id": "report-cc121e2b167d",
-          "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-29T02:04:00Z"
-        },
-        {
-          "id": "report-bded729e2167",
-          "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5",
-          "domain": "aljazeera.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2027-01-01T04:15:00Z"
-        },
-        {
-          "id": "report-da73af32617f",
-          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
+          "id": "report-ca5819058230",
+          "title": "Global News Podcast | Second Ukraine Russia ceasefire underway",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE05d0pKS1IwcXN0M1ZVREZabjVXcXgwU29vS01BdG1OX041YURNLUt3TXlvNUFMRWNVakh3MmNaTHA0eFdUZXdjN2FXUHNwb2pB?oc=5",
           "domain": "bbc.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T15:57:00Z"
+          "reportedAt": "2026-12-31T05:33:34Z"
         },
         {
-          "id": "report-320cbeddbc57",
-          "title": "Russia strikes Kyiv, damaging kindergarten ahead of New Year ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNGJuV3JDV2g4Y0t3OEdpYnNnRWdsczF0d1I5RDg1eVJJVElmT3NiUDNKTXY0UVFsOUUxcEtjdmN1ZnN5VGJQb0JHUndKVFBqbkhjX3hNTkdfT09oT3lMVjJfTGxxWXZ3RklDeE9RVkQ2QkNqTXRSZ2QwTjB3UmtnQXA2S2xqM1FPWU9iNURsb1h5Q040V0JZYndDS3JLSVFqbG9UdG9vX1HSAa4BQVVfeXFMTzFFMDcyRU9zSXdKMnB1Zk50MFZqY0NkeTdyUW0yVEZWcTRjeTgyZWNZcmZ4c0cxYXRmT3pYWWt5eHU2cDFHMVNfRmZVekVlbDdUWjJYQjQyQlE0cGNJckVXNDRCLWdqVUpiTGlVUWtoaFB0TVFFV3ZKTUFTQ0QzbG9jRno2U1hzNmtib3VJc1V6bng3Tllzc1JXbmNGanViR3RjTWtMTGpHR0ltTWl3?oc=5",
+          "id": "report-015456cab1b8",
+          "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXNuT2lhTHBnVXZJb3M2LVFTT0w0a05OV2RrZEMzaDcweENoaHJtb0dYOWdQazI1dEVzT0E1enRLbFRDMllacjhEbmZNb0xrb3FxVHhaNUJ6TlYtNjZ5VlJLMUsydlpFMm1kUDQ3eEc1bHBnb1IxQ0lYZGZzOEJtSzZoUDhkdW1rQ1hFS1g4bHJxRTUzZUNRelpYUXRXODdET2FjWGN1XzdxOGlDdHdsdtIBtgFBVV95cUxOcnowRHY0NGxGcWpWMXh4Y1RiaEdUbkY4azZxaVpTVlI2blRqVTRmTzAtRDZlVGFPSTdsS09FbVBHNlYzV2pWekpCQjRWcTJtYmVKUWRhY3FBYUR1aktGSzZDVnlWdHkzejM4Nmo1SWJTTmxrTl9JVEFaRFFkYVdPZEdyZGF4NEpZM2lfVEhWNXNYemExNGNJakJfaVN0Z0JKOE5TR0xEaC1md0taS25lS0VsbllTZw?oc=5",
           "domain": "aljazeera.com",
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T15:43:57Z"
-        },
-        {
-          "id": "report-b6abcd6dfd9c",
-          "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
-          "domain": "apnews.com",
-          "sourceTier": "Independent reporting",
-          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
-          "reportedAt": "2026-12-30T18:54:00Z"
+          "reportedAt": "2027-01-01T14:18:30Z"
         },
         {
           "id": "report-2cf867010485",
@@ -3785,6 +3776,15 @@
           "sourceTier": "Independent reporting",
           "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
           "reportedAt": "2026-12-29T01:11:43Z"
+        },
+        {
+          "id": "report-da73af32617f",
+          "title": "Global News Podcast | Russia bombards Ukraine before New Year ceasefire",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhNEFJVldWd0pWUlFQdGZ5dndQbGQyNDd6YlRMbXN2RkhsTzNZUDlkbjlfN2pCMVpGZWxIRlJDRkRYNDFiNGNncmNGZFZFSVFj?oc=5",
+          "domain": "bbc.com",
+          "sourceTier": "Independent reporting",
+          "confidenceLabel": "MEDIA REPORT · UNCONFIRMED",
+          "reportedAt": "2026-12-30T15:57:00Z"
         },
         {
           "id": "report-8317eeaee091",
