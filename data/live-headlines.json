@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T19:51:26.374Z",
+  "generatedAt": "2027-01-01T21:50:51.718Z",
   "method": "Automated discovery from GDELT and Google News, restricted to allowlisted official and credible public sources. Exercise intake explicitly covers Active, Reserve and National Guard reporting and does not infer a component when the public source is ambiguous. Safety intake combines daily recent-report discovery, a weekly five-year backfill and pinned official records for major events; casualty values remain unknown unless reported.",
   "sections": {
     "exercises": {
@@ -21,7 +21,7 @@
       ]
     },
     "safety": {
-      "generatedAt": "2026-12-31T21:33:27.281Z",
+      "generatedAt": "2027-01-01T21:50:51.718Z",
       "cadence": "daily",
       "items": [
         {
@@ -31,6 +31,14 @@
           "sourceTier": "Official / intergovernmental",
           "seen": "20250129T204800Z",
           "pinned": true
+        },
+        {
+          "title": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZjVaLV93TDhXVGtXVTA1MmtsT3pNN004NUlfcXcwQ2NlV1JkVUpSVHA0OGxHbUN3Y1B5U0J0WWh6VzNVZHMtcGJmc1cxOEFpamJtVmZTVzlBZ0lNdVZRS1htc3dlWFdEMWEwWURPcXpVdkxiV0F0bTFTVnRuTkZQTzM4NUV4TUJCM0RGRUsyaHZJWW14a1JMdXR0c2s0MXVvNjFZT2ZMUTY2T1NyVWZCU1dxRjJ1dHVtR0pZNkxMWlZNVm9ZLUhLcC1VSEJ5RkI1WUtrb1NjYTNNQVNSeWd1Y3RZSGV0WVYySXfSAe8BQVVfeXFMT2hHdjVuWXpNWjk4TFA0bjdhaVRwb3F3YjNqQ0hKRHlRdnR6SXh6bFp5N0FHWDdtdktWQ1NuRHJHTUVISnQ4czFfT3FYc3huZHhqdGstSEJoWGZ6VUhnRWdFZjFHSmY4YTdfY0x6emdqRnFBN2ducWdtUmhZaTZwT3BTa2pteF9HZS1HcGRNdEg3anBVcVBYNGg3dkxnUlhKbVp2bnlFVU0zajV2V0R2Zmp0SHktNXpFWkxscGJubWxtMjJiaDcydVM0NzRLd0tJeXNUVHdCeWNOcVBtaVNib3hsNW9vQTZlWFk0dlQ5MlU?oc=5",
+          "domain": "army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261229T223411Z",
+          "pinned": false
         },
         {
           "title": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
@@ -89,6 +97,14 @@
           "pinned": false
         },
         {
+          "title": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
+          "domain": "safety.army.mil",
+          "sourceTier": "Official military source",
+          "seen": "20261220T055844Z",
+          "pinned": false
+        },
+        {
           "title": "U.S. Coast Guard report shows lowest three-year boating fatality level since 1962",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV05yYXBheHN2TVU3elRaWHpwYzhrOEp3SzBQNHllSnhJam9wMnRQR2pPTWIzUTYtNmZscVhvTUZfaHo3d3Z4S2NhMS1mb1BkRmxCWkpjTVRjcmNNYl83ZjduWEdpVDFCbHhjRFM5LUdYakktbTVmeUlmZ19vTlo2bndvVG4yQnNuM2tuYlAtc3hXck1mQmNOQjc5Q3Y0NHQtd29kbTBEekx1N2xiR091WHhqOV9iLVdTWWoxVEtveHNHOWE2c2pGX0JwbVk0Tk5pTk8w?oc=5",
           "domain": "news.uscg.mil",
@@ -98,10 +114,10 @@
         },
         {
           "title": "Coast Guard rescues pilot following aircraft crash in San Juan Harbor",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb3BnNFc4S1d3eW5Yb0dnMmNiTG9wSUdoc0tjdEh0dVNWLWNrTmJGQkFYY2FKWDd0SG9UXzMwYmhTX3d0TFlNdWFfWUVENDBYWjhBbzdsWThfSnVQQWo1TS1Ua3RZbWhlRnZYQUpXQmhsR3BOZ0stUmFwWXRIOV9XV0VlM28zWWN6UnNTLWZkdzBJMmdCTkt5YWJqcGNoT0d6R0hwS2ZXUDNQNnpqcG5KbGphTmJyZWppYUZLazg3blZUb013MWc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9oaVV6cGF6OU5sV3JmcXZobXpjdHB1UjhXSmtBVkszODNNajFRVUQ5QWc4ZFVWclhLSHcyVUJBZkdNOVBuYXhUR3VldmtmZkpqUnR6OWhDWTlwc2dZN180cjAwd2ZZekVhU0pWdHY2czNLZlgxM0E?oc=5",
           "domain": "news.uscg.mil",
           "sourceTier": "Official military source",
-          "seen": "20261202T080000Z",
+          "seen": "20261203T171134Z",
           "pinned": false
         },
         {
@@ -130,6 +146,24 @@
         }
       ],
       "incidents": [
+        {
+          "id": "auto-fe7426d2c20d",
+          "reportDate": "2026-12-29",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Ground",
+          "event": "94th Army Air and Missile Defense Command releases name of Soldier killed from a non-combat vehicle accident in Jordan",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZjVaLV93TDhXVGtXVTA1MmtsT3pNN004NUlfcXcwQ2NlV1JkVUpSVHA0OGxHbUN3Y1B5U0J0WWh6VzNVZHMtcGJmc1cxOEFpamJtVmZTVzlBZ0lNdVZRS1htc3dlWFdEMWEwWURPcXpVdkxiV0F0bTFTVnRuTkZQTzM4NUV4TUJCM0RGRUsyaHZJWW14a1JMdXR0c2s0MXVvNjFZT2ZMUTY2T1NyVWZCU1dxRjJ1dHVtR0pZNkxMWlZNVm9ZLUhLcC1VSEJ5RkI1WUtrb1NjYTNNQVNSeWd1Y3RZSGV0WVYySXfSAe8BQVVfeXFMT2hHdjVuWXpNWjk4TFA0bjdhaVRwb3F3YjNqQ0hKRHlRdnR6SXh6bFp5N0FHWDdtdktWQ1NuRHJHTUVISnQ4czFfT3FYc3huZHhqdGstSEJoWGZ6VUhnRWdFZjFHSmY4YTdfY0x6emdqRnFBN2ducWdtUmhZaTZwT3BTa2pteF9HZS1HcGRNdEg3anBVcVBYNGg3dkxnUlhKbVp2bnlFVU0zajV2V0R2Zmp0SHktNXpFWkxscGJubWxtMjJiaDcydVM0NzRLd0tJeXNUVHdCeWNOcVBtaVNib3hsNW9vQTZlWFk0dlQ5MlU?oc=5",
+          "sourceLabel": "army.mil"
+        },
         {
           "id": "auto-b18b943f1663",
           "reportDate": "2026-12-29",
@@ -203,6 +237,24 @@
           "sourceLabel": "military.com"
         },
         {
+          "id": "auto-18710d1cc7ac",
+          "reportDate": "2026-12-20",
+          "dateBasis": "report discovery date",
+          "branch": "Army",
+          "department": "Department of the Army",
+          "type": "Aviation",
+          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
+          "location": "See official source",
+          "fatalities": null,
+          "injuries": null,
+          "status": "OFFICIAL INTAKE",
+          "signalClass": "REPORTED MISHAP",
+          "sourceTier": "Official military source",
+          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
+          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
+          "sourceLabel": "safety.army.mil"
+        },
+        {
           "id": "auto-305e07cf1d34",
           "reportDate": "2026-12-20",
           "dateBasis": "report discovery date",
@@ -237,24 +289,6 @@
           "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
           "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX3Fxck5VZEpDRlpYbmFnLUlKWXY5T1AtNUJoQVU0QjV3cGpPaUdackhPSVE4S3gwSXRvbnVyRUlRUFExWC02SVlual9FczIyVWltZEgxZEtVYi02d25ENFdwWTVEa2RlZ21vY3JpaUszbU52QU5zSTI1SWFIYXlhSnE4eG1IM0t0UURLZjFyVWZZYlROSF9RQ2p3NDZ2b0VXTmhjNkJILUd0VmVST0lVQzZrNUhZNUw0NGZzekNzVGQ?oc=5",
           "sourceLabel": "news.uscg.mil"
-        },
-        {
-          "id": "auto-18710d1cc7ac",
-          "reportDate": "2026-12-20",
-          "dateBasis": "report discovery date",
-          "branch": "Army",
-          "department": "Department of the Army",
-          "type": "Aviation",
-          "event": "Crash Dynamics Lab Provided by the US Army Combat Readiness Center",
-          "location": "See official source",
-          "fatalities": null,
-          "injuries": null,
-          "status": "OFFICIAL INTAKE",
-          "signalClass": "REPORTED MISHAP",
-          "sourceTier": "Official military source",
-          "confidenceLabel": "OFFICIAL SOURCE · AWAITING REVIEW",
-          "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdkk4MGt0aUtLX1VuMS1JYjJfemhlSXZOR2pLUXlRY0hHeW5XNjFuOG1LdVkxOW9sMTVEekgwNE9vMlZtdW13MmlDdVNTeGJYNG5pUjA4bi00M3hBMzdKX3ZTODVEV0pHSWdXRnhqYXZMV1dETy1qX1hDa1YzdEtVa3NwMy1ydXUxTTRNLVlReXBqLVpQSVFJcjlhRXFIQWpFbG1vQ3E3RDBWSDJLMG5heE5aRUQ0VHpnNk1nSm85WkxBSXppZzJrUUh0WW5QWEpUY0E?oc=5",
-          "sourceLabel": "safety.army.mil"
         },
         {
           "id": "auto-8bd42afd3682",
